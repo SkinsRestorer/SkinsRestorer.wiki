@@ -1,0 +1,1 @@
+If you need help, you can contact us over on [Discord](https://discord.me/skinsrestorer)
