@@ -1,1 +1,2 @@
-soon
+## I have a Sponge server, and this plugin doesn't work on it!
+Our plugin doesn't support Sponge, unfortunately. [ChangeSkin](https://github.com/games647/ChangeSkin) is a wonderful plugin for offline skins that works on Sponge though!
