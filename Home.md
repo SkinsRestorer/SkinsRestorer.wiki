@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/WsKJtUWg.png)
-Welcome to SkinsRestorer Official wiki page!. in here you will (likely) find all the questions and info you need, and how to make best usage of it, so hop on and get started now: [[Setup Instruction's](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/wiki/Installing-SkinsRestorer)]
+Welcome to SkinsRestorer Official wiki page!. in here you will (likely) find all the questions and info you need, and how to make best usage of it, so hop on and get started now: [[Setup Instruction's](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)]
 
 🙋if you need help with skinsrestorer join our [[discord](https://discord.me/skinsrestorer)] or read our [Troubleshoot]
 
@@ -12,12 +12,13 @@ SkinsRestorer is a plugin that restores skins for offline mode servers and gives
 ## links
 [Official Spigot page](https://www.spigotmc.org/resources/skinsrestorer.2124/)
 
-[Official Github page](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro)
+
+[OLD Github page](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro)
 
 how to help? -> [this project github]()
 
 ## Contributors:
- can be found here: [Click Me](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/graphs/contributors)
+ can be found here: [Click Me](https://github.com/SkinsRestorer/SkinsRestorerX/graphs/contributors)
 
 
 ## donate
