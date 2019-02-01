@@ -5,8 +5,13 @@ here are skinsrestorer commands.
 - [Admin cmds](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/wiki/commands#Admin-Commands)
 - [Config cmds](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/wiki/commands#Config-Commands)
 
-
 ## User Commands
+
+## Admin Commands
+
+***
+
+## _OLD_ User Commands
 **note that the skinsmenu and skincooldown bypass are not given on op**
 
 if it says you have no permissions to acces these command make sure to read the **bungee install guide**
@@ -18,7 +23,7 @@ Command and aliases | Description | Permissions
 `/skins` | open the skinsmenu | `skinsrestorer.playercmds.menu`
 PERM | bypass the skinscooldown config | `skinsrestorer.bypasscooldown`
 
-## Admin Commands
+## _OLD_ Admin Commands
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/sr` | shows the admin command | `skinsrestorer.cmds` or `OP`
