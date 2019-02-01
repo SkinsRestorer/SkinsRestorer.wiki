@@ -8,7 +8,7 @@
 * [Configure](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration)
   * Big Networks
 * Troubleshoot
-* [Commands & permissions](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/commands)
+* [Commands & permissions](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-&-perms)
 
 ### Features
 
