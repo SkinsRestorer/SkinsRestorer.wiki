@@ -1,6 +1,6 @@
 ## Index
 * [Home](https://github.com/SkinsRestorer/SkinsRestorerX/wiki)
-* Why SR?
+* [Why SR?](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Why-SkinsRestorer)
 
 ### Setup
 
