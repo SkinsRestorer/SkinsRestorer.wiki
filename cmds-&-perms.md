@@ -1,16 +1,16 @@
 here are skinsrestorer commands.
 
 ## Table Of Contents
-- [User cmds](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/wiki/commands#user-commands)
-- [Admin cmds](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/wiki/commands#Admin-Commands)
-- [Old User cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-user-commands)
-- [Old Admin cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-admin-commands)
+- [User cmds](#user-commands)
+- [Admin cmds](#Admin-Commands)
+- [Old User cmds](#old-user-commands)
+- [Old Admin cmds](#old-admin-commands)
 
-- [Old Config cmds](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/wiki/commands#Config-Commands)
+- [Old Config cmds](#Config-Commands)
 
 ## User Commands
 - [#] These permissions are for when using NEW permissions system
-- [#] for the old permissions system see [Old User cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-user-commands)
+- [#] for the old permissions system see [Old User cmds](#old-user-commands)
 
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
