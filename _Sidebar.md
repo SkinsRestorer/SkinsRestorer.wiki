@@ -17,5 +17,6 @@
 ### Misc
 
 * [Developer Team](https://github.com/SkinsRestorer/SkinsRestorerX/graphs/contributors)
-* Update history
+* [Update history](https://www.spigotmc.org/resources/skinsrestorer.2124/updates)
 * Locale and translations
+* [Wiki Activity](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/_history)
