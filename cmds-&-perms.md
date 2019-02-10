@@ -9,8 +9,8 @@ here are skinsrestorer commands.
 - [Old Config cmds](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/wiki/commands#Config-Commands)
 
 ## User Commands
-[i] These permissions are for when using NEW permissions system
-[i] for the old permissions system see [Old User cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-user-commands)
+- [#] These permissions are for when using NEW permissions system
+- [#] for the old permissions system see [Old User cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-user-commands)
 
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
@@ -21,23 +21,27 @@ Command and aliases | Description | Permissions
 `/skin update` | updates your set skin | `skinsrestorer.command.update`**¹**
 PERM | bypass the skinscooldown config | `skinsrestorer.bypasscooldown`
 
-¹ = OR SKINWITHOUTPERM= True
+¹ = OR when SKINWITHOUTPERM= True
 
 skin clear integrates with Defaultskins! read more here [wip]
 
 ## Admin Commands
-[i] These permissions are for when using NEW permissions system
-[i] for the old permissions system see [Old Admin cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-admin-commands)
+- [#] These permissions are for when using NEW permissions system
+- [#] for the old permissions system see [Old Admin cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-admin-commands)
+- [!] /sr reload ONLY works for some config options, mysql for example needs a FULL RESTART to apply
+
 
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/sr` | shows the admin command | `skinsrestorer.admincommand`
-`/sr set <player> <skin>` | set's a player skin | `WIP`
-`/sr status` | test the mojang api | `WIP`
-`/sr drop <skin>` | removes the <skin>.SKIN file | `WIP`
-`/sr remove <player>` | removes the <player>.PLAYER file | `WIP`
-`/sr props <player>` | gives the skinprops of the current player | `WIP`
-PERM | bypass the disabledskins list | `WIP`
+`/sr status` | test the mojang api | `skinsrestorer.admincommand.status`
+`/sr set <player> <skin>` | set's a player skin | `skinsrestorer.command.set.other`
+`/sr update <player>` | update's a player skin | `skinsrestorer.command.update.other`
+`/sr clear <player> <skin>` | clear's a player skin | `skinsrestorer.command.clear.other`
+`/sr drop <skin>` | removes the <skin>.SKIN file | `skinsrestorer.admincommand.drop`
+`/sr props <player>` | gives the skinprops of the current player | `skinsrestorer.admincommand.props`
+`/sr reload` | reload config & Locale | `skinsrestorer.admincommand.props`
+PERM | bypass the disabledskins list | `skinsrestorer.bypassdisabled`
 
 ## _OLD_ User Commands
 [i] before 13.6 OR when using OLD permission system
