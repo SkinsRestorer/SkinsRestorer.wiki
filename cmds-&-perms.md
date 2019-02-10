@@ -14,11 +14,11 @@ here are skinsrestorer commands.
 
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
-`/skin` | the main command | `skinsrestorer.command`**¹**
-`/skin <skin name>` | changes your skin | `skinsrestorer.command.set`**¹**
+`/skin` | the main command | `skinsrestorer.command`  **¹**
+`/skin <skin name>` | changes your skin | `skinsrestorer.command.set`  **¹**
 `/skins` | open the skinsmenu | `skinsrestorer.command.gui`
-`/skin clear` | reset your skin | `skinsrestorer.command.clear`**¹**
-`/skin update` | updates your set skin | `skinsrestorer.command.update`**¹**
+`/skin clear` | reset your skin | `skinsrestorer.command.clear`  **¹**
+`/skin update` | updates your set skin | `skinsrestorer.command.update`  **¹**
 PERM | bypass the skinscooldown config | `skinsrestorer.bypasscooldown`
 
 ¹ = OR when SKINWITHOUTPERM= True
