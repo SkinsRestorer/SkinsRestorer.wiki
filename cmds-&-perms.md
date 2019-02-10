@@ -4,16 +4,34 @@ here are skinsrestorer commands.
 - [User cmds](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/wiki/commands#user-commands)
 - [Admin cmds](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/wiki/commands#Admin-Commands)
 - [Old User cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-user-commands)
+- [Old Admin cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-admin-commands)
+
 - [Old Config cmds](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/wiki/commands#Config-Commands)
 
 ## User Commands
 [i] These permissions are for when using NEW permissions system
 [i] for the old permissions system see [Old User cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-user-commands)
 
+Command and aliases | Description | Permissions
+----------------|--------------|-------
+`/skin` | the main command | `wip`
+`/skin <skin name>` | changes your skin | `wip`
+`/skins` | open the skinsmenu | `wip`
+PERM | bypass the skinscooldown config | `wip`
+
 ## Admin Commands
 [i] These permissions are for when using NEW permissions system
-[i] for the old permissions system see [Old User cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-admin-commands)
+[i] for the old permissions system see [Old Admin cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-admin-commands)
 
+Command and aliases | Description | Permissions
+----------------|--------------|-------
+`/sr` | shows the admin command | `WIP`
+`/sr set <player> <skin>` | set's a player skin | `WIP`
+`/sr status` | test the mojang api | `WIP`
+`/sr drop <skin>` | removes the <skin>.SKIN file | `WIP`
+`/sr remove <player>` | removes the <player>.PLAYER file | `WIP`
+`/sr props <player>` | gives the skinprops of the current player | `WIP`
+PERM | bypass the disabledskins list | `WIP`
 
 ## _OLD_ User Commands
 [i] before 13.6 OR when using OLD permission system
