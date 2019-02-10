@@ -8,10 +8,11 @@
 - [Default Config](#default-config)
 
 ### Introduction
-wip
+Because SkinsRestorer does not have a public api, We have a Development proving 2 simple tools for uploading custom png files to SkinsRestorer! 
 
-### how to apply custom skin
+### how to Generate custom skin
 
+#### Skinfile Generator
 we get a lot of questions about how to apply a custom skin, lucky riflowth got you covered!
 
 For small servers we have:
@@ -26,7 +27,7 @@ If your are a **BIG server network and use bungee** we have a website with **aut
 This web app allows your players to uploads .png skin files to the database that are used by SkinsRestorer to allow people can use their own skins without premium account!
 [[Click here for the Github]](https://github.com/riflowth/SkinSystem/)
 
-Alternative:
+#### Manual Generating
 1. make sure the file and cape(optional) are online with a .png link
 2. decode a skin to use the template (for example: [notch](https://sessionserver.mojang.com/session/minecraft/profile/069a79f444e94726a5befca90e38aaf5))
 3. replace it with your skindata and make sure all info matches
