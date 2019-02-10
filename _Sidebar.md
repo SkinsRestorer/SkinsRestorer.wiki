@@ -16,6 +16,6 @@
 
 ### Misc
 
-* Developer Team
+* [Developer Team](https://github.com/SkinsRestorer/SkinsRestorerX/graphs/contributors)
 * Update history
 * Locale and translations
