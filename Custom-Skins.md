@@ -25,6 +25,7 @@ If you will use the web application, upload the skin files in directory where sk
 ### Skin System
 If your are a **BIG server network and use bungee** we have a website with **authme intergration**:
 - [!] Requires MYSQL
+
 "Skin System"
 This web app allows your players to uploads .png skin files to the database that are used by SkinsRestorer to allow people can use their own skins without premium account!
 [[Click here for the Github]](https://github.com/riflowth/SkinSystem/)
