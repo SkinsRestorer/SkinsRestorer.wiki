@@ -33,7 +33,7 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 6. Bungee now has SkinsRestorer installed with the integration of spigot
 7. You may now **Configure SkinsRestorer on Bungee**
 
-- [#] For information to setup / Configure the plugin on Bungee: [NEXST STEP](#Setting-up-SR-for-Bungee-with-Spigot)
+- [#] For information to setup / Configure the plugin using Bungee: [NEXST STEP](#Setting-up-SR-for-Bungee-with-Spigot)
 
 ### Installing Sponge
 
