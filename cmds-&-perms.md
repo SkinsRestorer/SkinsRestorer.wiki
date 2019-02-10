@@ -47,7 +47,7 @@ Command and aliases | Description | Permissions
 PERM | bypass the skinscooldown config | `skinsrestorer.bypasscooldown`
 
 ## _OLD_ Admin Commands
-~ before 13.6 ~
+[i] before 13.6 OR when using OLD permission system
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/sr` | shows the admin command | `skinsrestorer.cmds` or `OP`
