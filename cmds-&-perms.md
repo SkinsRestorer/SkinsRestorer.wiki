@@ -14,10 +14,16 @@ here are skinsrestorer commands.
 
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
-`/skin` | the main command | `wip`
-`/skin <skin name>` | changes your skin | `wip`
-`/skins` | open the skinsmenu | `wip`
-PERM | bypass the skinscooldown config | `wip`
+`/skin` | the main command | `skinsrestorer.command`**¹**
+`/skin <skin name>` | changes your skin | `skinsrestorer.command.set`**¹**
+`/skins` | open the skinsmenu | `skinsrestorer.command.gui`
+`/skin clear` | reset your skin | `skinsrestorer.command.clear`**¹**
+`/skin update` | updates your set skin | `skinsrestorer.command.update`**¹**
+PERM | bypass the skinscooldown config | `skinsrestorer.bypasscooldown`
+
+¹ = OR SKINWITHOUTPERM= True
+
+skin clear integrates with Defaultskins! read more here [wip]
 
 ## Admin Commands
 [i] These permissions are for when using NEW permissions system
@@ -25,7 +31,7 @@ PERM | bypass the skinscooldown config | `wip`
 
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
-`/sr` | shows the admin command | `WIP`
+`/sr` | shows the admin command | `skinsrestorer.admincommand`
 `/sr set <player> <skin>` | set's a player skin | `WIP`
 `/sr status` | test the mojang api | `WIP`
 `/sr drop <skin>` | removes the <skin>.SKIN file | `WIP`
@@ -48,6 +54,7 @@ PERM | bypass the skinscooldown config | `skinsrestorer.bypasscooldown`
 
 ## _OLD_ Admin Commands
 [i] before 13.6 OR when using OLD permission system
+
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/sr` | shows the admin command | `skinsrestorer.cmds` or `OP`
