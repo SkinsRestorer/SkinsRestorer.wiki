@@ -4,7 +4,7 @@
 
 ### Setup
 
-* [Install](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)
+* [installation](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)
 * [Configure](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration)
   * Big Networks
 * Troubleshoot
