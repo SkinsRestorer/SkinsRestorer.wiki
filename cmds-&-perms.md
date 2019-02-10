@@ -9,6 +9,7 @@ here are skinsrestorer commands.
 - [Old Config cmds](#Config-Commands)
 
 ## User Commands
+- [!] Command not working? Read [instalation](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)
 - [#] These permissions are for when using NEW permissions system
 - [#] for the old permissions system see [Old User cmds](#old-user-commands)
 
