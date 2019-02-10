@@ -36,10 +36,10 @@ Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/sr` | shows the admin command | `skinsrestorer.admincommand`
 `/sr status` | test the mojang api | `skinsrestorer.admincommand.status`
-`/sr set <player> <skin>` | set's a player skin | `skinsrestorer.command.set.other`
-`/sr update <player>` | update's a player skin | `skinsrestorer.command.update.other`
-`/sr clear <player> <skin>` | clear's a player skin | `skinsrestorer.command.clear.other`
-`/sr drop <skin>` | removes the <skin>.SKIN file | `skinsrestorer.admincommand.drop`
+`/skin set <player> <skin>` | set's a player skin | `skinsrestorer.command.set.other`
+`/skin update <player>` | update's a player skin | `skinsrestorer.command.update.other`
+`/skin clear <player> <skin>` | clear's a player skin | `skinsrestorer.command.clear.other`
+`/skin drop <skin>` | removes the <skin>.SKIN file | `skinsrestorer.admincommand.drop`
 `/sr props <player>` | gives the skinprops of the current player | `skinsrestorer.admincommand.props`
 `/sr reload` | reload config & Locale | `skinsrestorer.admincommand.props`
 PERM | bypass the disabledskins list | `skinsrestorer.bypassdisabled`
