@@ -1,5 +1,8 @@
 ## Table Of Contents
 - [Basic Troubleshoot](#Basic-Troubleshoot)
+  - [Spigot](#Basic-Spigot-Troubleshooting)
+  - [Bungee](#Basic-Bungee-Troubleshooting)
+
 
 
 ## Basic Troubleshoot
@@ -21,6 +24,7 @@
       For Advanced owners, feel free to check [wip](wip) for what else you can trouble shoot
 
 ### Basic Bungee Troubleshooting 
+wip
 
 ## Advanced Troubleshoot
 
