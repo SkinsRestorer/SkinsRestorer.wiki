@@ -3,15 +3,20 @@ here are skinsrestorer commands.
 ## Table Of Contents
 - [User cmds](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/wiki/commands#user-commands)
 - [Admin cmds](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/wiki/commands#Admin-Commands)
-- [Config cmds](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/wiki/commands#Config-Commands)
+- [Old User cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-user-commands)
+- [Old Config cmds](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro/wiki/commands#Config-Commands)
 
 ## User Commands
+[i] These permissions are for when using NEW permissions system
+[i] for the old permissions system see [Old User cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-user-commands)
 
 ## Admin Commands
+[i] These permissions are for when using NEW permissions system
+[i] for the old permissions system see [Old User cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-admin-commands)
 
-***
 
 ## _OLD_ User Commands
+[i] before 13.6 OR when using OLD permission system
 **note that the skinsmenu and skincooldown bypass are not given on op**
 
 if it says you have no permissions to acces these command make sure to read the **bungee install guide**
@@ -24,6 +29,7 @@ Command and aliases | Description | Permissions
 PERM | bypass the skinscooldown config | `skinsrestorer.bypasscooldown`
 
 ## _OLD_ Admin Commands
+~ before 13.6 ~
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/sr` | shows the admin command | `skinsrestorer.cmds` or `OP`
