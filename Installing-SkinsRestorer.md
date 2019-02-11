@@ -1,7 +1,8 @@
-#Creators notes
-wip (requirements, authors note, how to get help)
+## Creators notes
+In here you can find everything you need for your fill time install of SkinsRestorer as well as the default way for doing so. If you are having issues or questions while installing feel free to ask questions on our [discord](https://discord.gg/sAhVsyU)!
 
 ### Table Of Contents
+- [Requirements](#Requirements)
 - [Installation](#Basic-Installation)
   - [Spigot/Bukkit](#Installation-Spigot)
   - [bungee](#Installation-Bungee)
@@ -10,6 +11,14 @@ wip (requirements, authors note, how to get help)
   - [Setup Spigot](#Setting-up-SR-for-Spigot)
   - [Setup Spigot](#Setting-up-SR-for-Bungee-with-Spigot)
 
+## Requirements
+To be able tho use skinsrestorer on your server, little is needed:
+
+* Java from at least version 8
+* Internet connection on port 80 & 443 & 53
+* A Minecraft servers that is supported [[check overview](https://github.com/SkinsRestorer/SkinsRestorerX/blob/master/README.md)]
+  ^ basic Minecraft server hosting have all this
+ 
 ## Basic Installation
 In here you can read how to set up our plugin SkinsRestorer for Spigot or Bungee network or even for sponge!
 In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
