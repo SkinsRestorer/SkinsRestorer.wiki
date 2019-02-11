@@ -4,9 +4,9 @@ In here you can find everything you need for your fill time install of SkinsRest
 ### Table Of Contents
 - [Requirements](#Requirements)
 - [Installation](#Basic-Installation)
-  - [Spigot/Bukkit](#Installation-Spigot)
-  - [bungee](#Installation-Bungee)
-  - [Sponge](#Installing-Sponge)
+  - [Spigot/Bukkit](#installing-spigot)
+  - [bungee](#installing-Bungee)
+  - [Sponge](#installing-Sponge)
 - [Basic Setup](#Basic-Setup)
   - [Setup Spigot](#Setting-up-SR-for-Spigot)
   - [Setup Spigot](#Setting-up-SR-for-Bungee-with-Spigot)
