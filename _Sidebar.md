@@ -4,10 +4,10 @@
 
 ### Setup
 
-* [install](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)
-* [Configure](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration)
+* [Installation](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)
+* [Configuration](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration)
   * Big Networks
-* [Troubleshoot](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshoot)
+* [Troubleshooting](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshoot)
 * [Commands & permissions](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-&-perms)
 
 ### Features
