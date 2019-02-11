@@ -9,7 +9,7 @@ In here you can find everything you need for your fill time install of SkinsRest
   - [Sponge](#installing-Sponge)
 - [Basic Setup](#Basic-Setup)
   - [Setup Spigot](#Setting-up-SR-for-Spigot)
-  - [Setup Spigot](#Setting-up-SR-for-Bungee-with-Spigot)
+  - [Setup Bungee](#Setting-up-SR-for-Bungee-with-Spigot)
 
 ## Requirements
 To be able tho use skinsrestorer on your server, little is needed:
@@ -52,7 +52,21 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 4. That's it!
 
 ## Basic Setup
-wip
+In this Module we will show you the basics of using skinsrestorer in your server, we will talk about the difrent futures SkinsRestorer can provide for your server.
+
+1. Config the way you like.
+
+each server has its own preference, there are a lot of different configuration options that you can try out.
+
+2. Custom messages
+
+Make SkinsRestorer look like its part of your own server with messages.yml, in here you can even use color codes as well as a desired prefix. 
+
+3. get rid of Steve
+
+With the usage of Default Skins future you can get rid of those noxius steve skins, long live skinsrestorer!
+
+4. 
 
 ### Setting up SR for Spigot
 wip
