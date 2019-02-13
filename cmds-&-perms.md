@@ -10,17 +10,22 @@ here are skinsrestorer commands.
 
 ## User Commands
 - [!] Command not working? Read [instalation](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)
-- [#] These permissions are for when using NEW permissions system
+- [#] These permissions are for when using **NEW** permissions system
 - [#] for the old permissions system see [Old User cmds](#old-user-commands)
 
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/skin` | the main command | `skinsrestorer.command`  **¹**
 `/skin <skin name>` | changes your skin | `skinsrestorer.command.set`  **¹**
+`/skin set <player> <skin>` | set's a **player** skin | `skinsrestorer.command.set.other`
 `/skins` | open the skinsmenu | `skinsrestorer.command.gui`
 `/skin clear` | reset your skin | `skinsrestorer.command.clear`  **¹**
+`/skin clear <player> <skin>` | clear's a **player** skin | `skinsrestorer.command.clear.other`
 `/skin update` | updates your set skin | `skinsrestorer.command.update`  **¹**
+`/skin update <player>` | update's a **player** skin | `skinsrestorer.command.update.other`
+`/skin drop <skin>` | removes the <skin>.SKIN file | `skinsrestorer.admincommand.drop`
 PERM | bypass the skinscooldown config | `skinsrestorer.bypasscooldown`
+PERM | bypass the disabledskins list | `skinsrestorer.bypassdisabled`
 
 ¹ = OR when SKINWITHOUTPERM= True
 
@@ -36,13 +41,9 @@ Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/sr` | shows the admin command | `skinsrestorer.admincommand`
 `/sr status` | test the mojang api | `skinsrestorer.admincommand.status`
-`/skin set <player> <skin>` | set's a player skin | `skinsrestorer.command.set.other`
-`/skin update <player>` | update's a player skin | `skinsrestorer.command.update.other`
-`/skin clear <player> <skin>` | clear's a player skin | `skinsrestorer.command.clear.other`
-`/skin drop <skin>` | removes the <skin>.SKIN file | `skinsrestorer.admincommand.drop`
 `/sr props <player>` | gives the skinprops of the current player | `skinsrestorer.admincommand.props`
 `/sr reload` | reload config & Locale | `skinsrestorer.admincommand.props`
-PERM | bypass the disabledskins list | `skinsrestorer.bypassdisabled`
+
 
 ## _OLD_ User Commands
 [i] before 13.6 OR when using OLD permission system
