@@ -50,6 +50,8 @@ HELP_SR_RELOAD: Reloads the configuration file.
 HELP_SR_STATUS: Checks needed API services for this plugin to work.
 HELP_SR_DROP: Drops the players skin data.
 HELP_SR_PROPS: Displays the players actual skin as properties. to do this.'
+PLAYER_HAS_NO_PERMISSION: '&e[&2SkinsRestorer§e] &4Error&8: &cYou don''t have permission
+  to do this.'
 PLAYER_HAS_NO_PERMISSION_SKIN: '&e[&2SkinsRestorer&e] &4Error&8: &cYou don''t have
   permission to set this skin.'
 SKIN_DISABLED: '&e[&2SkinsRestorer&e] &4Error&8: &cThis skin is disabled by an administrator.'
@@ -87,8 +89,6 @@ PLAYERS_ONLY: '&4These commands are only for players!'
 NOT_PLAYER: '&e[&2SkinsRestorer&e] &4Error&8: &cYou need to be a player!'
 OUTDATED: "&e[&2SkinsRestorer&e] &4You are running an outdated version of SkinsRestorer!\n\
   &cPlease update to the latest version on Spigot: \n&ehttps://www.spigotmc.org/resources/skinsrestorer.2124/"
-PLAYER_HAS_NO_PERMISSION: '&e[&2SkinsRestorer§e] &4Error§8: &cYou don''t have permission
-  to do this.'
 ```
 
 #  command-messages.properties
