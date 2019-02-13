@@ -87,7 +87,7 @@ PLAYERS_ONLY: '&4These commands are only for players!'
 NOT_PLAYER: '&e[&2SkinsRestorer&e] &4Error&8: &cYou need to be a player!'
 OUTDATED: "&e[&2SkinsRestorer&e] &4You are running an outdated version of SkinsRestorer!\n\
   &cPlease update to the latest version on Spigot: \n&ehttps://www.spigotmc.org/resources/skinsrestorer.2124/"
-PLAYER_HAS_NO_PERMISSION: '§e[§2SkinsRestorer§e] §4Error§8: §cYou don''t have permission
+PLAYER_HAS_NO_PERMISSION: '&e[&2SkinsRestorer§e] &4Error§8: &cYou don''t have permission
   to do this.'
 ```
 
