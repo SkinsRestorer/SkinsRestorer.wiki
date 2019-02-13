@@ -2,6 +2,9 @@
 ### Table Of Contents
 
 - [supported files](#supported-files)
+  - [help messages](#help-messages)
+  - [#permissions-messages](#permissions-messages)
+  - [#other-useful-messages](#other-useful-messages)
 
 Default values:
 - [Messages.yml](#messagesyml)
@@ -11,6 +14,12 @@ Default values:
 
 we support the default file, i guess...
 -MojangFTW
+
+### help messages
+
+### permissions messages
+
+### other useful messages
 
 
 # messages.yml
