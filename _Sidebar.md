@@ -6,7 +6,7 @@
 
 * [Installation](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)
 * [Configuration](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration)
-  * Big Networks
+* [Locale and translations](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Locale-and-Translations)
 * [Troubleshooting](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshoot)
 * [Commands & permissions](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-&-perms)
 
@@ -20,7 +20,6 @@
 
 * [Developer Team](https://github.com/SkinsRestorer/SkinsRestorerX/graphs/contributors)
 * [Update history](https://www.spigotmc.org/resources/skinsrestorer.2124/updates)
-* [Locale and translations](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Locale-and-Translations)
 * [Wiki Activity](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/_history)
 ***
 [![GitHub last commit](https://img.shields.io/github/last-commit/SkinsRestorer/SkinsRestorerX.svg)](https://github.com/SkinsRestorer/SkinsRestorerX/commits/master) 
