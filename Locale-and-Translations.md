@@ -1,19 +1,13 @@
 
 ### Table Of Contents
 
-- [supported files](#supported-files)
-  - [help messages](#help-messages)
-  - [#permissions-messages](#permissions-messages)
-  - [#other-useful-messages](#other-useful-messages)
+- [Help messages](#help-messages)
+- [Permissions messages](#permissions-messages)
+- [Other useful messages](#other-useful-messages)
 
 Default values:
 - [Messages.yml](#messagesyml)
 - [Command-messages.properties](#command-messagesproperties)
-
-#### supported files
-
-we support the default file, i guess...
--MojangFTW
 
 ### help messages
 messages.yml:
