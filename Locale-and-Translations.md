@@ -3,9 +3,104 @@
 
 - [supported files](#supported-files)
 
+Default values:
+- [Messages.yml](#messagesyml)
+- [Command-messages.properties](#command-messagesproperties)
+
 #### supported files
 
 we support the default file, i guess...
 -MojangFTW
 
 
+# messages.yml
+```yml
+HELP_SKIN_CLEAR: Clears your skin.
+HELP_SKIN_CLEAR_OTHER: Clears the skin of another player.
+HELP_SKIN_UPDATE: Updates your skin.
+HELP_SKIN_UPDATE_OTHER: Updates the skin of another player.
+HELP_SKIN_SET: Sets your skin.
+HELP_SKIN_SET_OTHER: Sets the skin of another player.
+HELP_SR_RELOAD: Reloads the configuration file.
+HELP_SR_STATUS: Checks needed API services for this plugin to work.
+HELP_SR_DROP: Drops the players skin data.
+HELP_SR_PROPS: Displays the players actual skin as properties. to do this.'
+PLAYER_HAS_NO_PERMISSION_SKIN: '&e[&2SkinsRestorer&e] &4Error&8: &cYou don''t have
+  permission to set this skin.'
+SKIN_DISABLED: '&e[&2SkinsRestorer&e] &4Error&8: &cThis skin is disabled by an administrator.'
+NOT_PREMIUM: '&e[&2SkinsRestorer&e] &4Error&8: &cPremium player with that name does
+  not exist.'
+NOT_ONLINE: '&e[&2SkinsRestorer&e] &4Error&8: &cPlayer is not online!'
+INVALID_PLAYER: '&e[&2SkinsRestorer&e] &4Error&8: &c%player is not a valid username.'
+SKIN_COOLDOWN_NEW: '&e[&2SkinsRestorer&e] &4Error&8: &cYou can change your skin again
+  in &e%s &cseconds.'
+SKIN_CHANGE_SUCCESS: '&e[&2SkinsRestorer&e] &2Your skin has been changed.'
+SKIN_CLEAR_SUCCESS: '&e[&2SkinsRestorer&e] &2Your skin has been cleared.'
+SKIN_CLEAR_ISSUER: '&e[&2SkinsRestorer&e] &2Skin cleared for player %player.'
+SUCCESS_UPDATING_SKIN: '&e[&2SkinsRestorer&e] &2Your skin has been updated.'
+SUCCESS_UPDATING_SKIN_OTHER: '&e[&2SkinsRestorer&e] &2Skin updated for player %player.'
+ERROR_UPDATING_SKIN: '&e[&2SkinsRestorer&e] &4Error&8: &cAn error happened while updating
+  your skin. Please try again later!'
+GENERIC_ERROR: '&e[&2SkinsRestorer&e] &4Error&8: &cAn error occurred while requesting
+  skin data, please try again later!'
+WAIT_A_MINUTE: '&e[&2SkinsRestorer&e] &4Error&8: &cPlease wait a minute before requesting
+  that skin again. (Rate Limited)'
+MENU_OPEN: '&2Opening the skins menu...'
+NEXT_PAGE: '&a&l»&7 Next Page&a&l »'
+PREVIOUS_PAGE: '&e&l»&7 Previous Page&e&l «'
+REMOVE_SKIN: '&c&l»&7 Remove Skin&c&l »'
+SELECT_SKIN: '&2Click to select this skin'
+ADMIN_SET_SKIN: '&e[&2SkinsRestorer&e] &2You set %player''s skin.'
+SKIN_DATA_DROPPED: '&e[&2SkinsRestorer&e] &2Skin data for player %player dropped.'
+STATUS_OK: '&e[&2SkinsRestorer&e] &2Mojang API connection successful!'
+ALT_API_FAILED: '&e[&2SkinsRestorer&e] &4Error&8: &cSkin Data API is overloaded, please
+  try again later!'
+NO_SKIN_DATA: '&e[&2SkinsRestorer&e] &4Error&8: &cNo skin data acquired! Does this
+  player have a skin?'
+RELOAD: '&e[&2SkinsRestorer&e] &2Config and Locale has been reloaded!'
+PLAYERS_ONLY: '&4These commands are only for players!'
+NOT_PLAYER: '&e[&2SkinsRestorer&e] &4Error&8: &cYou need to be a player!'
+OUTDATED: "&e[&2SkinsRestorer&e] &4You are running an outdated version of SkinsRestorer!\n\
+  &cPlease update to the latest version on Spigot: \n&ehttps://www.spigotmc.org/resources/skinsrestorer.2124/"
+PLAYER_HAS_NO_PERMISSION: '§e[§2SkinsRestorer§e] §4Error§8: §cYou don''t have permission
+  to do this.'
+```
+
+#  command-messages.properties
+
+```yml
+##############################
+#  SkinsRestorer help msg    #
+#  Generated on 13.6         #
+##############################
+#
+# We from SRTeam thank you for using our plugin!
+#
+# For more information about messages        -> https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Locale-and-Translations/
+# For Advanced help or other go to our Discord: https://discord.me/SkinsRestorer/
+acf-core.permission_denied = &3[&2&lSkinsRestorer&r&3] I'm sorry, but you do not have permission to perform this command.
+acf-core.error_generic_logged = &e[&2SkinsRestorer&e] &4An error occurred. This problem has been logged. Sorry for the inconvenience.
+acf-core.unknown_command = Unknown Command, please type <c2>/help</c2>
+acf-core.invalid_syntax = Usage: <c2>{command}</c2> <c3>{syntax}</c3>
+acf-core.error_prefix = Error: {message}
+acf-core.error_performing_command = I'm sorry, but there was an error performing this command.
+acf-core.info_message = {message}
+acf-core.please_specify_one_of = &e[&2SkinsRestorer&e] &4Error&8: &cPlease specify one of (<c2>{valid}</c2>).
+acf-core.not_allowed_on_console = [SkinsRestorer] Error: Console may not execute this command.
+acf-core.could_not_find_player = &e[&2SkinsRestorer&e] &4Error&8: &cCould not find a player by the name&4: <c2>{search}</c2>
+acf-core.no_command_matched_search = &e[&2SkinsRestorer&e] &4Error&8: &cnot such command&4: <c2>{search}</c2>.
+acf-core.help_page_information = - Showing page <c2>{page}</c2> of <c2>{totalpages}</c2> (<c3>{results}</c3> results).
+acf-core.help_no_results = &e[&2SkinsRestorer&e] &4Error&8: &cNo more results&4.
+acf-core.help_header = &3[&2&lSkinsRestorer&r&3] &7- &bShowing help for &a{commandprefix}{command}&7.
+acf-core.help_format = &2  &2{command} &a{parameters} &7{separator}&7 &f{description}
+acf-core.help_detailed_header = &3[&2&lSkinsRestorer&r&3] &7- <c1>Showing info for </c1><c2>{commandprefix}{command}</c2>
+acf-core.help_detailed_command_format = <c1>{command}</c1> <c2>{parameters}</c2> <c3>{separator} {description}</c3>
+acf-core.help_detailed_parameter_format = <c2>{name}</c2>: <c3>{description}</c3>
+acf-core.help_search_header = &3[&2&lSkinsRestorer&r&3] &7- &bCommands matching <c2>{commandprefix}{command} {search}</c2>
+acf-minecraft.username_too_short = Error: Username too short, must be at least three characters.
+acf-minecraft.is_not_a_valid_name = Error: <c2>{name}</c2> is not a valid username.
+acf-minecraft.multiple_players_match = &e[&2SkinsRestorer&e] &4Error&8: &cMultiple players matched <c2>{search}</c2> <c3>({all})</c3>&c, please be more specific.
+acf-minecraft.no_player_found_server = &e[&2SkinsRestorer&e] &4Error&8: &cNo player matching <c2>{search}</c2> is connected to this server.
+acf-minecraft.no_player_found_offline = &e[&2SkinsRestorer&e] &4Error&8: &cNo player matching <c2>{search}</c2> could be found.
+acf-minecraft.no_player_found = &e[&2SkinsRestorer&e] &4Error&8: &cNo player matching <c2>{search}</c2> could be found.
+```
