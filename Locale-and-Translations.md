@@ -16,8 +16,24 @@ we support the default file, i guess...
 -MojangFTW
 
 ### help messages
+messages.yml:
+First 10 lines
+
+command-messages.properties:
+```
+acf-core.no_command_matched_search = &e[&2SkinsRestorer&e] &4Error&8: &cnot such command&4: <c2>{search}</c2>.
+acf-core.help_page_information = - Showing page <c2>{page}</c2> of <c2>{totalpages}</c2> (<c3>{results}</c3> results).
+acf-core.help_no_results = &e[&2SkinsRestorer&e] &4Error&8: &cNo more results&4.
+acf-core.help_header = &3[&2&lSkinsRestorer&r&3] &7- &bShowing help for &a{commandprefix}{command}&7.
+acf-core.help_format = &2  &2{command} &a{parameters} &7{separator}&7 &f{description}
+acf-core.help_detailed_header = &3[&2&lSkinsRestorer&r&3] &7- <c1>Showing info for </c1><c2>{commandprefix}{command}</c2>
+acf-core.help_detailed_command_format = <c1>{command}</c1> <c2>{parameters}</c2> <c3>{separator} {description}</c3>
+acf-core.help_detailed_parameter_format = <c2>{name}</c2>: <c3>{description}</c3>
+acf-core.help_search_header = &3[&2&lSkinsRestorer&r&3] &7- &bCommands matching <c2>{commandprefix}{command} {search}</c2>
+```
 
 ### permissions messages
+- PLAYER_HAS_NO_PERMISSION_SKIN: 
 
 ### other useful messages
 
@@ -77,7 +93,7 @@ PLAYER_HAS_NO_PERMISSION: '§e[§2SkinsRestorer§e] §4Error§8: §cYou don''t h
 
 #  command-messages.properties
 
-```yml
+```
 ##############################
 #  SkinsRestorer help msg    #
 #  Generated on 13.6         #
