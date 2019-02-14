@@ -1,7 +1,9 @@
 ![](http://i.imgur.com/WsKJtUWg.png)
 Welcome to SkinsRestorer Official wiki page!. in here you will (likely) find all the questions and info you need, and how to make best usage of it, so hop on and get started now: [[Setup Instruction's](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)]
 
-🙋if you need help with skinsrestorer join our [[discord](https://discord.me/skinsrestorer)] or read our [[Troubleshoot](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshoot)]
+🙋If you need help with skinsrestorer join our [[discord](https://discord.me/skinsrestorer)] or read our [[Troubleshoot guide](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshoot)]
+
+-  [**!**] for new 13.6 Perms info, [[Click Here](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-&-perms)] [**!**]
 
 # About Skinsrestorer
 
