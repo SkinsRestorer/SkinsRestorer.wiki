@@ -1,16 +1,18 @@
 here are skinsrestorer commands.
 
 ## Table Of Contents
-- [User cmds](#user-commands)
-- [Admin cmds](#Admin-Commands)
+13.6:
+- [New Commands](#new-136-commands)
+
+13.5.3 & below:
 - [Old User cmds](#old-user-commands)
 - [Old Admin cmds](#old-admin-commands)
 
 - [Old Config cmds](#Config-Commands)
 
-## User Commands
+## New 13.6 Commands
 - [!] Command not working? Read [instalation](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)
-- [#] These permissions are for when using **NEW** permissions system
+- [#] These permissions are for when using **13.6 +** permissions system
 - [#] for the old permissions system see [Old User cmds](#old-user-commands)
 
 Command and aliases | Description | Permissions
@@ -23,24 +25,18 @@ Command and aliases | Description | Permissions
 `/skin clear <player> <skin>` | clear's a **player** skin | `skinsrestorer.command.clear.other`
 `/skin update` | updates your set skin | `skinsrestorer.command.update`  **¹**
 `/skin update <player>` | update's a **player** skin | `skinsrestorer.command.update.other`
-`/skin drop <skin>` | removes the <skin>.SKIN file | `skinsrestorer.admincommand.drop`
 PERM | bypass the skinscooldown config | `skinsrestorer.bypasscooldown`
 PERM | bypass the disabledskins list | `skinsrestorer.bypassdisabled`
 
 ¹ = OR when SKINWITHOUTPERM= True
 
-skin clear integrates with Defaultskins! read more here [wip]
-
-## Admin Commands
-- [#] These permissions are for when using NEW permissions system
-- [#] for the old permissions system see [Old Admin cmds](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-%26-perms/#old-admin-commands)
 - [!] /sr reload ONLY works for some config options, mysql for example needs a FULL RESTART to apply
-
 
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/sr` | shows the admin command | `skinsrestorer.admincommand`
 `/sr status` | test the mojang api | `skinsrestorer.admincommand.status`
+`/skin drop <skin>` | removes the <skin>.SKIN file | `skinsrestorer.admincommand.drop`
 `/sr props <player>` | gives the skinprops of the current player | `skinsrestorer.admincommand.props`
 `/sr reload` | reload config & Locale | `skinsrestorer.admincommand.props`
 
@@ -72,9 +68,8 @@ Command and aliases | Description | Permissions
 PERM | bypass the disabledskins list | `skinsrestorer.bypassdisabled` or `OP`
 
 ## Config Commands
-**note read config guide**
 
-config commands have been removed on version 13.4
+**config commands have been removed on version 13.4**
 
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
