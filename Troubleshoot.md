@@ -5,7 +5,8 @@
   - [Spigot](#Basic-Spigot-Troubleshooting)
   - [Bungee](#Basic-Bungee-Troubleshooting)
 
-
+- [Advanced troubleshooting](#advanced-troubleshoot)
+  - [Skins wont download](#skins-wont-download)
 
 ## Basic Troubleshoot
 
@@ -41,4 +42,12 @@
       For Advanced owners, feel free to check [Advanced Troubleshoot](#Advanced-Troubleshoot) for what else you can trouble shoot
 
 ## Advanced Troubleshoot
+
+### Skins wont download
+If skins do not show up in your skins folder after running the command, this might be a indication that your server can not establish connection to the services we need.
+
+Requirements for SkinsRestorer connection are:
+
+https://api.mojang.com/ tcp port 443 80 53
+https://sessionserver.mojang.com/ tcp port 443 80 53
 
