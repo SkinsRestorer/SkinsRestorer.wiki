@@ -1,5 +1,5 @@
 ## Creators notes
-In here you can find everything you need for your full time install of SkinsRestorer as well as the recommended way of doing so. If you are having issues or questions while installing feel free to ask questions on our [discord server](https://discord.gg/sAhVsyU).
+In here you can find everything you need for your first time installation of SkinsRestorer as well as the recommended way of doing so. If you are having issues or questions while installing feel free to ask questions on our [discord server](https://discord.gg/sAhVsyU).
 
 ### Table Of Contents
 - [Requirements](#Requirements)
@@ -15,8 +15,8 @@ In here you can find everything you need for your full time install of SkinsRest
 To be able tho use SkinsRestorer on your server, little is needed:
 
 * Java from at least version 8
-* Internet connection via ports 80 (http) & 443 (https) & 53 (dns requests)
-* Minecraft server versions and variants that are supported [[check overview](https://github.com/SkinsRestorer/SkinsRestorerX/blob/master/README.md)]
+* Internet connection through ports 80 (http) & 443 (https) & 53 (dns requests)
+* Minecraft server versions and variants that we support [[check overview](https://github.com/SkinsRestorer/SkinsRestorerX/blob/master/README.md)]
   ^ Most Minecraft server hosting companies have all of this
  
 ## Basic Installation
