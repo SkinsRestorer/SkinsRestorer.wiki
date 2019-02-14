@@ -6,7 +6,9 @@
   - [Bungee](#Basic-Bungee-Troubleshooting)
 
 - [Advanced troubleshooting](#advanced-troubleshoot)
-  - [Skins wont download](#skins-wont-download)
+  
+     If skins wont download, see:
+  - [connection](#connection)
 
 ## Basic Troubleshoot
 
@@ -43,7 +45,7 @@
 
 ## Advanced Troubleshoot
 
-### Skins wont download
+### Connection
 If skins do not show up in your skins folder after running the command, this might be a indication that your server can not establish connection to the services we need.
 
 Requirements for SkinsRestorer connection are:
