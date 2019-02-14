@@ -3,7 +3,7 @@ Welcome to SkinsRestorer Official wiki page!. in here you will (likely) find all
 
 🙋If you need help with skinsrestorer join our [[discord](https://discord.me/skinsrestorer)] or read our [[Troubleshoot guide](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshoot)]
 
--  [**!**] for new 13.6 Perms info, [[Click Here](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-&-perms)] [**!**]
+-  [**!**] for new 13.6 Perms info, [[Click Here](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-&-perms#new-136-commands)] [**!**]
 
 # About Skinsrestorer
 
