@@ -4,7 +4,6 @@ here are skinsrestorer commands.
 13.6:
 - [New Commands](#new-136-commands)
 
-
 13.5.3 & below:
 - [Old User cmds](#old-user-commands)
 - [Old Admin cmds](#old-admin-commands)
@@ -42,6 +41,7 @@ Command and aliases | Description | Permissions
 `/sr reload` | reload config & Locale | `skinsrestorer.admincommand.props`
 
 
+
 ## _OLD_ User Commands
 [i] before 13.6 OR when using OLD permission system
 **note that the skinsmenu and skincooldown bypass are not given on op**
@@ -54,7 +54,8 @@ Command and aliases | Description | Permissions
 `/skin <skin name>` | changes your skin | `skinsrestorer.playercmds` or `OP`
 `/skins` | open the skinsmenu | `skinsrestorer.playercmds.menu`
 PERM | bypass the skinscooldown config | `skinsrestorer.bypasscooldown`
-
+ 
+ 
 ## _OLD_ Admin Commands
 [i] before 13.6 OR when using OLD permission system
 
