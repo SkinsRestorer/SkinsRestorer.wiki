@@ -51,5 +51,6 @@ If skins do not show up in your skins folder after running the command, this mig
 Requirements for SkinsRestorer connection are:
 
 https://api.mojang.com/ tcp port 443 80 53
+
 https://sessionserver.mojang.com/ tcp port 443 80 53
 
