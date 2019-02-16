@@ -52,7 +52,8 @@ SKIN_DISABLED: '&e[&2SkinsRestorer&e] &4Error&8: &cThis skin is disabled by an a
 acf-core.permission_denied = &3[&2&lSkinsRestorer&r&3] &cI'm sorry, but you do not have permission to perform this command.
 
 ```
-
+### Success messages
+wip
 
 ### other useful messages
 
