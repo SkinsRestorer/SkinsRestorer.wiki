@@ -58,7 +58,7 @@ SkinsRestorer has Difrent Success messages when using different commands
 
 Command and aliases | Description | Locale
 ----------------|--------------|-------
-`/skin` | changing a skin successfully | `SKIN_CHANGE_SUCCESS`
+`/skin <skin>` | changing a skin successfully | `SKIN_CHANGE_SUCCESS`
 `/skin set <player>` | set a player skin | `ADMIN_SET_SKIN`
 `/skin clear` | clearing your skin successfully | `SKIN_CLEAR_SUCCESS`
 `/skin clear <player>` | clearing a player skin successfully | `SKIN_CLEAR_ISSUER`
