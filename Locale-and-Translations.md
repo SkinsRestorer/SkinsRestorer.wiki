@@ -73,10 +73,6 @@ NOT_PREMIUM: '&e[&2SkinsRestorer&e] &4Error&8: &cPremium player with that name d
   not exist.'
 SKIN_COOLDOWN_NEW: '&e[&2SkinsRestorer&e] &4Error&8: &cYou can change your skin again
   in &e%s &cseconds.'
-SKIN_CHANGE_SUCCESS: '&e[&2SkinsRestorer&e] &2Your skin has been changed.'
-SKIN_CLEAR_SUCCESS: '&e[&2SkinsRestorer&e] &2Your skin has been cleared.'
-SKIN_CLEAR_ISSUER: '&e[&2SkinsRestorer&e] &2Skin cleared for player %player.'
-SUCCESS_UPDATING_SKIN: '&e[&2SkinsRestorer&e] &2Your skin has been updated.'
 WAIT_A_MINUTE: '&e[&2SkinsRestorer&e] &4Error&8: &cPlease wait a minute before requesting
   that skin again. (Rate Limited)'
 ```
