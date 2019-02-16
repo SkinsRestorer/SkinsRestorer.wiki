@@ -3,6 +3,7 @@
 
 - [Help messages](#help-messages)
 - [Permissions messages](#permissions-messages)
+- [Success Messages](#success-messages)
 - [Other useful messages](#other-useful-messages)
 
 Default values:
