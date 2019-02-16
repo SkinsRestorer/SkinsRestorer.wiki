@@ -53,7 +53,17 @@ acf-core.permission_denied = &3[&2&lSkinsRestorer&r&3] &cI'm sorry, but you do n
 
 ```
 ### Success messages
-wip
+
+SkinsRestorer has Difrent Success messages when using different commands
+
+Command and aliases | Description | Locale
+----------------|--------------|-------
+`/skin` | changing a skin successfully | `SKIN_CHANGE_SUCCESS`
+`/skin set <player>` | set a player skin | `ADMIN_SET_SKIN`
+`/skin clear` | clearing your skin successfully | `SKIN_CLEAR_SUCCESS`
+`/skin clear <player>` | clearing a player skin successfully | `SKIN_CLEAR_ISSUER`
+`/sr drop <player>` | dropped skindata successfully | `SKIN_DATA_DROPPED`
+
 
 ### other useful messages
 
