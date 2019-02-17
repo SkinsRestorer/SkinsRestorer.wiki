@@ -10,7 +10,7 @@ Default values:
 - [Messages.yml](#messagesyml)
 - [Command-messages.properties](#command-messagesproperties)
 
-### help messages
+## help messages
 
 In this section we will explain how you can change default help section
 
@@ -18,7 +18,7 @@ In this section we will explain how you can change default help section
 
 ![](https://i.imgur.com/3AlhV5D.png)
 
-messages.yml: The first 10 lines are the `{description}` of the `acf-core.help_format`
+`plugins/SkinsRestorer/messages.yml` First 10 lines are the `{description}` of the `acf-core.help_format`
 ```yml
 HELP_SKIN_CLEAR: Clears your skin.
 HELP_SKIN_CLEAR_OTHER: Clears the skin of another player.
@@ -38,6 +38,13 @@ command-messages.properties:
 ![](https://i.imgur.com/DUnadqC.png)
 
 This is how the format looks like. as you can see, `acf-core.help_header` & `acf-core.help_format` are used with the `/skin`
+
+![](https://i.imgur.com/hqUxnY6.png)
+
+When performing a wrong command, this is how it will tell you:
+1. warning: `acf-core.no_command_matched_search`
+2. search command matching: `acf-core.help_search_header`
+3. matching commands in `acf-core.help_format` format
 ```
 acf-core.no_command_matched_search = &e[&2SkinsRestorer&e] &4Error&8: &cnot such command&4: <c2>{search}</c2>.
 acf-core.help_page_information = - Showing page <c2>{page}</c2> of <c2>{totalpages}</c2> (<c3>{results}</c3> results).
@@ -50,7 +57,7 @@ acf-core.help_detailed_parameter_format = <c2>{name}</c2>: <c3>{description}</c3
 acf-core.help_search_header = &3[&2&lSkinsRestorer&r&3] &7- &bCommands matching <c2>{commandprefix}{command} {search}</c2>
 ```
 
-### permissions messages
+## permissions messages
 
 ```yml
 PLAYER_HAS_NO_PERMISSION: '&e[&2SkinsRestorer§e] &4Error&8: &cYou don''t have permission
@@ -64,7 +71,7 @@ SKIN_DISABLED: '&e[&2SkinsRestorer&e] &4Error&8: &cThis skin is disabled by an a
 acf-core.permission_denied = &3[&2&lSkinsRestorer&r&3] &cI'm sorry, but you do not have permission to perform this command.
 
 ```
-### Success messages
+## Success messages
 
 SkinsRestorer has Difrent Success messages when using different commands
 
@@ -77,7 +84,7 @@ Command and aliases | Description | Locale
 `/sr drop <player>` | dropped skindata successfully | `SKIN_DATA_DROPPED`
 
 
-### other useful messages
+## other useful messages
 
 ```yml
 NOT_PREMIUM: '&e[&2SkinsRestorer&e] &4Error&8: &cPremium player with that name does
