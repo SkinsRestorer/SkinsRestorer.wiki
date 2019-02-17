@@ -11,8 +11,14 @@ Default values:
 - [Command-messages.properties](#command-messagesproperties)
 
 ### help messages
-messages.yml:
-First 10 lines:
+
+In this section we will explain how you can change default help section
+
+***
+
+![](https://i.imgur.com/3AlhV5D.png)
+
+messages.yml: The first 10 lines are the `{description}` of the `acf-core.help_format`
 ```yml
 HELP_SKIN_CLEAR: Clears your skin.
 HELP_SKIN_CLEAR_OTHER: Clears the skin of another player.
@@ -26,7 +32,12 @@ HELP_SR_DROP: Drops the players skin data.
 HELP_SR_PROPS: Displays the players actual skin as properties. to do this.'
 ```
 
+***
 command-messages.properties:
+
+![](https://i.imgur.com/DUnadqC.png)
+
+This is how the format looks like. as you can see, `acf-core.help_header` & `acf-core.help_format` are used with the `/skin`
 ```
 acf-core.no_command_matched_search = &e[&2SkinsRestorer&e] &4Error&8: &cnot such command&4: <c2>{search}</c2>.
 acf-core.help_page_information = - Showing page <c2>{page}</c2> of <c2>{totalpages}</c2> (<c3>{results}</c3> results).
