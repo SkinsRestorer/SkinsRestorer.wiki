@@ -110,3 +110,6 @@ NoSkinIfLoginCanceled: true
 # github: https://github.com/SkinsRestorer/SkinsRestorerX/
 # discord: https://discord.me/SkinsRestorer/
 ```
+
+(todo:)
+- Default skins
