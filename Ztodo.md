@@ -1,1 +1,1 @@
--
+- update also both when installing bungee
