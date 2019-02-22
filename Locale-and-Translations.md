@@ -5,6 +5,7 @@
 - [Permissions messages](#permissions-messages)
 - [Success Messages](#success-messages)
 - [Other useful messages](#other-useful-messages)
+- [old help](#old-help)
 
 Default values:
 - [Messages.yml](#messagesyml)
@@ -12,7 +13,8 @@ Default values:
 
 ## help messages
 
-In this section we will explain how you can change default help section
+In this section we will explain how you can change the new command system
+
 
 ***
 
@@ -94,6 +96,12 @@ SKIN_COOLDOWN_NEW: '&e[&2SkinsRestorer&e] &4Error&8: &cYou can change your skin 
 WAIT_A_MINUTE: '&e[&2SkinsRestorer&e] &4Error&8: &cPlease wait a minute before requesting
   that skin again. (Rate Limited)'
 ```
+
+### Old Help
+
+If you set `UseOldSkinHelp: true` you are able to use the pre 13.6 help system in `messages.yml` -> HELP_PLAYER 
+
+wip
 
 # messages.yml
 ```yml
