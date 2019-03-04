@@ -54,3 +54,5 @@ https://api.mojang.com/ tcp port 443 80 53
 
 https://sessionserver.mojang.com/ tcp port 443 80 53
 
+If you are running the moost recent version of skinsrestorer you can do /sr status to see the status of your connection.
+
