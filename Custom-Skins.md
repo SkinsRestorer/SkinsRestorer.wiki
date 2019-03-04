@@ -1,9 +1,9 @@
 ### Table Of Contents
 - [Introduction](#Introduction)
    
-   =  [how to apply custom skin](#how-to-apply-custom-skin)
+   -  [how to apply custom skin](#how-to-apply-custom-skin)
    
-   =  [apply custom default skins](#apply-custom-default-skins)
+   -  [apply custom default skins](#apply-custom-default-skins)
     
 - [Default Config](#default-config)
 
