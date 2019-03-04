@@ -12,7 +12,7 @@ here are skinsrestorer commands.
 
 ## New 13.6 Commands
 - [!] Command not working? Read [instalation](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)
-- [#] These permissions are for when using new **13.6 +** cmds & permissions system
+- [#] These permissions are for when using new **13.6+** cmds & permissions system
 - [#] for the old permissions system see [Old User cmds](#old-user-commands)
 
 Command and aliases | Description | Permissions
