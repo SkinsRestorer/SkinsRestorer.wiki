@@ -15,6 +15,8 @@ here are skinsrestorer commands.
 - [#] These permissions are for when using new **13.6+** cmds & permissions system
 - [#] for the old permissions system see [Old User cmds](#old-user-commands)
 
+- [!] only works with `NewPermissions: true` (if false see old perms!)
+
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/skin` | the main command | `skinsrestorer.command`  **¹**
