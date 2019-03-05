@@ -39,7 +39,7 @@ Command and aliases | Description | Permissions
 `/sr` | shows the admin command | `skinsrestorer.admincommand`
 `/sr status` | test the mojang api | `skinsrestorer.admincommand.status`
 `/skin drop <skin>` | removes the <skin>.SKIN file | `skinsrestorer.admincommand.drop`
-`/sr props <player>` | gives the skinprops of the current player | `skinsrestorer.admincommand.props`
+`/sr props <player>` | gives the skinprops of the player | `skinsrestorer.admincommand.props`
 `/sr reload` | reload config & Locale | `skinsrestorer.admincommand.props`
 
 
