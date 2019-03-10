@@ -17,7 +17,7 @@
   * [Skin system](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Custom-Skins#skin-system)
 
 ### Misc
-
+* [.skin explained](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/About-.skin-&-.player)
 * [Developer Team](https://github.com/SkinsRestorer/SkinsRestorerX/graphs/contributors)
 * [Update history](https://www.spigotmc.org/resources/skinsrestorer.2124/updates)
 * [Wiki Activity](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/_history)
