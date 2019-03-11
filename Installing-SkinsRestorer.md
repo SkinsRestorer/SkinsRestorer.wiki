@@ -27,7 +27,7 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 
 1. Download the latest version from https://www.spigotmc.org/resources/skinsrestorer.2124/
 2. Place the SkinsRestorer.jar in the ./plugins/ folder.
-3. Restart the server. (Only use `/restart` or `/stop` Do NOT use `/reload`, As `/reload` will break SR!)
+3. Restart the server. (Only use `/restart` or `/stop` Do NOT use `/reload`, As `/reload` will break SR!)[Plugman is also not supported]
 4. Thats it! Our plugin should now show in /plugins folder
 
 - [#] For information to setup / Configure the plugin: [NEXT STEP](#Setting-up-SR-for-Spigot)
@@ -39,6 +39,7 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 3. Place the plugin in ./plugins/ folder of every **BungeeCord** server.
 4. Check & set on **every Spigot** server `spigot.yml` -> `bungeecord: true`
 5. Restart (`/restart` or `/stop`) all servers
+[Plugman or /reload are NOT supported, use /stop or /end]
 6. BungeeCord now has SkinsRestorer installed with the integration of Spigot
 7. You may now **Configure SkinsRestorer on Bungee** (BungeeCord plugins folder `/plugins/SkinsRestorer`)
 
