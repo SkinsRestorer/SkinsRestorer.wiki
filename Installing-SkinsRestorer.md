@@ -27,7 +27,7 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 
 1. Download the latest version from https://www.spigotmc.org/resources/skinsrestorer.2124/
 2. Place the SkinsRestorer.jar in the ./plugins/ folder.
-3. Restart the server. (Do `/restart` or `/stop` not `/reload` - `/reload` command is **bad**)
+3. Restart the server. (Only use `/restart` or `/stop` Do NOT use `/reload`, As `/reload` will break SR!)
 4. Thats it! Our plugin should now show in /plugins folder
 
 - [#] For information to setup / Configure the plugin: [NEXT STEP](#Setting-up-SR-for-Spigot)
