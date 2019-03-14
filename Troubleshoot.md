@@ -67,6 +67,7 @@ You can see this when you for example change a skin and you see the chunks reloa
 - MundoSK
 - scripting plugins in general
 - some mods
+- plugins that use Protocolib
 
 To figure IF its a plugin incompatibility best thing to do is running your server with skinsrestorer as the only plugin and see if it than works. if so you can try adding plugins and check each time if the plugin still works. this way you can identify the plugin that might cause this.  
 
