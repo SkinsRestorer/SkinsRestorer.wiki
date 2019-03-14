@@ -11,11 +11,15 @@ here are skinsrestorer commands.
 - [Old Config cmds](#Config-Commands)
 
 ## New 13.6 Commands
-- [!] Command not working? Read [instalation](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)
-- [#] These permissions are for when using new **13.6+** cmds & permissions system
-- [#] for the old permissions system see [Old User cmds](#old-user-commands)
 
-- [!] only works with `NewPermissions: true` (if false see old perms!)
+Below is a list with commands and permissions. For each permission you need to have the parent permission. so for example:
+
+If you wish to give a player "`skinsrestorer.command.set.other`" make sure you did also give BOTH `skinsrestorer.command.set` permission and the main "`skinsrestorer.command`" permission
+ 
+- [!] Command not working? Read [instalation](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)
+- [#] These permissions are for when using new **13.6+** cmds & permissions system. For the old permissions system see [Old User cmds](#old-user-commands)
+
+- [!] Only works with `NewPermissions: true` (if false see old perms!)
 
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
