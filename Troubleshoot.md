@@ -10,6 +10,9 @@
      If skins wont download, see:
   - [connection](#connection)
 
+     If skins wont apply but do download see:
+  - [plugin incompatibility](#plugin-incompatibility)
+
 ## Basic Troubleshoot
 
 ### Basic Spigot Troubleshooting
