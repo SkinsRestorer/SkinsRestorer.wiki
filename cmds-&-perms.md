@@ -8,7 +8,7 @@ here are skinsrestorer commands.
 - [Old User cmds](#old-user-commands)
 - [Old Admin cmds](#old-admin-commands)
 
-- [Old Config cmds](#Config-Commands)
+- [Old Config cmds (Before v13.4)](#Config-Commands)
 
 ## New 13.6 Commands
 
