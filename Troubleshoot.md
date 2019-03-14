@@ -43,10 +43,12 @@
       If you are a Basic server owner you can ask for support on our: [Discord](https://discord.me/skinsrestorer) or on [Our spigot](https://www.spigotmc.org/threads/skinsrestorer.37225/)
       For Advanced owners, feel free to check [Advanced Troubleshoot](#Advanced-Troubleshoot) for what else you can trouble shoot
 
-## Advanced Troubleshoot
+# Advanced Troubleshoot
 
 ### Connection
 If skins do not show up in your skins folder after running the command, this might be a indication that your server can not establish connection to the services we need.
+
+You can see this by doing `sr status`, in here you can view the successfully connected api's  
 
 Requirements for SkinsRestorer connection are:
 
@@ -54,5 +56,16 @@ https://api.mojang.com/ tcp port 443 80 53
 
 https://sessionserver.mojang.com/ tcp port 443 80 53
 
-If you are running the moost recent version of skinsrestorer you can do /sr status to see the status of your connection.
+### Plugin incompatibility 
+Some not well coded plugins or plugins that modify the user profile might not work well with SkinsRestorer.
+You can see this when you for example change a skin and you see the chunks reload but your skin just wont apply...
+
+*List of known incompatibility's:*
+- MundoSK
+- scripting plugins in general
+- some mods
+
+To figure IF its a plugin incompatibility best thing to do is running your server with skinsrestorer as the only plugin and see if it than works. if so you can try adding plugins and check each time if the plugin still works. this way you can identify the plugin that might cause this.  
+
+
 
