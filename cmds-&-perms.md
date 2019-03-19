@@ -18,7 +18,7 @@ If you wish to give a player "`skinsrestorer.command.set.other`" make sure you d
  
 - [!] Command not working? Read [instalation](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)
 - [#] These permissions are for when using new **13.6+** cmds & permissions system. For the old permissions system see [Old User cmds](#old-user-commands)
-
+- [!] Don't use wildcards `"*"` for pe
 - [!] Only works with `NewPermissions: true` (if false see old perms!)
 
 Command and aliases | Description | Permissions
@@ -68,10 +68,10 @@ PERM | bypass the skinscooldown config | `skinsrestorer.bypasscooldown`
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/sr` | shows the admin command | `skinsrestorer.cmds` or `OP`
-`/sr set <player> <skin>` | set's a player skin | `skinsrestorer.cmds` or `OP`
+`/sr set <player> <skin>` | set's a player skin | `skinsrestorer.cmds` or `OP` **&** `skinsrestorer.playercmds`
 `/sr status` | test the mojang api | `skinsrestorer.cmds` or `OP`
-`/sr drop <skin>` | removes the <skin>.SKIN file | `skinsrestorer.cmds` or `OP`
-`/sr remove <player>` | removes the <player>.PLAYER file | `skinsrestorer.cmds` or `OP`
+`/sr drop <skin>` | removes the <skin>.SKIN file | `skinsrestorer.cmds` or `OP` **&** `skinsrestorer.playercmds`
+`/sr remove <player>` | removes the <player>.PLAYER file | `skinsrestorer.cmds` or `OP` **&** `skinsrestorer.playercmds`
 `/sr props <player>` | gives the skinprops of the current player | `skinsrestorer.cmds` or `OP`
 PERM | bypass the disabledskins list | `skinsrestorer.bypassdisabled` or `OP`
 
