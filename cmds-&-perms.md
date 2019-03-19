@@ -3,6 +3,7 @@ here are skinsrestorer commands.
 ## Table Of Contents
 13.6:
 - [New Commands](#new-136-commands)
+- [list of perms](
 
 13.5.3 & below:
 - [Old User cmds](#old-user-commands)
@@ -95,3 +96,19 @@ Command and aliases | Description | Permissions
 
 don't use this command unless you want to disable it all
 `/sr joinSkins <true/false>` | true => disable skins loading module on join |  `skinsrestorer.cmds` or `OP`
+
+#newpermlist
+
+Here is a list to give you a visual indication of the perms we have, for the list of command see [New Commands](#new-136-commands)
+
+The perms can be found on [CommandReplacements.java](https://github.com/SkinsRestorer/SkinsRestorerX/blob/master/src/main/java/skinsrestorer/shared/utils/CommandReplacements.java)
+
+  - skinsrestorer.command
+    - skinsrestorer.command.gui
+    - 
+    - 
+    - 
+    - 
+
+
+
