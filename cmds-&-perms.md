@@ -3,7 +3,7 @@ here are skinsrestorer commands.
 ## Table Of Contents
 13.6:
 - [New Commands](#new-136-commands)
-- [list of perms](newpermlist)
+- [list of perms](#newpermlist)
 
 13.5.3 & below:
 - [Old User cmds](#old-user-commands)
