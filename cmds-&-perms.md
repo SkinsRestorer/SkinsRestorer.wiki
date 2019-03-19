@@ -3,7 +3,7 @@ here are skinsrestorer commands.
 ## Table Of Contents
 13.6:
 - [New Commands](#new-136-commands)
-- [list of perms](
+- [list of perms](newpermlist)
 
 13.5.3 & below:
 - [Old User cmds](#old-user-commands)
@@ -97,18 +97,36 @@ Command and aliases | Description | Permissions
 don't use this command unless you want to disable it all
 `/sr joinSkins <true/false>` | true => disable skins loading module on join |  `skinsrestorer.cmds` or `OP`
 
-#newpermlist
+# newpermlist
 
 Here is a list to give you a visual indication of the perms we have, for the list of command see [New Commands](#new-136-commands)
 
 The perms can be found on [CommandReplacements.java](https://github.com/SkinsRestorer/SkinsRestorerX/blob/master/src/main/java/skinsrestorer/shared/utils/CommandReplacements.java)
 
+- [!] make sure you have the upper class permission when giving a sub or all when using a addition
+example:
+```
+  - main
+    - sub
+    - sub
+      - Addition 
+```
+```
   - skinsrestorer.command
     - skinsrestorer.command.gui
-    - 
-    - 
-    - 
-    - 
-
+    - skinsrestorer.command.set
+      - skinsrestorer.command.set.other
+    - skinsrestorer.command.clear
+      - skinsrestorer.command.clear.other
+    - skinsrestorer.command.update
+      - skinsrestorer.command.update.other
+```
+```
+  - skinsrestorer.admincommand
+    - skinsrestorer.admincommand.status
+    - skinsrestorer.admincommand.drop
+    - skinsrestorer.admincommand.props
+    - skinsrestorer.admincommand.props
+```
 
 
