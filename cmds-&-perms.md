@@ -19,7 +19,7 @@ If you wish to give a player "`skinsrestorer.command.set.other`" make sure you d
  
 - [!] Command not working? Read [instalation](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)
 - [#] These permissions are for when using new **13.6+** cmds & permissions system. For the old permissions system see [Old User cmds](#old-user-commands)
-- [!] Don't use wildcards `"*"` for pe
+- [!] Don't use wildcards `"*"` for permissions! It wont work!
 - [!] Only works with `NewPermissions: true` (if false see old perms!)
 
 Command and aliases | Description | Permissions
