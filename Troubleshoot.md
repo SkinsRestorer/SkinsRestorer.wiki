@@ -48,16 +48,10 @@
 
 # Advanced Troubleshoot
 
-### Connection
-If skins do not show up in your skins folder after running the command, this might be a indication that your server can not establish connection to the services we need.
+### Commands not working
 
-You can see this by doing `sr status`, in here you can view the successfully connected api's  
-
-Requirements for SkinsRestorer connection are:
-
-https://api.mojang.com/ tcp port 443 80 53
-
-https://sessionserver.mojang.com/ tcp port 443 80 53
+If commands are not working, you need to make sure that you did follow our specific installation instructions. if it still does not work, try removing the config and messages and restart your bungee and if not bungee your spigot server.
+for perms check our permissions section.
 
 ### Plugin incompatibility 
 Some not well coded plugins or plugins that modify the user profile might not work well with SkinsRestorer.
@@ -71,5 +65,16 @@ You can see this when you for example change a skin and you see the chunks reloa
 
 To figure IF its a plugin incompatibility best thing to do is running your server with skinsrestorer as the only plugin and see if it than works. if so you can try adding plugins and check each time if the plugin still works. this way you can identify the plugin that might cause this.  
 
+
+### Connection
+If skins do not show up in your skins folder after running the command, this might be a indication that your server can not establish connection to the services we need.
+
+You can see this by doing `sr status`, in here you can view the successfully connected api's  
+
+Requirements for SkinsRestorer connection are:
+
+https://api.mojang.com/ tcp port 443 80 53
+
+https://sessionserver.mojang.com/ tcp port 443 80 53
 
 
