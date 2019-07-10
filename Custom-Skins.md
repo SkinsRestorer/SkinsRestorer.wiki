@@ -6,7 +6,7 @@
    -  [apply custom default skins](#apply-custom-default-skins)
     
 - [Default Config](#default-config)
-- [Skinfile Generator for dummy's](Skinfile-Generator-for-dummy's)
+- [Skinfile Generator for dummy's](#skinfile-generator-for-dummys)
 
 ### Introduction
 Because SkinsRestorer does not have a public api, We have a Development proving 2 simple tools for uploading custom png files to SkinsRestorer! 
