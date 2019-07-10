@@ -13,7 +13,7 @@
 ### Features
 
 * [Custom Skins](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Custom-Skins)
-  * [Skinfile Generator](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Custom-Skins#skinfile-generator)
+  * [Skinfile Generator](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Custom-Skins#skinfile-generator-for-dummys)
   * [Skin system](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Custom-Skins#skin-system)
 
 ### Misc
