@@ -1,13 +1,18 @@
 Greetings fellow Server hoster!
 
-In here we will answer some frequently asked questions that are asked a lot by those seeking to use the plugin:
+Herein we will answer some [FAQ](https://en.wikipedia.org/wiki/FAQ)s that are asked a lot by those seeking to use the plugin:
 
 ***
-#### Why would i use SkinsRestorer?
-SkinsRestorer is the leading project in restoring the removed skin future for Minecraft servers in Offline mode.
-nowadays we are focusing on Rollplay servers, Large networks and even for small video recording servers.
+#### Why should i use SkinsRestorer?
+SkinsRestorer is the leading project in restoring and setting skins for Minecraft servers configured in both online and offline mode.
 
-SkinsRestorer has a Putin and Use future where you don't even need a permission plugin to control commands for your players.
-When using our 3rd party programs from riflowth you can even upload your custom skins!
+Rollplay servers, Large networks, and even small video recording servers use SkinsRestorer.
 
-With the DefaultSkins setting you can even remove those noxious steve and alex skins from your server! While the premium players joining can keep there skins.
+You don't need a permission plugin to control commands for your players, with SkinRestorer's Put-In philosophy.
+
+When using a 3rd party addon such as [SkinSystem](https://github.com/riflowth/SkinSystem), you can now upload custom `.png` skins via a web interface, by utilizing the amazing [MineSkin](https://mineskin.org) api!
+
+#### Special features
+With the DefaultSkins setting, you can even remove those noxious steve and alex skins from your server!
+
+Do you have a player with an **bad** skin? You may now set a better skin for them!
