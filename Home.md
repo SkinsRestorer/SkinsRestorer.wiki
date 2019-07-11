@@ -7,7 +7,7 @@ Welcome to SkinsRestorer Official wiki page!. in here you will (likely) find all
 
 # About Skinsrestorer
 
-SkinsRestorer is a plugin that restores skins for offline mode servers and gives the players ability to change their skins by typing a single command.
+SkinsRestorer is a plugin that restores skins for online & offline mode servers and gives the players ability to change their skins by typing a single command.
 
 [![img](https://cdn.discordapp.com/attachments/198911129995444224/414804777646424072/discord.png)](https://discord.me/skinsrestorer/)
 
