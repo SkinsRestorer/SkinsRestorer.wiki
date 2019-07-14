@@ -79,10 +79,12 @@ SkinsRestorer has Difrent Success messages when using different commands
 
 Command and aliases | Description | Locale
 ----------------|--------------|-------
-`/skin <skin>` | changing a skin successfully | `SKIN_CHANGE_SUCCESS`
-`/skin set <player>` | set a player skin | `ADMIN_SET_SKIN`
+`/skin <skin>` | Your skin has been changed | `SKIN_CHANGE_SUCCESS`
+`/skin set <player>` | You set %player's skin | `ADMIN_SET_SKIN`
 `/skin clear` | clearing your skin successfully | `SKIN_CLEAR_SUCCESS`
 `/skin clear <player>` | clearing a player skin successfully | `SKIN_CLEAR_ISSUER`
+`/skin update` | Your skin has been updated | `SUCCESS_UPDATING_SKIN`
+`/skin update <player>` | Skin updated for player | `SUCCESS_UPDATING_SKIN`
 `/sr drop <player>` | dropped skindata successfully | `SKIN_DATA_DROPPED`
 
 
@@ -96,6 +98,19 @@ SKIN_COOLDOWN_NEW: '&e[&2SkinsRestorer&e] &4Error&8: &cYou can change your skin 
 WAIT_A_MINUTE: '&e[&2SkinsRestorer&e] &4Error&8: &cPlease wait a minute before requesting
   that skin again. (Rate Limited)'
 ```
+
+## skins (gui)
+
+Some lines for the skins menu can be found in the `messages.yml`.
+Below is a list with those lines:
+Description | line txt | Locale
+----------------|--------------|-------
+Message after performing /skins | Opening the skins menu | `MENU_OPEN`
+When hovering on the right panel | » Next Page » | `NEXT_PAGE`
+When hovering on the left panel | « Previous Page « | `PREVIOUS_PAGE`
+When hovering the center red | Remove Skin | `REMOVE_SKIN`
+hovering on a skull / skin | Click to select this skin | `SELECT_SKIN`
+
 
 ### Old Help
 
