@@ -121,12 +121,6 @@ wip
 
 # messages.yml
 ```yml
-SR_LINE: '&7&m----------------------------------------'
-HELP_PLAYER: |2-
-    &2&lSkinsRestorer &7- &f&lv%ver%
-     &2/skin <skinname> &7-&f Changes your skin.
-      &2/skin update &7-&f Updates your skin.
-      &2/skin clear &7-&f Clears your skin.
 HELP_SKIN_CLEAR: Clears your skin.
 HELP_SKIN_CLEAR_OTHER: Clears the skin of another player.
 HELP_SKIN_UPDATE: Updates your skin.
@@ -171,6 +165,12 @@ NO_SKIN_DATA: '&e[&2SkinsRestorer&e] &4Error&8: &cNo skin data acquired! Does th
 RELOAD: '&e[&2SkinsRestorer&e] &2Config and Locale has been reloaded!'
 OUTDATED: "&e[&2SkinsRestorer&e] &4You are running an outdated version of SkinsRestorer!\n\
   &cPlease update to the latest version on Spigot: \n&ehttps://www.spigotmc.org/resources/skinsrestorer.2124/"
+SR_LINE: '&7&m----------------------------------------'
+HELP_PLAYER: |2-
+    &2&lSkinsRestorer &7- &f&lv%ver%
+     &2/skin <skinname> &7-&f Changes your skin.
+      &2/skin update &7-&f Updates your skin.
+      &2/skin clear &7-&f Clears your skin.
 ```
 
 #  command-messages.properties
