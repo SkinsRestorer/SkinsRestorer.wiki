@@ -121,6 +121,12 @@ wip
 
 # messages.yml
 ```yml
+SR_LINE: '&7&m----------------------------------------'
+HELP_PLAYER: |2-
+    &2&lSkinsRestorer &7- &f&lv%ver%
+     &2/skin <skinname> &7-&f Changes your skin.
+      &2/skin update &7-&f Updates your skin.
+      &2/skin clear &7-&f Clears your skin.
 HELP_SKIN_CLEAR: Clears your skin.
 HELP_SKIN_CLEAR_OTHER: Clears the skin of another player.
 HELP_SKIN_UPDATE: Updates your skin.
@@ -130,15 +136,12 @@ HELP_SKIN_SET_OTHER: Sets the skin of another player.
 HELP_SR_RELOAD: Reloads the configuration file.
 HELP_SR_STATUS: Checks needed API services for this plugin to work.
 HELP_SR_DROP: Drops the players skin data.
-HELP_SR_PROPS: Displays the players actual skin as properties. to do this.'
-PLAYER_HAS_NO_PERMISSION: '&e[&2SkinsRestorer§e] &4Error&8: &cYou don''t have permission
-  to do this.'
+HELP_SR_PROPS: Displays the players actual skin as properties.
 PLAYER_HAS_NO_PERMISSION_SKIN: '&e[&2SkinsRestorer&e] &4Error&8: &cYou don''t have
   permission to set this skin.'
 SKIN_DISABLED: '&e[&2SkinsRestorer&e] &4Error&8: &cThis skin is disabled by an administrator.'
 NOT_PREMIUM: '&e[&2SkinsRestorer&e] &4Error&8: &cPremium player with that name does
   not exist.'
-NOT_ONLINE: '&e[&2SkinsRestorer&e] &4Error&8: &cPlayer is not online!'
 INVALID_PLAYER: '&e[&2SkinsRestorer&e] &4Error&8: &c%player is not a valid username.'
 SKIN_COOLDOWN_NEW: '&e[&2SkinsRestorer&e] &4Error&8: &cYou can change your skin again
   in &e%s &cseconds.'
@@ -155,8 +158,8 @@ WAIT_A_MINUTE: '&e[&2SkinsRestorer&e] &4Error&8: &cPlease wait a minute before r
   that skin again. (Rate Limited)'
 MENU_OPEN: '&2Opening the skins menu...'
 NEXT_PAGE: '&a&l»&7 Next Page&a&l »'
-PREVIOUS_PAGE: '&e&l»&7 Previous Page&e&l «'
-REMOVE_SKIN: '&c&l»&7 Remove Skin&c&l »'
+PREVIOUS_PAGE: '&e&l«&7 Previous Page&e&l «'
+REMOVE_SKIN: '&c&l»&7 Remove Skin&c&l «'
 SELECT_SKIN: '&2Click to select this skin'
 ADMIN_SET_SKIN: '&e[&2SkinsRestorer&e] &2You set %player''s skin.'
 SKIN_DATA_DROPPED: '&e[&2SkinsRestorer&e] &2Skin data for player %player dropped.'
@@ -166,8 +169,6 @@ ALT_API_FAILED: '&e[&2SkinsRestorer&e] &4Error&8: &cSkin Data API is overloaded,
 NO_SKIN_DATA: '&e[&2SkinsRestorer&e] &4Error&8: &cNo skin data acquired! Does this
   player have a skin?'
 RELOAD: '&e[&2SkinsRestorer&e] &2Config and Locale has been reloaded!'
-PLAYERS_ONLY: '&4These commands are only for players!'
-NOT_PLAYER: '&e[&2SkinsRestorer&e] &4Error&8: &cYou need to be a player!'
 OUTDATED: "&e[&2SkinsRestorer&e] &4You are running an outdated version of SkinsRestorer!\n\
   &cPlease update to the latest version on Spigot: \n&ehttps://www.spigotmc.org/resources/skinsrestorer.2124/"
 ```
