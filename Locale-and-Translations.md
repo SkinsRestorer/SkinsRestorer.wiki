@@ -6,6 +6,7 @@
 - [Success Messages](#success-messages)
 - [Other useful messages](#other-useful-messages)
 - [old help](#old-help)
+- [Skins gui](#skins-gui)
 
 Default values:
 - [Messages.yml](#messagesyml)
