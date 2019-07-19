@@ -15,7 +15,86 @@ the plugin should be able to run without config needed but if you feel like you 
 
 here are some little tips:
 
-WIP
+# Who can change skins?
+With skinsrestorer, players have the ability to use /skin <skin> to change there look. Who should be able to do this?
+
+#### Everyone:
+If you wish to allow all your players to change there skin you are not required to change configuration. You can go to the nexst step: [wip]
+
+#### Spcial ranks:
+If you want a special rank for only players to allowed to change skins, here is what you need to do:
+
+Step **1**: go to SkinsRestorer config.yml and set `SkinWithoutPerm: false`
+
+Step **2**: Give the desired rank the following permissions:
+
+**[!]** IF you are using Bungeecord, set permissions on bungeecord side **[!]**
+
+```
+- skinsrestorer.command
+    - skinsrestorer.command.set
+    - skinsrestorer.command.clear
+    - skinsrestorer.command.update 
+```
+Thats it! When adding players to the special rank they should be able to perform those 3 commands. You can now go to the nexst step: [wip]
+
+# Default skins
+Do You hate it when your server fill's up with steve skins? or you want all your players to have the same skin?
+
+#### Don't want default defined skins
+oh, thats sad to hear, you can go to the nexst step: [wip]
+
+#### Only when they have no skin
+With Default skins you can select the option to not set a default skin for players with a premium name. Here are the following steps:
+
+Step **1**: go to SkinsRestorer config.yml and set the following configuration:
+```
+DefaultSkins:
+  Enabled: true
+  ApplyForPremium: false
+```
+Step **2**: Define the default skins. You can set multiple default skins, sadly custom skins from SkinFileGenerator will not work (is worked on). The default skins will be given out random if you did fill in more than 1 skin. you can do this as followed:
+```
+DefaultSkins:
+  Enabled: true
+  ApplyForPremium: false
+  Names:
+    - Skin1
+    - Skin2
+    - Skin3
+```
+
+Step **3**: Save the config & restart your server. 
+
+#### All players
+
+wip
+
+   
+
+In this Module we will show you the basics of using SkinsRestorer in your server, we will talk about the different futures SkinsRestorer can provide for your server.
+
+1. Configure the `/plugins/SkinsRestorer/config.yml` file the way you like.
+
+Each server has its own preference, there are a lot of different configuration options that you can try out.
+
+2. Custom messages
+
+Make SkinsRestorer look like its part of your own server with messages.yml, where you can even use color codes as well as a desired prefix. 
+
+3. Get rid of Steve
+
+With the usage of Default Skins future you can get rid of those noxius Steve skins, long live SkinsRestorer!
+You can do that by adding a new line and typing in the username of the premium account's skin you want to use. If you use multiple default skins, a random skin from that list will be picked for every new player.
+```
+DisabledSkins:
+  Enabled: true
+  Names:
+  - aljaxus
+  - mclive
+``` 
+
+
 
 -----------------
 
