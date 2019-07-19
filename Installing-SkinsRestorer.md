@@ -30,7 +30,7 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 3. Restart the server. (Only use `/restart` or `/stop` Do NOT use `/reload`, As `/reload` will break SR!)[Plugman is also not supported]
 4. Thats it! Our plugin should now show in /plugins folder
 
-- [#] For information to setup / Configure the plugin: [Config Guide](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration#config-guide)
+- [#] For information to setup / Configure the plugin: [[Config Guide](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration#config-guide)]
 
 ### Installing Bungee
 
@@ -43,7 +43,7 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 6. BungeeCord now has SkinsRestorer installed with the integration of Spigot
 7. You may now **Configure SkinsRestorer on Bungee** (BungeeCord plugins folder `/plugins/SkinsRestorer`)
 
-- [#] For information to setup / Configure the plugin using Bungee: [Config Guide](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration#config-guide)
+- [#] For information to setup / Configure the plugin using Bungee: [[Config Guide](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration#config-guide)]
 
 ### Installing Sponge
 
