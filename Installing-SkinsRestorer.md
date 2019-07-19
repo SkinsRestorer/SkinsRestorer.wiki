@@ -30,7 +30,7 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 3. Restart the server. (Only use `/restart` or `/stop` Do NOT use `/reload`, As `/reload` will break SR!)[Plugman is also not supported]
 4. Thats it! Our plugin should now show in /plugins folder
 
-- [#] For information to setup / Configure the plugin: [NEXT STEP](#Setting-up-SR-for-Spigot)
+- [#] For information to setup / Configure the plugin: [Config Guide](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration#config-guide)
 
 ### Installing Bungee
 
@@ -43,7 +43,7 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 6. BungeeCord now has SkinsRestorer installed with the integration of Spigot
 7. You may now **Configure SkinsRestorer on Bungee** (BungeeCord plugins folder `/plugins/SkinsRestorer`)
 
-- [#] For information to setup / Configure the plugin using Bungee: [NEXT STEP](#Setting-up-SR-for-Bungee-with-Spigot)
+- [#] For information to setup / Configure the plugin using Bungee: [Config Guide](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration#config-guide)
 
 ### Installing Sponge
 
@@ -51,34 +51,3 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 2. Place the plugin in ./mods/ folder (where Sponge is located).
 3. Restart the server.
 4. That's it!
-
-## Basic Setup
-In this Module we will show you the basics of using SkinsRestorer in your server, we will talk about the different futures SkinsRestorer can provide for your server.
-
-1. Configure the `/plugins/SkinsRestorer/config.yml` file the way you like.
-
-Each server has its own preference, there are a lot of different configuration options that you can try out.
-
-2. Custom messages
-
-Make SkinsRestorer look like its part of your own server with messages.yml, where you can even use color codes as well as a desired prefix. 
-
-3. Get rid of Steve
-
-With the usage of Default Skins future you can get rid of those noxius Steve skins, long live SkinsRestorer!
-You can do that by adding a new line and typing in the username of the premium account's skin you want to use. If you use multiple default skins, a random skin from that list will be picked for every new player.
-```
-DisabledSkins:
-  Enabled: true
-  Names:
-  - aljaxus
-  - mclive
-```
-
-4. 
-
-### Setting up SR for Spigot
-wip
-
-### Setting up SR for Bungee with spigot
-wip
