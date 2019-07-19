@@ -128,5 +128,3 @@ example:
     - skinsrestorer.admincommand.props
     - skinsrestorer.admincommand.props
 ```
-
-
