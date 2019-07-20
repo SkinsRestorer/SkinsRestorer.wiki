@@ -48,9 +48,9 @@ go to SkinsRestorer config.yml and set `SkinWithoutPerm: false`
 That's it! You can now go to the [Next Step](#default-skins)
 
 # Default skins
-Do You hate it when your server fill's up with steve skins? or you want all your players to have the same skin?
+Do You hate it when your server fill's up with steve / alex skins? or you want all your players to have the same skin?
 
-[ [No Defaultskins](#dont-want-default-defined-skins) / [Only when steve](#only-when-they-have-no-skin) / [Everyone](#all-players)]
+[ [No Defaultskins](#dont-want-default-defined-skins) / [Only when no skin](#only-when-they-have-no-skin) / [Everyone](#all-players)]
 
 #### Don't want default defined skins
 oh, thats sad to hear, you can go to the [wip]
