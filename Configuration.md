@@ -18,8 +18,10 @@ here are some little tips:
 # Who can change skins?
 With skinsrestorer, players have the ability to use /skin <skin> to change there look. Who should be able to do this?
 
+[ [Everyone](#everyone) / [Special rank](#spcial-ranks) / [No one](#no-one)]
+
 #### Everyone:
-If you wish to allow all your players to change there skin you are not required to change configuration. You can go to the next step: [wip]
+If you wish to allow all your players to change there skin you are not required to change configuration. You can go to the You can now go to the [Next Step](#default-skins)
 
 #### Spcial ranks:
 If you want a special rank for only players to allowed to change skins, here is what you need to do:
@@ -36,13 +38,22 @@ Step **2**: Give the desired rank the following permissions:
     - skinsrestorer.command.clear
     - skinsrestorer.command.update 
 ```
-Thats it! When adding players to the special rank they should be able to perform those 3 commands. You can now go to the next step: [wip]
+Thats it! When adding players to the special rank they should be able to perform those 3 commands. You can now go to the [Next Step](#default-skins)
+
+#### No one
+If you don't want your players to be able to perform commands you can simpaly disable the permissions on default:
+
+go to SkinsRestorer config.yml and set `SkinWithoutPerm: false`
+
+That's it! You can now go to the [Next Step](#default-skins)
 
 # Default skins
 Do You hate it when your server fill's up with steve skins? or you want all your players to have the same skin?
 
+[ [No Defaultskins](#dont-want-default-defined-skins) / [Only when steve](#only-when-they-have-no-skin) / [Everyone](#all-players)]
+
 #### Don't want default defined skins
-oh, thats sad to hear, you can go to the next step: [wip]
+oh, thats sad to hear, you can go to the [wip]
 
 #### Only when they have no skin
 With Default skins you can select the option to not set a default skin for players with a premium name. Here are the following steps:
