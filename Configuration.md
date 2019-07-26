@@ -21,7 +21,7 @@ With skinsrestorer, players have the ability to use /skin <skin> to change there
 [ [Everyone](#everyone) / [Special rank](#spcial-ranks) / [No one](#no-one)]
 
 #### Everyone:
-If you wish to allow all your players to change there skin you are not required to change configuration. You can go to the [Next Step](#default-skins)
+If you wish to allow all your players to change there skin you are not required to change configuration. Make sure that in your configuration `SkinWithoutPerm` is set to `true`. You can go to the [Next Step](#default-skins)
 
 #### Spcial ranks:
 If you want a special rank for only players to allowed to change skins, here is what you need to do:
