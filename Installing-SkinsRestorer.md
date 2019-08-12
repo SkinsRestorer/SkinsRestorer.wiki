@@ -14,10 +14,14 @@ In here you can find everything you need for your first time installation of Ski
 ## Requirements
 To be able tho use SkinsRestorer on your server, little is needed:
 
+(note: Most Minecraft server hosting companies have all of this)
+
+
 * Java from at least version 8
 * Internet connection through ports 80 (http) & 443 (https) & 53 (dns requests) (see [troubleshoot connection](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshoot#connection))
 * Minecraft server versions and variants that we support [[check overview](https://github.com/SkinsRestorer/SkinsRestorerX/blob/master/README.md)]
-  ^ Most Minecraft server hosting companies have all of this
+  
+
  
 ## Basic Installation
 In this section you can read how to set up our plugin SkinsRestorer your for Spigot server, BungeeCord network or even for Sponge server!
