@@ -3,7 +3,9 @@
 ### Table Of Contents
 - [Config guide](#config-guide)
    
-   -  wip
+   -  [Who can change skins?](#who-can-change-skins)
+
+   -  [Default skins?](#default-skins)
 
 - [Default Config](#default-config)
 
