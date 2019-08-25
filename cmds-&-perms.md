@@ -26,6 +26,7 @@ Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/skin` | the main command | `skinsrestorer.command`  **¹**
 `/skin <skin name>` | changes your skin | `skinsrestorer.command.set`  **¹**
+`/skin <URL>` | Allow players to set a .png skin | `skinsrestorer.command.set.url`
 `/skin set <player> <skin>` | set's a **player** skin | `skinsrestorer.command.set.other`
 `/skins` | open the skinsmenu | `skinsrestorer.command.gui`
 `/skin clear` | reset your skin | `skinsrestorer.command.clear`  **¹**
@@ -128,4 +129,6 @@ example:
     - skinsrestorer.admincommand.drop
     - skinsrestorer.admincommand.props
     - skinsrestorer.admincommand.props
+    - skinsrestorer.bypasscooldown
+    - skinsrestorer.bypassdisabled
 ```
