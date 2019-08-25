@@ -1,7 +1,7 @@
 here are skinsrestorer commands.
 
 ## Table Of Contents
-13.6:
+13.6 or above:
 - [New Commands](#new-136-commands)
 - [list of perms](#newpermlist)
 
