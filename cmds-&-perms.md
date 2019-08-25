@@ -115,6 +115,7 @@ example:
   - skinsrestorer.command
     - skinsrestorer.command.gui
     - skinsrestorer.command.set
+      - skinsrestorer.command.set.url
       - skinsrestorer.command.set.other
     - skinsrestorer.command.clear
       - skinsrestorer.command.clear.other
