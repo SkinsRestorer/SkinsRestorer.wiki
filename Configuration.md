@@ -7,6 +7,8 @@
 
    -  [Default skins?](#default-skins)
 
+   -  [Which skin can players set?](#which-skin-can-players-set)
+
 - [Default Config](#default-config)
 
 
@@ -83,9 +85,48 @@ Step **3**: Save the config & restart your server.
 
 #### All players
 
-wip
+*Same as above but now we turn *`ApplyForPremium: true`* so:*
 
-   
+Step **1**: go to SkinsRestorer config.yml and set the following configuration:
+```
+DefaultSkins:
+  Enabled: true
+  ApplyForPremium: true
+```
+Step **2**: Define the default skins. You can set multiple default skins, sadly custom skins from SkinFileGenerator will not work (is worked on). The default skins will be given out random if you did fill in more than 1 skin. you can do this as followed:
+```
+DefaultSkins:
+  Enabled: true
+  ApplyForPremium: true
+  Names:
+    - Skin1
+    - Skin2
+    - Skin3
+```
+
+Step **3**: Save the config & restart your server. 
+
+# Which skin can players set?
+
+[ [Custom skins](#Custom-skins) / [All skins](#All-skins) / [Disallow some skins](#Disallow-some-skins) / [Only there own skin](#Only-there-own-skin) / [NO SKIN](#NO-SKIN) ]
+
+
+#### Custom skins
+
+wip skinsrestorer.command.set.url
+
+#### All skins
+
+wip (basic perms here)
+
+#### Disallow some skins
+
+wip (disabled skin config + bypass)
+
+#### Only there own skin
+
+#### NO SKIN
+
 
 In this Module we will show you the basics of using SkinsRestorer in your server, we will talk about the different futures SkinsRestorer can provide for your server.
 
