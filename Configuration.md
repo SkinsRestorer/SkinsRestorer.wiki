@@ -24,6 +24,9 @@ With skinsrestorer, players have the ability to use /skin <skin> to change there
 
 [ [Everyone](#everyone) / [Special rank](#spcial-ranks) / [No one](#no-one)]
 
+***
+
+
 #### Everyone:
 If you wish to allow all your players to change there skin you are not required to change configuration. Make sure that in your configuration `SkinWithoutPerm` is set to `true`. 
 
@@ -57,6 +60,8 @@ That's it! You can now go to the [Next Step](#default-skins)
 Do You hate it when your server fill's up with steve / alex skins? or you want all your players to have the same skin?
 
 [ [No Defaultskins](#dont-want-default-defined-skins) / [Only when no skin](#only-when-they-have-no-skin) / [Everyone](#all-players)]
+
+***
 
 #### Don't want default defined skins
 oh, thats sad to hear, you can go to the [wip]
@@ -110,6 +115,7 @@ Step **3**: Save the config & restart your server.
 
 [ [Custom skins](#Custom-skins) / [All skins](#All-skins) / [Disallow some skins](#Disallow-some-skins) / [Only there own skin](#Only-there-own-skin) / [NO SKIN](#NO-SKIN) ]
 
+***
 
 #### Custom skins
 
