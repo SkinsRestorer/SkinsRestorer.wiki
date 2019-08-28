@@ -22,6 +22,8 @@ If you wish to give a player "`skinsrestorer.command.set.other`" make sure you d
 - [!] Don't use wildcards `"*"` for permissions! It wont work!
 - [!] Only works with `NewPermissions: true` (if false see old perms!)
 
+
+#### Player commands
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/skin` | the main command | `skinsrestorer.command`  **¹**
@@ -40,6 +42,8 @@ PERM | bypass the disabledskins list | `skinsrestorer.bypassdisabled`
 
 - [!] /sr reload ONLY works for some config options, mysql for example needs a FULL RESTART to apply
 
+#### Admin commands
+
 Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/sr` | shows the admin command | `skinsrestorer.admincommand`
@@ -48,7 +52,12 @@ Command and aliases | Description | Permissions
 `/sr props <player>` | gives the skinprops of the player | `skinsrestorer.admincommand.props`
 `/sr reload` | reload config & Locale | `skinsrestorer.admincommand.props`
 
+#### Per skin perms
+Own skin = skinsrestorer.ownskin
 
+skin = skinsrestorer.skin.<name> 
+
+(example: skinsrestorer.skin.xknat)
 
 ## _OLD_ User Commands
 [i] before 13.6 OR when using OLD permission system
