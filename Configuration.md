@@ -1,5 +1,6 @@
 # Info
 
+
 ### Table Of Contents
 - [Config guide](#config-guide)
    
@@ -167,20 +168,26 @@ here it is also for now:
 ```json
 ##############################
 #  SkinsRestorer Config.yml  #
-#  Generated on 13.6         #
+#  Generated on 13.7.2       #
 ##############################
 #
 # We from SRTeam thank you for using our plugin!
-# If you are confused or need help chek out the wiki: https://github.com/SkinsRestorer/SkinsRestorerX/wiki/
-# not working or get error?? -> Discord: https://discord.me/SkinsRestorer/
+# For more information        -> https://github.com/SkinsRestorer/SkinsRestorerX/wiki/
+# For Configuration Help      -> https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration
+# Commands & Permissions      -> https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-&-perms
+# Not working or get error??  -> https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshoot
+# For Advanced help or other go to our Discord: https://discord.me/SkinsRestorer/
+
+# (!) IF YOU USE BUNGEE, Check & set on every Spigot server spigot.yml -> bungeecord: true
 
 # If true, players can change skins without permission.
 SkinWithoutPerm: true
 
-# How long are the skins stored in database (in minutes)
-SkinExpiresAfter: 1584
+# Time skins are stored in database before we request again (in minutes)
+SkinExpiresAfter: 20
 
-# Timeout for changing skins (set to 0 to disable)
+# Players cooldown when changing skins (set to 0 to disable)
+# Can be bypassed with 'skinsrestorer.bypasscooldown'
 SkinChangeCooldown: 30
 
 # Set the language you will use - Files are located in /SkinsRestorer/languages directory
@@ -193,8 +200,9 @@ Locale: english
 Permissions:
   NewPermissions: true
   
-# Allows the usage of per skin perm. example: skinsrestorer.skin.notch OR skinsrestorer.skin.xknat
-# !~ requires  NewPermissions: true 
+# Allows the usage of per skin perm. 
+# Example: skinsrestorer.skin.notch OR skinsrestorer.skin.xknat
+# !~ requires  'NewPermissions: true' 
 PerSkinPermissions: false
 
 # Enable or disable default skins
@@ -204,8 +212,10 @@ DefaultSkins:
   ApplyForPremium: false
   Names:
     - xknat
+    - McLive
 
-# Skins in this list will be disabled, so users can't set t
+# Skins in this list will be disabled, so users can't set it.
+# Can by bypassed with 'skinsrestorer.bypassdisabled'
 DisabledSkins:
   Enabled: false
   Names:
@@ -220,7 +230,7 @@ MultiBungee:
   Enabled: false
 
 # Settings for MySQL skin storage (recommended for big BungeeCord networks)
-# !~ IF YOU USE BUNGEE, DO NOT mysql Spigot ~!
+# !~ IF YOU USE BUNGEE, DO NOT ENABLE MYSQL in Spigot Config.yml ~!
 MySQL:
   Enabled: false
   Host: localhost
@@ -238,19 +248,34 @@ DisableOnJoinSkins: false
 # Enable or disable the updater.
 Updater:
   Enabled: true
+  PeriodicChecks: true
 
 # Stop the process of setting a skin if the LoginEvent was canceled by an AntiBot plugin
 NoSkinIfLoginCanceled: true
 
-#end 
+# True will again make use of the 'HELP_PLAYER' & `SR_LINE` in messages.yml
+UseOldSkinHelp: false
 
-# Usefull Links #
+# Removes "Sending skin update request for .." on join for bungeecord
+Verbose: false
+
+# End #
+
+# Useful tools:
+# Vectier Thailand has made some super cool "Custom Skin" tools that you can use!
+#
+# SkinFile Generator:
+# With SkinFile Generator you can upload your own custom skin to get a unique .skin file that you can put in your skins folder to use with SkinsRestorer.
+# Check it out here: https://riflowth.github.io/SkinFile-Generator/
+#
+# SkinSystem :
+# With SkinSystem you as a server owner can connect AuthMe (and forum) with the SkinSystem website that you can host to give your players the ability to upload custom skins.
+# Check it out here: https://github.com/riflowth/SkinSystem
+#
+# Useful Links #
 # Website: https://skinsrestorer.net/
 # Wiki https://github.com/SkinsRestorer/SkinsRestorerX/wiki/
 # spigot: https://www.spigotmc.org/resources/skinsrestorer.2124/
 # github: https://github.com/SkinsRestorer/SkinsRestorerX/
 # discord: https://discord.me/SkinsRestorer/
 ```
-
-(todo:)
-- Default skins
