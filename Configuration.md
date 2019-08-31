@@ -28,32 +28,46 @@ With skinsrestorer, players have the ability to use /skin <skin> to change there
 ***
 
 
-#### Everyone:
+### Everyone:
 If you wish to allow all your players to change there skin you are not required to change configuration. Make sure that in your configuration `SkinWithoutPerm` is set to `true`. 
 
 You can go to the [Next Step](#default-skins)
 
-#### Spcial ranks:
+### Spcial ranks:
+
 If you want a special rank for only players to allowed to change skins, here is what you need to do:
 
 Step **1**: go to SkinsRestorer config.yml and set `SkinWithoutPerm: false`
 
-Step **2**: Give the desired rank the following permissions:
+Step **2**: Give the desired rank the permissions:
 
 **[!]** IF you are using Bungeecord, set permissions on bungeecord side **[!]**
 
-```
-- skinsrestorer.command
-    - skinsrestorer.command.set
-    - skinsrestorer.command.clear
-    - skinsrestorer.command.update 
-```
-Thats it! When adding players to the special rank they should be able to perform those 3 commands. You can now go to the [Next Step](#default-skins)
+To start off, you need to give the players the main command permission **skinsrestorer.command**, this is to perform /skin.
 
-#### No one
-If you don't want your players to be able to perform commands you can simpaly disable the permissions on default:
+Now you can start giving individual permissions, for the full permissions list see [[cmds & perms](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-&-perms#new-136-commands)] on our wiki.
+
+Command | Permissions
+----------------|-------
+`/skin <skin name>` | `skinsrestorer.command.set`
+`/skin <URL>` | `skinsrestorer.command.set.url`
+`/skins` | `skinsrestorer.command.gui`
+`/skin clear` | `skinsrestorer.command.clear`
+`/skin update` | `skinsrestorer.command.update`
+
+
+Step **3**: Restart your server (if bungeecord, restart bungeecord only)
+
+Thats it! When adding players to the special rank they should be able to perform those commands. You can now go to the [Next Step](#default-skins)
+
+
+### No one
+If you don't want your players to be able to perform commands you can simply disable the permissions on default:
 
 go to SkinsRestorer config.yml and set `SkinWithoutPerm: false`
+
+Now make sure to **restart your server **
+
 
 That's it! You can now go to the [Next Step](#default-skins)
 
@@ -64,10 +78,10 @@ Do You hate it when your server fill's up with steve / alex skins? or you want a
 
 ***
 
-#### Don't want default defined skins
+### Don't want default defined skins
 oh, thats sad to hear, you can go to the [wip]
 
-#### Only when they have no skin
+### Only when they have no skin
 With Default skins you can select the option to not set a default skin for players with a premium name. Here are the following steps:
 
 Step **1**: go to SkinsRestorer config.yml and set the following configuration:
@@ -89,7 +103,7 @@ DefaultSkins:
 
 Step **3**: Save the config & restart your server. 
 
-#### All players
+### All players
 
 *Same as above but now we turn *`ApplyForPremium: true`* so:*
 
@@ -118,21 +132,21 @@ Step **3**: Save the config & restart your server.
 
 ***
 
-#### Custom skins
+### Custom skins
 
 wip skinsrestorer.command.set.url
 
-#### All skins
+### All skins
 
 wip (basic perms here)
 
-#### Disallow some skins
+### Disallow some skins
 
 wip (disabled skin config + bypass)
 
-#### Only there own skin
+### Only there own skin
 
-#### NO SKIN
+### NO SKIN
 
 
 In this Module we will show you the basics of using SkinsRestorer in your server, we will talk about the different futures SkinsRestorer can provide for your server.
