@@ -134,19 +134,52 @@ Step **3**: Save the config & restart your server.
 
 ### Custom skins
 
-wip skinsrestorer.command.set.url
+TO allow players to use the `/skin <URL.png>`, you need to give the players the permissions `skinsrestorer.command.set.url`. 
+
+Make sure they also have the permission to set skins. This can be done by setting `SkinWithoutPerm true` or giving:
+
+```
+- skinsrestorer.command
+    - skinsrestorer.command.set
+```
+
+wip skinfile / skinsystem
 
 ### All skins
 
-wip (basic perms here)
+TO allow all the skins, you simply need to give the players `/skin <skin>` permission. THis can be done by turning on 
 
 ### Disallow some skins
 
-wip (disabled skin config + bypass)
+To disable specific skins only, you can add the names in the `DisabledSkins` configuration option. 
+
+Below is a example of blocking xknat & mclive:
+
+(make sure to set Enabled: **true** in order to work)
+```
+DisabledSkins:
+  Enabled: true
+  Names:
+    - xknat
+    - mclive
+```
+
+If you wish to give special players the ability to set the disabled skins, you can do so by giving them the `skinsrestorer.bypassdisabled` permission. 
+
+### Only selective skin
+
+wip PerSkinPermissions: true & skinsrestorer.skin.<skin>
 
 ### Only there own skin
 
+wip PerSkinPermissions: true & skinsrestorer.ownskin
+
 ### NO SKIN
+
+SkinWithoutPerm: false
+
+
+***
 
 
 In this Module we will show you the basics of using SkinsRestorer in your server, we will talk about the different futures SkinsRestorer can provide for your server.
