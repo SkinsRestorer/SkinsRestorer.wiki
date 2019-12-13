@@ -50,7 +50,7 @@ Command and aliases | Description | Permissions
 `/sr status` | test the mojang api | `skinsrestorer.admincommand.status`
 `/skin drop <skin>` | removes the <skin>.SKIN file | `skinsrestorer.admincommand.drop`
 `/sr props <player>` | gives the skinprops of the player | `skinsrestorer.admincommand.props`
-`/sr reload` | reload config & Locale | `skinsrestorer.admincommand.props`
+`/sr reload` | reload config & Locale | `skinsrestorer.admincommand.reload`
 
 #### Per skin perms
 Own skin = skinsrestorer.ownskin
