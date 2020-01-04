@@ -1,12 +1,12 @@
 ## Creators notes
 In here you can find everything you need for your first time installation of SkinsRestorer as well as the recommended way of doing so. If you are having issues or questions while installing feel free to ask questions on our [discord server](https://discord.gg/sAhVsyU).
 
-### Table Of Contents
+### Table of Contents
 - [Requirements](#Requirements)
 - [Installation](#Basic-Installation)
   - [Spigot/Bukkit](#installing-spigot)
   - [BungeeCord](#installing-Bungee)
-  - [Sponge](#installing-Sponge)
+  - [SpongeVanilla](#installing-Sponge)
 - [Basic Setup](#Basic-Setup)
   - [Setup Spigot](#Setting-up-SR-for-Spigot)
   - [Setup BungeeCord](#Setting-up-SR-for-Bungee-with-Spigot)
@@ -49,7 +49,7 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 
 - [#] For information to setup / Configure the plugin using Bungee: [[Config Guide](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration#config-guide)]
 
-### Installing Sponge
+### Installing SpongeVanilla (NOT SpongeForge)
 
 1. Download the latest version from https://www.spigotmc.org/resources/skinsrestorer.2124/
 2. Place the plugin in ./mods/ folder (where Sponge is located).
