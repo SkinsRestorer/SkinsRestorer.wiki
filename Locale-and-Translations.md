@@ -175,7 +175,7 @@ HELP_PLAYER: |2-
 
 #  command-messages.properties
 
-```
+```yml
 ##############################
 #  SkinsRestorer help msg    #
 #  Generated on 13.6         #
