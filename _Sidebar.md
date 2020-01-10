@@ -37,3 +37,5 @@
 [![](https://img.shields.io/badge/see%20our-website-inactive.svg)](https://skinsrestorer.net/)
 [![Discord](https://img.shields.io/discord/186794372468178944.svg?color=blue&label=discord&logo=discord)](https://github.com/SkinsRestorer/SkinsRestorerX/blob/master/LICENSE)
 
+[![Discord](https://api.mcbanners.com/banner/saved/zfjyFfUbgtWKVR.png)](https://github.com/SkinsRestorer/SkinsRestorerX/blob/master/LICENSE)
+
