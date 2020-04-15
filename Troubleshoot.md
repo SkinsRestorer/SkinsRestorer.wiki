@@ -65,6 +65,11 @@ You can see this when you for example change a skin and you see the chunks reloa
 
 To figure IF its a plugin incompatibility best thing to do is running your server with skinsrestorer as the only plugin and see if it than works. if so you can try adding plugins and check each time if the plugin still works. this way you can identify the plugin that might cause this.  
 
+### server incompatability
+
+We do not support forge, only catserver some times..
+
+we also dont support Flamecord as they change the loginresult.Property some how and the sourcecode can not be found.
 
 ### Connection
 If skins do not show up in your skins folder after running the command, this might be a indication that your server can not establish connection to the services we need.
