@@ -1,3 +1,5 @@
+[WARNING] IF you are using bungeecord, you must configure locals on bungeecord side.
+
 
 ### Table Of Contents
 
