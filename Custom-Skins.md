@@ -36,7 +36,7 @@ This web app allows your players to uploads .png skin files to the database that
 2. decode a skin to use the template (for example: [notch](https://sessionserver.mojang.com/session/minecraft/profile/069a79f444e94726a5befca90e38aaf5))
 3. replace it with your skindata and make sure all info matches
 4. encode it again with base64 and apply it to the matching .skin file
-5. make sure you set the 3th line on 2524608000 (wich is year 2050) wich will avoid getting the skin invalid
+5. make sure you set the 3th line on 2524608000000 (year 2050) which will avoid getting the skin invalid
 
 ### Apply custom default skins
 
