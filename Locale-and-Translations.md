@@ -1,5 +1,5 @@
 [WARNING] IF you are using bungeecord, you must configure locals on bungeecord side.
-
+[WARNING] use [https://skinsrestorer.net/unicode](https://skinsrestorer.net/unicode) to convert your file to approved Unicode!
 
 ### Table Of Contents
 
