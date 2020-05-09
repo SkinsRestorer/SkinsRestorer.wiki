@@ -29,7 +29,7 @@ With skinsrestorer, players have the ability to use /skin <skin> to change there
 
 
 ### Everyone:
-If you wish to allow all your players to change there skin you are not required to change configuration. Make sure that in your configuration `SkinWithoutPerm` is set to `true`. 
+If you wish to allow all your players to change there skin you are not required to change configuration. Just make sure that `SkinWithoutPerm` in your SkinsRestorer configuration is set to `true`. 
 
 You can go to the [Next Step](#default-skins)
 
