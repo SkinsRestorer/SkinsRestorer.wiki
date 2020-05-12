@@ -4,6 +4,7 @@ old locale way
 ```
 Permissions:
   NewPermissions: true
+- skinsgui title is bukkit only
 
   &
 SkinWithoutPerm: false
