@@ -76,10 +76,13 @@ If skins do not show up in your skins folder after running the command, this mig
 
 You can see this by doing `sr status`, in here you can view the successfully connected api's  
 
-Requirements for SkinsRestorer connection are:
+#### Firewall passthrough requirements
 
-https://api.mojang.com/ tcp port 443 80 53
+> All of the required rules are **outgoing** and not incoming. Your server must be able to connect to the other networks. SkinsRestorer does **not** require any incoming traffic to be accepted
 
-https://sessionserver.mojang.com/ tcp port 443 80 53
-
-
+| Address | protocol | port(s) | Reason |
+| --- | --- | --- | --- |
+| https://api.mojang.com/ | TCP | 443, 80 | Skin data is fetched from this API |
+| https://sessionserver.mojang.com/ | TCP | 443, 80 | Player data is fetched from this API |
+| ANY (your server's DNS servers) | TCP and UDP | 53 | Used by your server to know what "api.mojang.com" and "sessionserver.mojang.com" even means |
+| https://api.minetools.eu/ | TCP | 443, 80 | The main API that SkinsRestorer uses before falling back to Mojang's API |
