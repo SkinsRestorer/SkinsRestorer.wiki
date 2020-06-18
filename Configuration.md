@@ -49,6 +49,7 @@ Now you can start giving individual permissions, for the full permissions list s
 
 Command | Permissions
 ----------------|-------
+`/skin` | `skinsrestorer.command`
 `/skin <skin name>` | `skinsrestorer.command.set`
 `/skin <URL>` | `skinsrestorer.command.set.url`
 `/skins` | `skinsrestorer.command.gui`
