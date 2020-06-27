@@ -6,4 +6,5 @@ When using bungee?
 if you are using bungee you must have a plugin that calls to the api on bungee cord. you would need to use in/out put channels to send this information across both of your custom plugins. 
 
 getting issues?
-check your startup, use the template from the skinsrestorer api.
+* make sure to import the api in your code and define skinsrestorer api and bukkitapi (see example code)
+* if you dont know that the issue is causing, include a try catch so you can print our exceptions using e.print... etc
