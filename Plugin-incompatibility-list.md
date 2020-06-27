@@ -6,3 +6,5 @@
 * small / custom world plugins
 
 ## known plugin list
+MundoSK
+WorldChangeScreenRemover
