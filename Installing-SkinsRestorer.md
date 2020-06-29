@@ -10,7 +10,8 @@ In here you can find everything you need for your first time installation of Ski
 - [Basic Setup](#Basic-Setup)
   - [Setup Spigot](#Setting-up-SR-for-Spigot)
   - [Setup BungeeCord](#Setting-up-SR-for-Bungee-with-Spigot)
-
+- [Advanced Installation](#Advanced-Installation)
+  - [Securing Bungee Networks](#securing-bungee-networks)
 ## Requirements
 To be able tho use SkinsRestorer on your server, little is needed:
 
@@ -59,4 +60,16 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 ## Advanced Installation
 
 ### Securing Bungee Networks
-coming soon.
+#### what happend?
+Because the plugin is open source and a lot of bungee network owners are not blocking off ports using firewall, we see hack client makers abusing a vulnerability caused by not securing bungee networks.
+
+This security issue comes from the channel we use betwene bungee and spigot for opening the GUI menu, getting selected actions back to bungee, and also sending skin data to bukkit to use for instaskinchange (so users dont need to rejoin)
+
+#### how should i secure my self?
+You should secure your backend servers by only allowing bungee to connect to it over the server port. this can be done by using iptables on both bungee and spigot, or other measurements that block off non whitelisted connections over the port server ports. We advice you to host both bungee & spigot by your self and not use minecraft server hosting where you can not secure your ports, or change firewall settings.
+
+We will create a step by step guide soon to educate bungee network owners and how to secure them selves for network related exploits.
+
+#### what if i can not secure my self?
+If you can not secure your self, we advice you to not put the jar on the spigot side. This will mitigate the risk as the cost of skins gui and instaskinchange (you would need to rejoin or change server)
+
