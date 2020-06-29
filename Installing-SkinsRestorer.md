@@ -58,5 +58,5 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 
 ## Advanced Installation
 
-## Securing Bungee Networks
+### Securing Bungee Networks
 coming soon.
