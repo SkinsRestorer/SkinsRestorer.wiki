@@ -55,3 +55,8 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 2. Place the plugin in ./mods/ folder (where Sponge is located).
 3. Restart the server.
 4. That's it!
+
+## Advanced Installation
+
+## Securing Bungee Networks
+coming soon.
