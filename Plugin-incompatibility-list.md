@@ -9,7 +9,11 @@ Launchers that have build in skin mods or other game altering mods that block re
 * Script - they can hook into skins
 * small / custom world plugins
 
+#### Plugins that need config change
+* fastlogin -> fastlogin config.yml forwardSkin: false
+* MundoSK -> MundoSK config.yml usecustomskins: false
+
 ## known plugin list
-* MundoSK
+
 * Nicknamer
 * WorldChangeScreenRemover
