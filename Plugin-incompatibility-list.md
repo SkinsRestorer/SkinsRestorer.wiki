@@ -1,3 +1,7 @@
+#### Incompatible clients 
+Launchers that have build in skin mods or other game altering mods that block refresher.
+
+* tlauncher
 
 
 ## general plugin types causing issues
@@ -7,4 +11,5 @@
 
 ## known plugin list
 MundoSK
+Nicknamer
 WorldChangeScreenRemover
