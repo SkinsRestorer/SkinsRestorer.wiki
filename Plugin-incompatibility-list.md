@@ -10,6 +10,6 @@ Launchers that have build in skin mods or other game altering mods that block re
 * small / custom world plugins
 
 ## known plugin list
-MundoSK
-Nicknamer
-WorldChangeScreenRemover
+* MundoSK
+* Nicknamer
+* WorldChangeScreenRemover
