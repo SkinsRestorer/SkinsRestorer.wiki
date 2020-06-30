@@ -71,5 +71,5 @@ You should secure your backend servers by only allowing bungee to connect to it 
 We will create a step by step guide soon to educate bungee network owners and how to secure them selves for network related exploits.
 
 #### what if i can not secure my self?
-If you can not secure your self, we advice you to not put the jar on the spigot side. This will mitigate the risk as the cost of skins gui and instaskinchange (you would need to rejoin or change server)
+If you can not secure your self, we advice you to not put the jar on the spigot side. This will mitigate the risk at the cost of skins gui and instaskinchange (you would need to rejoin or change server)
 
