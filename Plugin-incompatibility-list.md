@@ -8,6 +8,7 @@ Launchers that have build in skin mods or other game altering mods that block re
 * mostly all other skin plugins like myskin
 * Script - they can hook into skins
 * small / custom world plugins
+* Some TabList plugins
 
 #### Plugins that need config change
 * fastlogin -> fastlogin config.yml forwardSkin: false
@@ -17,3 +18,4 @@ Launchers that have build in skin mods or other game altering mods that block re
 
 * Nicknamer
 * WorldChangeScreenRemover
+* Tablisknu
