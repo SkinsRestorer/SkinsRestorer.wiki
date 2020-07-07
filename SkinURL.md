@@ -1,5 +1,12 @@
 # Skin URL GUIDE
 
+Step1 [Confirm](#step-1-confirm-a-valid-skin)
+
+Step2 [Upload](#step-2-uploading-to-imgur)
+
+step3 [Get URL](#step-3-getting-the-url)
+
+
 ## Step 1: Confirm a valid skin
 
 Make sure the URL your point to contains only the valid skin. A valid skin url should look like this: [https://i.imgur.com/QuoWt6B.png](https://i.imgur.com/QuoWt6B.png)
