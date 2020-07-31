@@ -1,5 +1,5 @@
 - update also both when installing bungee
-
+- add message channel possibility as api 
 old locale way
 ```
 Permissions:
