@@ -7,6 +7,8 @@
 - [Permissions messages](#permissions-messages)
 - [Success Messages](#success-messages)
 - [Other useful messages](#other-useful-messages)
+- [ERROR messages](#error-messages)
+- [Prefix](#prefix)
 - [Skins gui](#skins-gui)
 - [old help](#old-help)
 
@@ -16,7 +18,7 @@ Default values:
 
 ## help messages
 
-In this section we will explain how you can change the new command system
+In this section we will explain how you can change the help messages. 
 
 
 ***
@@ -65,11 +67,10 @@ acf-core.help_search_header = &3[&2&lSkinsRestorer&r&3] &7- &bCommands matching 
 ## permissions messages
 
 ```yml
-PLAYER_HAS_NO_PERMISSION: '&e[&2SkinsRestorer§e] &4Error&8: &cYou don''t have permission
-  to do this.'
-PLAYER_HAS_NO_PERMISSION_SKIN: '&e[&2SkinsRestorer&e] &4Error&8: &cYou don''t have
-  permission to set this skin.'
-SKIN_DISABLED: '&e[&2SkinsRestorer&e] &4Error&8: &cThis skin is disabled by an administrator.'
+PLAYER_HAS_NO_PERMISSION_SKIN: '&4Error&8: &cYou don''t have permission to set this
+  skin.'
+PLAYER_HAS_NO_PERMISSION_URL: '&4Error&8: &cYou don''t have permission to set skins
+  by URL.'
 ```
 &
 ```
@@ -80,16 +81,22 @@ acf-core.permission_denied = &3[&2&lSkinsRestorer&r&3] &cI'm sorry, but you do n
 
 SkinsRestorer has Difrent Success messages when using different commands
 
+User:
 Command and aliases | Description | Locale
 ----------------|--------------|-------
 `/skin <skin>` | Your skin has been changed | `SKIN_CHANGE_SUCCESS`
 `/skin set <player>` | You set %player's skin | `ADMIN_SET_SKIN`
 `/skin clear` | clearing your skin successfully | `SKIN_CLEAR_SUCCESS`
-`/skin clear <player>` | clearing a player skin successfully | `SKIN_CLEAR_ISSUER`
 `/skin update` | Your skin has been updated | `SUCCESS_UPDATING_SKIN`
-`/skin update <player>` | Skin updated for player | `SUCCESS_UPDATING_SKIN`
-`/sr drop <player>` | dropped skindata successfully | `SKIN_DATA_DROPPED`
 
+Admin:
+Command and aliases | Description | Locale
+----------------|--------------|-------
+`/skin clear <player>` | clearing a player skin successfully | `SKIN_CLEAR_ISSUER`
+`/skin update <player>` | Skin updated for player | `SUCCESS_UPDATING_SKIN_OTHER`
+`/sr drop <player>` | dropped skindata successfully | `SKIN_DATA_DROPPED`
+`/sr set <player> <skin>` | you set %p skin | `ADMIN_SET_SKIN`
+`/sr drop <player>` | skin data for %p dropped | `SKIN_DATA_DROPPED`
 
 ## other useful messages
 
@@ -102,6 +109,33 @@ WAIT_A_MINUTE: '&e[&2SkinsRestorer&e] &4Error&8: &cPlease wait a minute before r
   that skin again. (Rate Limited)'
 ```
 
+## ERROR messages
+
+In this section we list a overview of the error messages.
+
+|          Locale         |                          occurrence/ trigger                         |           message description           |
+|:-----------------------:|----------------------------------------------------------------------|-----------------------------------------|
+| `SKIN_DISABLED`         | when %p set config.DisabledSkins                                     | skin is disabled                        |
+| `INVALID_PLAYER`        | when %skin is to small, nonexistent or bad link                      | %player is not a valid username or URL. |
+| `ERROR_UPDATING_URL`    | when %p does /skin update while having custom (url) skin             | You can't update custom url skins       |
+| `ERROR_INVALID_URLSKIN` | when player use url that does not point to a valid skin (skin image) | Invalid skin url or format              |
+| `ERROR_MS_FULL`         | When the api for custom url skins has timed out / offline            | API timed out while uploading skin      |
+| `ERROR_MS_GENERIC`      | The error from our api that we send to the player                    | MS Error: %error                        |
+| `GENERIC_ERROR`         | unused (might change in the future)                                  | An error occurred while requesting skin |
+| `ERROR_NO_SKIN`         | setting the skin of Mojang account that has no skin                  | his player has no skin set              |
+| `ALT_API_FAILED`        |                                                                      |                                         |
+| `MS_API_FAILED`         |                                                                      |                                         |
+| `NO_SKIN_DATA`          |                                                                      |                                         |
+
+
+## Prefix
+
+The prefix (`messages.yml` `PREFIX`) is turned on by default. And can be disabled in SkinsRestorer folder `Config.yml` -> `DisablePrefix: false`
+
+The default value is `&e[&2SkinsRestorer&e] `
+Keep in mind how it ends with a __white space__ "` `" at the end. Depending on your punctuation preferences you can change this also.
+
+
 ## skins (gui)
 
 Some lines for the skins menu can be found in the `messages.yml`.
@@ -109,6 +143,7 @@ Below is a list with those lines:
 Description | line txt | Locale
 ----------------|--------------|-------
 Message after performing /skins | Opening the skins menu | `MENU_OPEN`
+Inventory title | Skins menu - page %page | `SKINSMENU_TITLE_NEW`
 When hovering on the right panel | » Next Page » | `NEXT_PAGE`
 When hovering on the left panel | « Previous Page « | `PREVIOUS_PAGE`
 When hovering the center red | Remove Skin | `REMOVE_SKIN`
@@ -123,6 +158,7 @@ wip
 
 # messages.yml
 ```yml
+PREFIX: '&e[&2SkinsRestorer&e] '
 HELP_SKIN_CLEAR: Clears your skin.
 HELP_SKIN_CLEAR_OTHER: Clears the skin of another player.
 HELP_SKIN_UPDATE: Updates your skin.
@@ -130,43 +166,52 @@ HELP_SKIN_UPDATE_OTHER: Updates the skin of another player.
 HELP_SKIN_SET: Sets your skin.
 HELP_SKIN_SET_OTHER: Sets the skin of another player.
 HELP_SR_RELOAD: Reloads the configuration file.
-HELP_SR_STATUS: Checks needed API services for this plugin to work.
+HELP_SR_STATUS: Checks plugin needed API services
 HELP_SR_DROP: Drops the players skin data.
-HELP_SR_PROPS: Displays the players actual skin as properties.
-PLAYER_HAS_NO_PERMISSION_SKIN: '&e[&2SkinsRestorer&e] &4Error&8: &cYou don''t have
-  permission to set this skin.'
-SKIN_DISABLED: '&e[&2SkinsRestorer&e] &4Error&8: &cThis skin is disabled by an administrator.'
-NOT_PREMIUM: '&e[&2SkinsRestorer&e] &4Error&8: &cPremium player with that name does
-  not exist.'
-INVALID_PLAYER: '&e[&2SkinsRestorer&e] &4Error&8: &c%player is not a valid username.'
-SKIN_COOLDOWN_NEW: '&e[&2SkinsRestorer&e] &4Error&8: &cYou can change your skin again
-  in &e%s &cseconds.'
-SKIN_CHANGE_SUCCESS: '&e[&2SkinsRestorer&e] &2Your skin has been changed.'
-SKIN_CLEAR_SUCCESS: '&e[&2SkinsRestorer&e] &2Your skin has been cleared.'
-SKIN_CLEAR_ISSUER: '&e[&2SkinsRestorer&e] &2Skin cleared for player %player.'
-SUCCESS_UPDATING_SKIN: '&e[&2SkinsRestorer&e] &2Your skin has been updated.'
-SUCCESS_UPDATING_SKIN_OTHER: '&e[&2SkinsRestorer&e] &2Skin updated for player %player.'
-ERROR_UPDATING_SKIN: '&e[&2SkinsRestorer&e] &4Error&8: &cAn error happened while updating
-  your skin. Please try again later!'
-GENERIC_ERROR: '&e[&2SkinsRestorer&e] &4Error&8: &cAn error occurred while requesting
-  skin data, please try again later!'
-WAIT_A_MINUTE: '&e[&2SkinsRestorer&e] &4Error&8: &cPlease wait a minute before requesting
-  that skin again. (Rate Limited)'
-MENU_OPEN: '&2Opening the skins menu...'
-NEXT_PAGE: '&a&l»&7 Next Page&a&l »'
-PREVIOUS_PAGE: '&e&l«&7 Previous Page&e&l «'
-REMOVE_SKIN: '&c&l»&7 Remove Skin&c&l «'
-SELECT_SKIN: '&2Click to select this skin'
-ADMIN_SET_SKIN: '&e[&2SkinsRestorer&e] &2You set %player''s skin.'
-SKIN_DATA_DROPPED: '&e[&2SkinsRestorer&e] &2Skin data for player %player dropped.'
-STATUS_OK: '&e[&2SkinsRestorer&e] &2Mojang API connection successful!'
-ALT_API_FAILED: '&e[&2SkinsRestorer&e] &4Error&8: &cSkin Data API is overloaded, please
+HELP_SR_PROPS: Displays the players current skin as properties.
+PLAYER_HAS_NO_PERMISSION_SKIN: '&4Error&8: &cYou don''t have permission to set this
+  skin.'
+PLAYER_HAS_NO_PERMISSION_URL: '&4Error&8: &cYou don''t have permission to set skins
+  by URL.'
+SKIN_DISABLED: '&4Error&8: &cThis skin is disabled by an administrator.'
+NOT_PREMIUM: '&4Error&8: &cPremium player with that name does not exist.'
+INVALID_PLAYER: '&4Error&8: &c%player is not a valid username or URL.'
+SKIN_COOLDOWN: '&4Error&8: &cYou can change your skin again in &e%s &cseconds.'
+SKIN_CHANGE_SUCCESS: '&2Your skin has been changed.'
+SKIN_CLEAR_SUCCESS: '&2Your skin has been cleared.'
+SKIN_CLEAR_ISSUER: '&2Skin cleared for player %player.'
+MS_UPDATING_SKIN: '&2Uploading skin, please wait...(This may take up some time)'
+SUCCESS_UPDATING_SKIN: '&2Your skin has been updated.'
+SUCCESS_UPDATING_SKIN_OTHER: '&2Skin updated for player %player.'
+ERROR_UPDATING_SKIN: '&4Error&8: &cAn error occurred while updating your skin. Please
   try again later!'
-NO_SKIN_DATA: '&e[&2SkinsRestorer&e] &4Error&8: &cNo skin data acquired! Does this
-  player have a skin?'
-RELOAD: '&e[&2SkinsRestorer&e] &2Config and Locale has been reloaded!'
-OUTDATED: "&e[&2SkinsRestorer&e] &4You are running an outdated version of SkinsRestorer!\n\
-  &cPlease update to the latest version on Spigot: \n&ehttps://www.spigotmc.org/resources/skinsrestorer.2124/"
+ERROR_UPDATING_URL: "&4Error&8: &cYou can't update custom url skins! \n&cRequest again\
+  \ using /skin url"
+ERROR_INVALID_URLSKIN: "&4Error&8: &cInvalid skin url or format, \n&cTry uploading\
+  \ your skin to imgur and right click 'copy image address' \n&cFor guide see: &c&oskinsrestorer.net/skinurl"
+ERROR_MS_FULL: '&4MS Error&8: &cAPI timed out while uploading your &cskin. Please
+  try again later. (MineSkin)'
+ERROR_MS_GENERIC: '&4MS Error&8: &c%error%'
+GENERIC_ERROR: '&4Error&8: &cAn error occurred while requesting skin data, please
+  try again later!'
+WAIT_A_MINUTE: '&4Error&8: &cPlease wait a minute before requesting that skin again.
+  (Rate Limited)'
+ERROR_NO_SKIN: '&4Error&8: &cThis player has no skin set.'
+SKINSMENU_OPEN: '&2Opening the skins menu...'
+SKINSMENU_TITLE_NEW: '&9Skins Menu - Page %page'
+SKINSMENU_NEXT_PAGE: '&a&l»&7 Next Page&a&l »'
+SKINSMENU_PREVIOUS_PAGE: '&e&l«&7 Previous Page&e&l «'
+SKINSMENU_REMOVE_SKIN: '&c&l[ &7Remove Skin&c&l ]'
+SKINSMENU_SELECT_SKIN: '&2Click to select this skin'
+ADMIN_SET_SKIN: '&2You set %player''s skin.'
+SKIN_DATA_DROPPED: '&2Skin data for player %player dropped.'
+STATUS_OK: '&2Mojang API connection successful!'
+ALT_API_FAILED: '&4Error&8: &cSkin Data API is overloaded, please try again later!'
+MS_API_FAILED: '&4Error&8: &cMineSkin API is overloaded, please try again later!'
+NO_SKIN_DATA: '&4Error&8: &cNo skin data acquired! Does this player have a skin?'
+RELOAD: '&2Config and Locale has been reloaded!'
+OUTDATED: "&4You are running an outdated version of SkinsRestorer!\n&cPlease update\
+  \ to the latest version on Spigot: \n&ehttps://www.spigotmc.org/resources/skinsrestorer.2124/"
 SR_LINE: '&7&m----------------------------------------'
 HELP_PLAYER: |2-
     &2&lSkinsRestorer &7- &f&lv%ver%
@@ -187,9 +232,11 @@ HELP_PLAYER: |2-
 #
 # For more information about messages        -> https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Locale-and-Translations/
 # For Advanced help or other go to our Discord: https://discord.me/SkinsRestorer/
-acf-core.permission_denied = &3[&2&lSkinsRestorer&r&3] I'm sorry, but you do not have permission to perform this command.
+#
+# [Warning!] all non Windows-1252 should be in unicode! (China, Perzisch, russian)  use https://skinsrestorer.net/unicode for command-messages.properties & messages.yml
+acf-core.permission_denied = &3[&2&lSkinsRestorer&r&3] &cI'm sorry, but you do not have permission to perform this command.
 acf-core.error_generic_logged = &e[&2SkinsRestorer&e] &4An error occurred. This problem has been logged. Sorry for the inconvenience.
-acf-core.unknown_command = Unknown Command, please type <c2>/help</c2>
+acf-core.unknown_command = Unknown Command, please type <c2>/skin</c2>
 acf-core.invalid_syntax = Usage: <c2>{command}</c2> <c3>{syntax}</c3>
 acf-core.error_prefix = Error: {message}
 acf-core.error_performing_command = I'm sorry, but there was an error performing this command.
@@ -197,7 +244,7 @@ acf-core.info_message = {message}
 acf-core.please_specify_one_of = &e[&2SkinsRestorer&e] &4Error&8: &cPlease specify one of (<c2>{valid}</c2>).
 acf-core.not_allowed_on_console = [SkinsRestorer] Error: Console may not execute this command.
 acf-core.could_not_find_player = &e[&2SkinsRestorer&e] &4Error&8: &cCould not find a player by the name&4: <c2>{search}</c2>
-acf-core.no_command_matched_search = &e[&2SkinsRestorer&e] &4Error&8: &cnot such command&4: <c2>{search}</c2>.
+acf-core.no_command_matched_search = &e[&2SkinsRestorer&e] &4Error&8: &cno such command&4: <c2>{search}</c2>.
 acf-core.help_page_information = - Showing page <c2>{page}</c2> of <c2>{totalpages}</c2> (<c3>{results}</c3> results).
 acf-core.help_no_results = &e[&2SkinsRestorer&e] &4Error&8: &cNo more results&4.
 acf-core.help_header = &3[&2&lSkinsRestorer&r&3] &7- &bShowing help for &a{commandprefix}{command}&7.
