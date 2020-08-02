@@ -123,7 +123,7 @@ In this section we list a overview of the error messages.
 | `ERROR_MS_GENERIC`      | The error from our api that we send to the player                    | MS Error: %error                        |
 | `GENERIC_ERROR`         | unused (might change in the future)                                  | An error occurred while requesting skin |
 | `ERROR_NO_SKIN`         | setting the skin of Mojang account that has no skin                  | his player has no skin set              |
-| `ALT_API_FAILED`        |                                                                      |                                         |
+| `ALT_API_FAILED`        | When the alternative back-up api also fails                          | Skin Data API is overloaded             |
 | `MS_API_FAILED`         |                                                                      |                                         |
 | `NO_SKIN_DATA`          |                                                                      |                                         |
 
