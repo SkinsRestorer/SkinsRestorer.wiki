@@ -3,6 +3,11 @@
 [WARNING] use [https://skinsrestorer.net/unicode](https://skinsrestorer.net/unicode) to convert `command-messages.properties` to the right enocode!
 ### Table Of Contents
 
+Community translation:
+- [Download your langue](#downloading-your-langue)
+- [How to Contribute](#how-to-Contribute)
+
+Customization info: 
 - [Help messages](#help-messages)
 - [Permissions messages](#permissions-messages)
 - [Success Messages](#success-messages)
@@ -15,6 +20,28 @@
 Default values:
 - [Messages.yml](#messagesyml)
 - [Command-messages.properties](#command-messagesproperties)
+
+## Community translation 
+
+### Downloading your langue
+In order to download the community translation, go to our translation branch: [[__link__]](https://github.com/SkinsRestorer/SkinsRestorerX/tree/l10n_master/src/main/resources).
+
+There you will find the ACF & locale translation.
+Please note that the messages.yml does not match the locale yet. you would need copy and paste each line.
+
+Translations are in the process so expect improvements soon! 
+
+### How to Contribute
+We have our own Crowdin page: [[__link__]](https://crowdin.com/project/SkinsRestorer) were you can contribute.
+
+When applying make sure to include your discord + discord id (#0000) so we can verify that your on our discord. 
+
+If a langue is missing, you can contact support on our discord.
+
+# Customization info
+If you do not like the default translations, you can customize it to your own liking. 
+In this section, you can find a overview of the locate and info on when which locale is triggered.
+
 
 ## help messages
 
@@ -155,6 +182,8 @@ hovering on a skull / skin | Click to select this skin | `SELECT_SKIN`
 If you set `UseOldSkinHelp: true` you are able to use the pre 13.6 help system in `messages.yml` -> HELP_PLAYER 
 
 wip
+
+
 
 # messages.yml
 ```yml
