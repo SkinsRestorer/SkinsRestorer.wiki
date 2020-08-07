@@ -4,7 +4,6 @@ Welcome to SkinsRestorer official wiki page! Here you will (likely) find all the
 
 🙋If you need help with SkinsRestorer, join our [[Discord](https://discord.me/skinsrestorer)] or read our [[Troubleshooting guide](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshoot)]
 
--  [**!**] For new 13.6 permissions info, [[Click Here](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-&-perms#new-136-commands)] [**!**]
 
 # About Skinsrestorer
 
@@ -16,8 +15,6 @@ SkinsRestorer is a plugin that restores skins for online & offline mode servers 
 [Official Spigot page](https://www.spigotmc.org/resources/skinsrestorer.2124/)
 
 
-[OLD Github page](https://github.com/Th3Tr0LLeR/SkinsRestorer---Maro)
-
 How to help? -> [this project github](https://github.com/SkinsRestorer/SkinsRestorerX)
 
 ## Contributors:
@@ -25,4 +22,4 @@ They can be found here: [Click Me](https://github.com/SkinsRestorer/SkinsRestore
 
 
 ## Donations
-SkinsRestorer is free and is meant to stay like this. However, if you'd like to show some love to original's dev, [click here](https://www.paypal.me/skinsrestorer)
+SkinsRestorer is free and is meant to stay like this. However, if you'd like to show some love to original's dev, [click here](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5U2HMU5QU3BSE&source=url)
