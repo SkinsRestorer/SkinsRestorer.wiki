@@ -14,3 +14,41 @@ If you are using bungee and you want your plugin to work from spigot. you could 
 
 ### Messages list
 
+to bungee:
+| Message (sr:messagechannel +) |
+|:-----------------------------:|
+| setSkin p skin                |
+| clearSkin p                   |
+| getSkins page                 |
+
+to bukkit:
+|                    Message                    |
+|:---------------------------------------------:|
+| sr:messagechannel OPENGUI p                   |
+| sr:skinchange SkinUpdate name value signature |
+
+
+
+### sending a message
+
+wip
+
+first you need to register the channel (on startup)
+`Bukkit.getMessenger().registerOutgoingPluginChannel(this, "sr:messagechannel");`
+
+example of how we send /skin set <player> <skin> over plugin message channel:
+```java
+        try {
+            ByteArrayOutputStream bytes = new ByteArrayOutputStream();
+            DataOutputStream out = new DataOutputStream(bytes);
+
+            out.writeUTF("setSkin");
+            out.writeUTF(p.getName());
+            out.writeUTF(skin);
+
+            p.sendPluginMessage(this, "sr:messagechannel", bytes.toByteArray());
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+```
