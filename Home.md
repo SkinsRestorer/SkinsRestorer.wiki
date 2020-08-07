@@ -1,4 +1,5 @@
 ![](http://i.imgur.com/WsKJtUWg.png)
+
 Welcome to SkinsRestorer official wiki page! Here you will (likely) find all the questions and informations you need, and how to make the best usage of SkinsRestorer, so hop on and get started now: [[Setup Instructions](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)]
 
 🙋If you need help with SkinsRestorer, join our [[Discord](https://discord.me/skinsrestorer)] or read our [[Troubleshooting guide](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshoot)]
