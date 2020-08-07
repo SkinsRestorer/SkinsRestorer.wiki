@@ -8,3 +8,9 @@ if you are using bungee you must have a plugin that calls to the api on bungee c
 getting issues?
 * make sure to import the api in your code and define skinsrestorer api and bukkitapi (see example code)
 * if you dont know that the issue is causing, include a try catch so you can print our exceptions using e.print... etc
+
+# Using Plugin Message Channel
+If you are using bungee and you want your plugin to work from spigot. you could use [*Plugin Message Channe*l](https://www.spigotmc.org/wiki/bukkit-bungee-plugin-messaging-channel/) to send the commands to bungee cord. 
+
+### Messages list
+
