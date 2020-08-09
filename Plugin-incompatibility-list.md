@@ -19,3 +19,4 @@ Launchers that have build in skin mods or other game altering mods that block re
 * Nicknamer
 * WorldChangeScreenRemover
 * Tablisknu
+* OldCombatMechanics (older versions)
