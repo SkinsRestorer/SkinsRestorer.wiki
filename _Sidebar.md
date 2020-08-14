@@ -7,7 +7,7 @@
 * [Installation](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Installing-SkinsRestorer)
 * [Configuration](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration)
 * [Locale and translations](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Locale-and-Translations)
-* [Troubleshooting](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshooting-SkinsRestorer-on-your-server)
+* [Troubleshooting](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshooting)
 * [Commands & permissions](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/cmds-&-perms)
 
 ### Features
