@@ -17,7 +17,7 @@ If you are using bungee and you want your plugin to work from spigot. you could 
 to bungee:
 | Message (sr:messagechannel +) |
 |:-----------------------------:|
-| setSkin p skin                |
+| setSkin p skin/url            |
 | clearSkin p                   |
 | getSkins page                 |
 
