@@ -21,3 +21,7 @@ Launchers that have build in skin mods or other game altering mods that block re
 * Tablisknu
 * OldCombatMechanics (older versions)
 * DeathMessagePrime
+
+## regular expression list.
+last update 29-8-2020
+(Nicknamer|WorldChangeScreenRemover|Tablisknu|OldCombatMechanics|DeathMessagePrime|MundoSK|fastlogin)
