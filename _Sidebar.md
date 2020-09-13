@@ -15,6 +15,7 @@
 * [Custom Skins](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Custom-Skins)
   * [Skinfile Generator](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Custom-Skins#skinfile-generator-for-dummys)
   * [Skin system](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Custom-Skins#skin-system)
+* [API](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/SkinsRestorerAPI)
 
 ### Misc
 * [.skin explained](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/About-.skin-&-.player)
