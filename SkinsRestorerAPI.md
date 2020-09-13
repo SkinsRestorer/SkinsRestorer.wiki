@@ -13,6 +13,8 @@ getting issues?
 If you are using bungee and you want your plugin to work from spigot. you could use [*Plugin Message Channe*l](https://www.spigotmc.org/wiki/bukkit-bungee-plugin-messaging-channel/) to send the commands to bungee cord. 
 
 ### Messages list
+sr:message is only to "forward" commands from spigot to bungee. This includes cooldown, permissions checks and always send feedback to player.
+If you want to run it as console (without checks) you will have to wait for sr:adminchannel
 
 to bungee:
 | Message (sr:messagechannel +) |
