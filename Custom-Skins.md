@@ -55,11 +55,11 @@ done!
 1. Get your skin file in .png format
 2. go to the website (https://riflowth.github.io/SkinFile-Generator/)
 3. hit browse and select your skin
-4. look for a premium skin name at https://mcskinsearch.com/
 5. fill in the skin name in the optional skin name field
-6. git upload
+   [!] Make sure it is lowercase & does not contain a space [!]
+6. Hit "Upload!"
 7. download the <name>.skin file
 8. upload / replace it on your bungee/plugins/skinsrestorer/skins folder
-9. if you dont have bungee, put it in your spigot
+9. if you don't have bungee, put it in your spigot
 (if you use mysql, open the file and insert the data in your skins rows.)
 done! you should now be able to do /skin <name> and it will appear!
