@@ -58,7 +58,7 @@ done!
 5. fill in the skin name in the optional skin name field
    [!] Make sure it is lowercase & does not contain a space [!]
 6. Hit "Upload!"
-7. download the <name>.skin file
+7. download the name.skin file
 8. upload / replace it on your bungee/plugins/skinsrestorer/skins folder
 9. if you don't have bungee, put it in your spigot
 (if you use mysql, open the file and insert the data in your skins rows.)
