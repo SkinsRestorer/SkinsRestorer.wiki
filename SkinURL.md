@@ -25,7 +25,7 @@ This time we are going to upload your custom skin format to imgur. Follow the fo
 
 **2. go to [https://imgur.com/upload?beta](https://imgur.com/upload?beta)**
 
-and upload the file
+and upload the file to **imgur** (see image below)
 
 ![](https://i.imgur.com/LvVYQxY.png)
 
