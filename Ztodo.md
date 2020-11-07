@@ -13,3 +13,5 @@ skinsrestorer.command
 skinsrestorer.command.set
 it will hide 5 of those empty lines
 ```
+skinurl:
+make it clear to not use `http://imgur.com/a/EodUkeA` but `https://i.imgur.com/Cq3B3gZ.png`
