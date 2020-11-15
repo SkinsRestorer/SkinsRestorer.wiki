@@ -1,17 +1,10 @@
 here are skinsrestorer commands.
 
 ## Table Of Contents
-13.6 or above:
-- [New Commands](#new-136-commands)
-- [list of perms](#newpermlist)
+- [Commands](#commands)
+- [list of perms](#permlist)
 
-13.5.3 & below:
-- [Old User cmds](#old-user-commands)
-- [Old Admin cmds](#old-admin-commands)
-
-- [Old Config cmds (Before v13.4)](#Config-Commands)
-
-## New 13.6 Commands
+## Commands
 
 Below is a list with commands and permissions. For each permission you need to have the parent permission. so for example:
 
@@ -59,55 +52,7 @@ skin = skinsrestorer.skin.<name>
 
 (example: skinsrestorer.skin.xknat)
 
-## _OLD_ User Commands
-[i] before 13.6 OR when using OLD permission system
-**note that the skinsmenu and skincooldown bypass are not given on op**
-
-if it says you have no permissions to acces these command make sure to read the **bungee install guide**
-
-Command and aliases | Description | Permissions
-----------------|--------------|-------
-`/skin` | the main command | `skinsrestorer.playercmds` or `OP`
-`/skin <skin name>` | changes your skin | `skinsrestorer.playercmds` or `OP`
-`/skins` | open the skinsmenu | `skinsrestorer.playercmds.menu`
-PERM | bypass the skinscooldown config | `skinsrestorer.bypasscooldown`
- 
- 
-## _OLD_ Admin Commands
-[i] before 13.6 OR when using OLD permission system
-
-Command and aliases | Description | Permissions
-----------------|--------------|-------
-`/sr` | shows the admin command | `skinsrestorer.cmds` or `OP`
-`/sr set <player> <skin>` | set's a player skin | `skinsrestorer.cmds` or `OP` **&** `skinsrestorer.playercmds`
-`/sr status` | test the mojang api | `skinsrestorer.cmds` or `OP`
-`/sr drop <skin>` | removes the <skin>.SKIN file | `skinsrestorer.cmds` or `OP` **&** `skinsrestorer.playercmds`
-`/sr remove <player>` | removes the <player>.PLAYER file | `skinsrestorer.cmds` or `OP` **&** `skinsrestorer.playercmds`
-`/sr props <player>` | gives the skinprops of the current player | `skinsrestorer.cmds` or `OP`
-PERM | bypass the disabledskins list | `skinsrestorer.bypassdisabled` or `OP`
-
-## Config Commands
-
-**config commands have been removed on version 13.4**
-
-Command and aliases | Description | Permissions
-----------------|--------------|-------
-`/sr config` `/skinsrestorer config` | show config options | `skinsrestorer.cmds` or `OP`
-`/sr reload` | reload and rebuilds the config | `skinsrestorer.cmds` or `OP`
-`/sr skinwithoutperm <true/false>` | enable or disable /skin commands without needing perms **bukkit only** | `skinsrestorer.cmds` or `OP`
-`/sr SkinExpiresAfter <number>` | set the skinsexpireafter config time **in minutes** read [guide](commands.md) for more info | `skinsrestorer.cmds` or `OP`
-`/sr skinCooldown <number>` | set the skin change cooldown time **in seconds** | `skinsrestorer.cmds` or `OP`
-`/sr defaultSkins <true/false>` | enabled or disable default skins read (configuring guide defaultskins) |  `skinsrestorer.cmds` or `OP`
-`/sr defaultSkins add <skin>` | add a skin to the defaultskin list | `skinsrestorer.cmds` or `OP`
-`/sr disabledSkins <true/false>` | block skins from /skin | `skinsrestorer.cmds` or `OP`
-`/sr disabledSkins add <skin>` | add a skin to the disabledskin list | `skinsrestorer.cmds` or `OP`
-`/sr updater <true/false>` | enable or disable update cheker | `skinsrestorer.cmds` or `OP`
-
-
-don't use this command unless you want to disable it all
-`/sr joinSkins <true/false>` | true => disable skins loading module on join |  `skinsrestorer.cmds` or `OP`
-
-# newpermlist
+# permlist
 
 Here is a list to give you a visual indication of the perms we have, for the list of command see [New Commands](#new-136-commands)
 
