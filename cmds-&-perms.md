@@ -2,6 +2,8 @@ here are skinsrestorer commands.
 
 ## Table Of Contents
 - [Commands](#commands)
+  - [Player commands](#player-commands)
+  - [Admin commands](#admin-commands)
 - [list of perms](#permlist)
 
 ## Commands
@@ -59,7 +61,6 @@ The perms can be found on [CommandReplacements.java](https://github.com/SkinsRes
 example:
 ```
   - main
-    - sub
     - sub
       - Addition 
 ```
