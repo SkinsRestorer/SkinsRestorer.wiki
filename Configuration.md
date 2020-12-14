@@ -169,7 +169,7 @@ If you wish to give special players the ability to set the disabled skins, you c
 
 ### Only selective skin
 
-wip PerSkinPermissions: true & skinsrestorer.skin.<skin>
+wip PerSkinPermissions: true & `skinsrestorer.skin.<skin>`
 
 ### Only there own skin
 
