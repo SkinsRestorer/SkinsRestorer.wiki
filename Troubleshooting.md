@@ -82,7 +82,8 @@ You can see this by doing `sr status`, in here you can view the successfully con
 
 | Address | protocol | port(s) | Reason |
 | --- | --- | --- | --- |
-| https://api.mojang.com/ | TCP | 443, 80 | Skin data is fetched from this API |
-| https://sessionserver.mojang.com/ | TCP | 443, 80 | Player data is fetched from this API |
-| ANY (your server's DNS servers) | TCP and UDP | 53 | Used by your server to know what "api.mojang.com" and "sessionserver.mojang.com" even means |
+| https://api.mojang.com/ | TCP | 443, 53 | API to request player uuid |
+| https://sessionserver.mojang.com/ | TCP | 443, 53 | Skin data is fetched from this API |
 | https://api.minetools.eu/ | TCP | 443, 80 | The main API that SkinsRestorer uses before falling back to Mojang's API |
+| https://api.ashcon.app/ | TCP | 443, 53 | Backup api for uuid & skin |
+| https://api.mineskin.org/ | TCP | 443, 53 | API for skinurl & custom skins. |
