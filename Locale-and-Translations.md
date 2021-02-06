@@ -143,7 +143,7 @@ In this section we list a overview of the error messages.
 |          Locale         |                          occurrence/ trigger                         |           message description           |
 |:-----------------------:|----------------------------------------------------------------------|-----------------------------------------|
 | `SKIN_DISABLED`         | when %p set config.DisabledSkins                                     | skin is disabled                        |
-| `INVALID_PLAYER`        | when %skin is to small, nonexistent or bad link                      | %player is not a valid username or URL. |
+| `INVALID_PLAYER`        | when %skin is to small, nonexistent or bad link                      | %skin is not a valid username or URL. |
 | `ERROR_UPDATING_URL`    | when %p does /skin update while having custom (url) skin             | You can't update custom url skins       |
 | `ERROR_INVALID_URLSKIN` | when player use url that does not point to a valid skin (skin image) | Invalid skin url or format              |
 | `ERROR_MS_FULL`         | When the api for custom url skins has timed out / offline            | API timed out while uploading skin      |
