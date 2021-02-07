@@ -78,7 +78,7 @@ You can see this by doing `sr status`, in here you can view the successfully con
 
 #### Firewall passthrough requirements
 
-> All of the required rules are BOTH **outgoing** and **incoming**. Your server must be able to connect to the other networks. SkinsRestorer does **not** require any incoming traffic to be accepted
+> All of the required rules are **outgoing**, the only incoming traffic that should be accepted is the one from already estabilshed connections. Your server must be able to connect to the other networks. SkinsRestorer does **not** require any incoming traffic from new connections to be accepted.
 
 | Address | protocol | port(s) | Reason |
 | --- | --- | --- | --- |
