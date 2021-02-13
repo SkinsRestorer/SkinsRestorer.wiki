@@ -75,7 +75,7 @@ we also dont support Flamecord as they change the loginresult.Property some how 
 *SkinsRestorer needs connection to download skin data, you can test your current connection using `/sr status`*
 
 How are you hosting your server?
-[ Local / Minecraft server hosting (panel) / VPS & Dedicated server hosting (root access) ]
+[ [Local](#resolve-local-firewall) / [Minecraft server hosting (panel)](#resolve-mc-provider-firewall) / [VPS & Dedicated server hosting (root access)](#resolve-dedi-server-firewall) ]
 ***
 
 ## Resolve Local Firewall
