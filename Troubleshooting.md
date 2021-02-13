@@ -71,10 +71,61 @@ We do not support forge, only catserver some times..
 
 we also dont support Flamecord as they change the loginresult.Property some how and the sourcecode can not be found.
 
-### Connection
-If skins do not show up in your skins folder after running the command, this might be a indication that your server can not establish connection to the services we need.
+# Connection
+*SkinsRestorer needs connection to download skin data, you can test your current connection using `/sr status`*
 
-You can see this by doing `sr status`, in here you can view the successfully connected api's  
+How are you hosting your server?
+[ Local / Minecraft server hosting (panel) / VPS & Dedicated server hosting (root access) ]
+***
+
+## Resolve Local Firewall
+
+Please select System:
+
+[ [Linux](#resolve-local-firewall-linux) / [Windows](#resolve-local-firewall-windows) ]
+
+### Resolve Local Firewall Linux
+
+### Resolve Local Firewall Windows
+
+## Resolve MC Provider Firewall
+
+When you only have access to a panel like multicraft or cpanel, you are not able to change firewall settings.
+
+IF you do have access to ssh / root command line, go to -> [Dedi server](#resolve-dedi-server-firewall)
+
+Use Below template to create a ticket / send @ to your Minecraft hosting provider
+
+
+```
+Dear Mc-Service provider,
+
+This is a email template copy'd from github:SkinsRestorer/SkinsRestorerX
+
+To allow some of my plugins (SkinsRestorer) to function, i would need new & established connection on and from my server.
+
+SkinsRestorer is a plugin that needs connection to the official mojang api as well as other services to update & customize my skins experience.
+See https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshooting/#firewall-passthrough-requirements for reference on the needed connection as well as a script "we" (SkinsRestorer) provide to other server owners to allow connection through the firewall.
+
+If you have any questions, you can contact us on:
+Discord - https://discord.gg/sAhVsyU
+Email - support@skinsrestorer.net
+```
+
+## Resolve dedi server Firewall
+
+The following script should allow new and established connections. 
+
+```
+sudo iptables -I INPUT 1  -p udp -m state --state ESTABLISHED     -j ACCEPT
+sudo iptables -I INPUT 1 -p tcp -m state --state ESTABLISHED     -j ACCEPT
+sudo iptables -I OUTPUT 1 -p tcp -m state --state NEW,ESTABLISHED -j ACCEPT
+sudo iptables -I OUTPUT 1 -p udp -m state --state NEW,ESTABLISHED -j ACCEPT
+sudo update-ca-certificates -f
+sudo /var/lib/dpkg/info/ca-certificates-java.postinst configure
+```
+
+Or you can see [Firewall passthrough requirements](#firewall-passthrough-requirements) to manual allow api. 
 
 #### Firewall passthrough requirements
 
@@ -84,6 +135,6 @@ You can see this by doing `sr status`, in here you can view the successfully con
 | --- | --- | --- | --- |
 | https://api.mojang.com/ | TCP | 443, 53 | API to request player uuid |
 | https://sessionserver.mojang.com/ | TCP | 443, 53 | Skin data is fetched from this API |
-| https://api.minetools.eu/ | TCP | 443, 80 | The main API that SkinsRestorer uses before falling back to Mojang's API |
+| https://api.minetools.eu/ | TCP | 443, 80, 53 | The main API that SkinsRestorer uses before falling back to Mojang's API |
 | https://api.ashcon.app/ | TCP | 443, 53 | Backup api for uuid & skin |
 | https://api.mineskin.org/ | TCP | 443, 53 | API for skinurl & custom skins. |
