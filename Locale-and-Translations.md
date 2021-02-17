@@ -47,6 +47,7 @@ In this section, you can find a overview of the locate and info on when which lo
 
 In this section we will explain how you can change the help messages. 
 
+[!] A RESTART IS __REQUIRED__ [!]
 
 ***
 
