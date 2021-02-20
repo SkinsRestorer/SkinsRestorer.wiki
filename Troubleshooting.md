@@ -98,18 +98,21 @@ Use Below template to create a ticket / send @ to your Minecraft hosting provide
 
 
 ```
+Firewall issues - this is a email template copied from github:SkinsRestorer/SkinsRestorerX
+
+
 Dear Mc-Service provider,
 
-This is a email template copy'd from github:SkinsRestorer/SkinsRestorerX
+I believe that your firewall setup is restricting one of my plugins to work properly, namely, SkinsRestorer.
+In order to allow it to function properly, I need to be able to open new outgoing connections to specific HTTP API services. You can see the list of required traffic at https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshooting#firewall-passthrough-requirements.
 
-To allow some of my plugins (SkinsRestorer) to function, i would need new & established connection on and from my server.
+I kindly request that you permit such traffic for all Minecraft hosting services associated with my account.
 
-SkinsRestorer is a plugin that needs connection to the official mojang api as well as other services to update & customize my skins experience.
-See https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Troubleshooting/#firewall-passthrough-requirements for reference on the needed connection as well as a script "we" (SkinsRestorer) provide to other server owners to allow connection through the firewall.
-
-If you have any questions, you can contact us on:
+If you have any questions, feel free to contact SkinsRestorer's team via:
 Discord - https://discord.gg/sAhVsyU
 Email - support@skinsrestorer.net
+
+Kind regards.
 ```
 
 ## Resolve dedi server Firewall
