@@ -100,7 +100,6 @@ Use Below template to create a ticket / send @ to your Minecraft hosting provide
 ```
 Firewall issues - this is a email template copied from github:SkinsRestorer/SkinsRestorerX
 
-
 Dear Mc-Service provider,
 
 I believe that your firewall setup is restricting one of my plugins to work properly, namely, SkinsRestorer.
