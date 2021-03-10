@@ -41,7 +41,7 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 
 1. Download the latest version from https://www.spigotmc.org/resources/skinsrestorer.2124/
 2. Place the SkinsRestorer.jar in ./plugins/ folders of **every spigot** server.
-3. Place the plugin in ./plugins/ folder of every **BungeeCord** server.
+3. Place the SkinsRestorer.jar in ./plugins/ folder of every **BungeeCord** server.
 4. Check & set on **every backend** server (spigot/paper) `spigot.yml` -> `bungeecord: true`
 5. Restart (`/restart` or `/stop`) all servers
 [Plugman or /reload are NOT supported, use /stop or /end]
