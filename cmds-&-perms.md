@@ -20,7 +20,7 @@ Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/skin` | the main command | `skinsrestorer.command`  **¹**
 `/skin <skin name>` | changes your skin | `skinsrestorer.command.set`  **¹**
-`/skin <URL>` | Allow players to set a .png skin | `skinsrestorer.command.set.url`
+`/skin url <URL>` | Allow players to set a .png skin | `skinsrestorer.command.set.url`
 `/skin set <player> <skin>` | set's a **player** skin | `skinsrestorer.command.set.other`
 `/skins` | open the skinsmenu | `skinsrestorer.command.gui`
 `/skin clear` | reset your skin | `skinsrestorer.command.clear`  **¹**
@@ -40,7 +40,9 @@ Command and aliases | Description | Permissions
 ----------------|--------------|-------
 `/sr` | shows the admin command | `skinsrestorer.admincommand`
 `/sr status` | test the mojang api | `skinsrestorer.admincommand.status`
-`/skin drop <player\|skin> <target>` | removes the .SKIN OR .player file | `skinsrestorer.admincommand.drop`
+`/sr applyskin <player>` | re-apply skin of player | `skinsrestorer.admincommand.applyskin`
+`/sr CreateCustom <name> <url>` | Create custom skin from a url.png | `skinsrestorer.admincommand.applyskin`
+`/sr drop <player\|skin> <target>` | removes the .skin OR .player file | `skinsrestorer.admincommand.drop`
 `/sr props <player>` | gives the skinprops of the player | `skinsrestorer.admincommand.props`
 `/sr reload` | reload config & Locale | `skinsrestorer.admincommand.reload`
 
@@ -78,8 +80,9 @@ example:
 ```
   - skinsrestorer.admincommand
     - skinsrestorer.admincommand.status
+    - skinsrestorer.admincommand.applyskin
+    - skinsrestorer.admincommand.createcustom
     - skinsrestorer.admincommand.drop
-    - skinsrestorer.admincommand.props
     - skinsrestorer.admincommand.props
     - skinsrestorer.bypasscooldown
     - skinsrestorer.bypassdisabled
