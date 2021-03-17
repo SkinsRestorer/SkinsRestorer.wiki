@@ -7,6 +7,7 @@ In here you can find everything you need for your first time installation of Ski
   - [Spigot/Bukkit](#installing-spigot)
   - [BungeeCord](#installing-Bungee)
   - [SpongeVanilla](#installing-Sponge)
+  - [Velocity](#installing-velocity)
 - [Basic Setup](#Basic-Setup)
   - [Setup Spigot](#Setting-up-SR-for-Spigot)
   - [Setup BungeeCord](#Setting-up-SR-for-Bungee-with-Spigot)
@@ -57,6 +58,21 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 2. Place the plugin in ./mods/ folder (where Sponge is located).
 3. Restart the server.
 4. That's it!
+
+### Installing Velocity
+
+**[!] Paper is suggested for velocity [!]**
+
+1. Download the latest version from https://www.spigotmc.org/resources/skinsrestorer.2124/
+2. Place the SkinsRestorer.jar in ./plugins/ folders of every Paper server.
+3. Place the SkinsRestorer.jar in ./plugins/ folder of every Velocity server.
+4. Check & set on every backend server (paper) spigot.yml ->   velocity-support: enabled: true
+5. Restart (/restart or /stop) all servers [Plugman or /reload are NOT supported, use /stop or /end]
+6. You may now Configure SkinsRestorer on Velocity (Velocity plugins folder /plugins/SkinsRestorer)
+
+(if your not using paper, use Bunge mode override file. Ask us on discord)
+
+- [#] For information to setup / Configure the plugin using Bungee: [[Config Guide](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration#config-guide)]
 
 ## Advanced Installation
 
