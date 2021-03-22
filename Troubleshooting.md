@@ -74,6 +74,8 @@ we also dont support Flamecord as they change the loginresult.Property some how 
 # Connection
 *SkinsRestorer needs connection to download skin data, you can test your current connection using `/sr status`*
 
+[WARNING] WARNING ABOUT api.github.com? can be ignored for now! [WARNING]
+
 How are you hosting your server?
 [ [Local](#resolve-local-firewall) / [Minecraft server hosting (panel)](#resolve-mc-provider-firewall) / [VPS & Dedicated server hosting (root access)](#resolve-dedi-server-firewall) ]
 ***
