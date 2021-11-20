@@ -45,10 +45,11 @@ In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 2. Place the SkinsRestorer.jar in ./plugins/ folders of **every spigot** server.
 3. Place the SkinsRestorer.jar in ./plugins/ folder of every **BungeeCord** server.
 4. Check & set on **every backend** server (spigot/paper) `spigot.yml` -> `bungeecord: true`
-5. Restart (`/restart` or `/stop`) all servers
+5. set in __bungee__ -> config.yml -> `ip_forward: true` 
+6. Restart (`/restart` or `/stop`) all servers
 [Plugman or /reload are NOT supported, use /stop or /end]
-6. BungeeCord now has SkinsRestorer installed with the integration of Spigot
-7. You may now **Configure SkinsRestorer on Bungee** (BungeeCord plugins folder `/plugins/SkinsRestorer`)
+7. BungeeCord now has SkinsRestorer installed with the integration of Spigot
+8. You may now **Configure SkinsRestorer on Bungee** (BungeeCord plugins folder `/plugins/SkinsRestorer`)
 
 - [#] For information to setup / Configure the plugin using Bungee: [[Config Guide](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Configuration#config-guide)]
 
