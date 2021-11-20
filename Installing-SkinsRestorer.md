@@ -30,7 +30,7 @@ In this section you can read how to set up our plugin SkinsRestorer your for Spi
 In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 
 #### Installing Spigot
-[!] __If__ your using __BUNGEE__, you __MUST use BUNGEE__ [!]
+[!] __If__ your using __BUNGEE__, you __MUST__ install on __BUNGEE__ [!]
 
 1. Download the latest version from https://www.spigotmc.org/resources/skinsrestorer.2124/
 2. Place the SkinsRestorer.jar in the ./plugins/ folder.
