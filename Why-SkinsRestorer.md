@@ -1,6 +1,6 @@
 Greetings fellow Server hoster!
 
-Herein we will answer some [FAQ](https://en.wikipedia.org/wiki/FAQ)s that are asked a lot by those seeking to use the plugin:
+Here we will answer some questions that are asked a lot by those seeking to use the plugin:
 
 ***
 #### Why should I use SkinsRestorer?
@@ -13,6 +13,9 @@ You don't need a permissions plugin to control commands for your players, with S
 When using a 3rd party addon such as [SkinSystem](https://github.com/riflowth/SkinSystem), you can now upload custom `.png` skins via a web interface, by utilizing the amazing [MineSkin](https://mineskin.org) API!
 
 #### Special features
-With the DefaultSkins setting, you can even remove those noxious steve and alex skins from your server!
+So, what is it in for you?
 
-Do you have a player with an **bad** skin? You may now set a better skin for them!
+* Custom skins!, generate a skin for your self (/skin url) or for the entire server (/sr createcustom)!
+* Skins will always work, even if you have no internet or when mojang is down!
+* You can get rid of steve & alex skins by changing it to your own default skins.
+* Insta skin change (no rejoin required)
