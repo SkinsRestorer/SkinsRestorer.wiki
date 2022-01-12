@@ -84,6 +84,7 @@ example:
     - skinsrestorer.admincommand.createcustom
     - skinsrestorer.admincommand.drop
     - skinsrestorer.admincommand.props
+    - skinsrestorer.admincommand.reload
     - skinsrestorer.bypasscooldown
     - skinsrestorer.bypassdisabled
 ```
