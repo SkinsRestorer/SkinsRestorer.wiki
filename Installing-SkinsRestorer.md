@@ -2,16 +2,19 @@
 In here you can find everything you need for your first time installation of SkinsRestorer as well as the recommended way of doing so. If you are having issues or questions while installing feel free to ask questions on our [discord server](https://discord.gg/sAhVsyU).
 
 ### Table of Contents
-| | | | | |
-|---|---|---|---|---|
-| [Requirements](#Requirements) | | | | |
-| [Installation](#Basic-Installation) | [Spigot/Bukkit](#installing-spigot) | [BungeeCord](#installing-Bungee) | [SpongeVanilla](#installing-Sponge) | [Velocity](#installing-velocity) |
 
+- [Requirements](#Requirements)
+- [Installation](#Basic-Installation)
+  - [Spigot/Bukkit](#installing-spigot)
+  - [BungeeCord](#installing-Bungee)
+  - [SpongeVanilla](#installing-Sponge)
+  - [Velocity](#installing-velocity)
 - [Basic Setup](#Basic-Setup)
   - [Setup Spigot](#installing-spigot)
   - [Setup BungeeCord](#installing-bungee)
 - [Advanced Installation](#Advanced-Installation)
   - [Securing Bungee Networks](#securing-bungee-networks)
+
 ## Requirements
 To be able tho use SkinsRestorer on your server, little is needed:
 
