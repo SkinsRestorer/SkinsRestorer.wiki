@@ -2,15 +2,14 @@
 In here you can find everything you need for your first time installation of SkinsRestorer as well as the recommended way of doing so. If you are having issues or questions while installing feel free to ask questions on our [discord server](https://discord.gg/sAhVsyU).
 
 ### Table of Contents
-- [Requirements](#Requirements)
-- [Installation](#Basic-Installation)
-  - [Spigot/Bukkit](#installing-spigot)
-  - [BungeeCord](#installing-Bungee)
-  - [SpongeVanilla](#installing-Sponge)
-  - [Velocity](#installing-velocity)
+| | | | | |
+|---|---|---|---|---|
+| [Requirements](#Requirements) | | | | |
+| [Installation](#Basic-Installation) | [Spigot/Bukkit](#installing-spigot) | [BungeeCord](#installing-Bungee) | [SpongeVanilla](#installing-Sponge) | [Velocity](#installing-velocity) |
+
 - [Basic Setup](#Basic-Setup)
-  - [Setup Spigot](#Setting-up-SR-for-Spigot)
-  - [Setup BungeeCord](#Setting-up-SR-for-Bungee-with-Spigot)
+  - [Setup Spigot](#installing-spigot)
+  - [Setup BungeeCord](#installing-bungee)
 - [Advanced Installation](#Advanced-Installation)
   - [Securing Bungee Networks](#securing-bungee-networks)
 ## Requirements
@@ -30,7 +29,7 @@ In this section you can read how to set up our plugin SkinsRestorer your for Spi
 In here we only learn to implement the plugin, to set up OR Trouble shoot: WIP
 
 #### Installing Spigot
-[!] __If__ your using __BUNGEE__, you __MUST__ install on __BUNGEE__ [!]
+[!] If your using bungeecord (or any other proxy system), you must follow the [bungeecord](#installing-Bungee) installation process
 
 1. Download the latest version from https://www.spigotmc.org/resources/skinsrestorer.2124/
 2. Place the SkinsRestorer.jar in the ./plugins/ folder.
