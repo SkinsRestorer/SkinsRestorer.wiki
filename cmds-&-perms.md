@@ -47,11 +47,12 @@ Command and aliases | Description | Permissions
 `/sr reload` | reload config & Locale | `skinsrestorer.admincommand.reload`
 
 #### Per skin perms
-Own skin = skinsrestorer.ownskin
 
-skin = skinsrestorer.skin.<name> 
+Own skin = `skinsrestorer.ownskin`
 
-(example: skinsrestorer.skin.xknat)
+skin = `skinsrestorer.skin.<name>`
+
+(example: `skinsrestorer.skin.xknat`)
 
 # permlist
 
