@@ -24,19 +24,19 @@
 * [Wiki Activity](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/_history)
 ***
  
-[![Build Status](https://ci.codemc.io/job/SkinsRestorer/job/SkinsRestorerX-DEV/badge/icon)](https://travis-ci.org/SkinsRestorer/SkinsRestorerX)
+[![Build Status](https://ci.codemc.io/job/SkinsRestorer/job/SkinsRestorerX-DEV/badge/icon)](https://ci.codemc.io/job/SkinsRestorer/job/SkinsRestorerX-DEV/)
 [![GitHub last commit](https://img.shields.io/github/last-commit/SkinsRestorer/SkinsRestorerX.svg)](https://github.com/SkinsRestorer/SkinsRestorerX/commits/master)
 
 [![Current Release](https://img.shields.io/github/release/SkinsRestorer/SkinsRestorerX.svg)](https://github.com/SkinsRestorer/SkinsRestorerX/releases/latest)
 [![Downloads all](https://img.shields.io/github/downloads/SkinsRestorer/SkinsRestorerX/total.svg)](https://github.com/SkinsRestorer/SkinsRestorerX/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/SkinsRestorer/SkinsRestorerX/latest/total.svg)](https://github.com/SkinsRestorer/SkinsRestorerX/releases/latest)
 [![Contributors](https://img.shields.io/github/contributors/SkinsRestorer/SkinsRestorerX.svg)](https://github.com/SkinsRestorer/SkinsRestorerX/graphs/contributors)
-[![Commits since last release](https://img.shields.io/github/commits-since/SkinsRestorer/SkinsRestorerX/latest.svg)](https://github.com/SkinsRestorer/SkinsRestorerX/commits/master)
-[![License](https://img.shields.io/github/license/SkinsRestorer/SkinsRestorerX.svg)](https://github.com/SkinsRestorer/SkinsRestorerX/blob/master/LICENSE)
+[![Commits since last release](https://img.shields.io/github/commits-since/SkinsRestorer/SkinsRestorerX/latest.svg)](https://github.com/SkinsRestorer/SkinsRestorerX/commits/dev)
+[![License](https://img.shields.io/github/license/SkinsRestorer/SkinsRestorerX.svg)](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/LICENSE)
 
 [![](https://img.shields.io/badge/view%20on-spigot-orange.svg)](https://www.spigotmc.org/resources/skinsrestorer.2124/)
 [![](https://img.shields.io/badge/see%20our-website-inactive.svg)](https://skinsrestorer.net/)
-[![Discord](https://img.shields.io/discord/186794372468178944.svg?color=blue&label=discord&logo=discord)](https://github.com/SkinsRestorer/SkinsRestorerX/blob/master/LICENSE)
+[![Discord](https://discordapp.com/api/guilds/186794372468178944/embed.png)](https://skinsrestorer.net/discord)
 
-[![Discord](https://api.mcbanners.com/banner/saved/zfjyFfUbgtWKVR.png)](https://www.spigotmc.org/resources/skinsrestorer.2124/)
+[![Spigot Banner](https://api.mcbanners.com/banner/saved/zfjyFfUbgtWKVR.png)](https://www.spigotmc.org/resources/skinsrestorer.2124/)
 
