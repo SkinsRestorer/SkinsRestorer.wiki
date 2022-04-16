@@ -5,7 +5,7 @@ If you are using BungeeCord/Velocity you must have a plugin that calls to the AP
 
 Getting issues?
 * make sure to import the `net.skinsrestorer.api.SkinsRestorerAPI` & `net.skinsrestorer.api.PlayerWrapper` in your code (see example code)
-* make sure to get the API using `skinsRestorerAPI = SkinsRestorerAPI.getApi()`  and define by adding `private SkinsRestorerAPI skinsRestorerAPI;` at the start of your class. ;`
+* make sure to get the API using `skinsRestorerAPI = SkinsRestorerAPI.getApi()`  and define by adding `private SkinsRestorerAPI skinsRestorerAPI;` at the start of your class.
 * if you don't know that the issue is causing, include a try catch, so you can print our exceptions using e.print... etc
 
 # Using Plugin Message Channel
