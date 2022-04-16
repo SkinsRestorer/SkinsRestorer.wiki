@@ -1,17 +1,15 @@
-To makes things more easy, we created a example plugin that connects to the coding api that can be found here: [[link](https://github.com/SkinsRestorer/SkinsRestorerAPIExample)]
+To makes things more easy, we created an example plugin that connects to the coding API that can be found here: [[link](https://github.com/SkinsRestorer/SkinsRestorerAPIExample)]
 
-[_WARNING_!] In some cases, you might need to use **SkinsRestorerBungeeAPI** OR **SkinsRestorerBukkitAPI**, depending on you using bungee or bukkit.
+#### When using BungeeCord/Velocity?
+If you are using BungeeCord/Velocity you must have a plugin that calls to the API on BungeeCord/Velocity. You would need to use in/out put channels to send this information across both of your custom plugins. 
 
-#### When using bungee?
-if you are using bungee you must have a plugin that calls to the api on bungee cord. you would need to use in/out put channels to send this information across both of your custom plugins. 
-
-getting issues?
-* make sure to import the `net.skinsrestorer.api.SkinsRestorerAPI` & `net.skinsrestorer.api.PlayerWrapper` in your code(see example code)
-* make sure to get the api using `skinsRestorerAPI = SkinsRestorerAPI.getApi()  and define by adding `private SkinsRestorerAPI skinsRestorerAPI;` at the start of your class. ;`
-* if you dont know that the issue is causing, include a try catch so you can print our exceptions using e.print... etc
+Getting issues?
+* make sure to import the `net.skinsrestorer.api.SkinsRestorerAPI` & `net.skinsrestorer.api.PlayerWrapper` in your code (see example code)
+* make sure to get the API using `skinsRestorerAPI = SkinsRestorerAPI.getApi()`  and define by adding `private SkinsRestorerAPI skinsRestorerAPI;` at the start of your class. ;`
+* if you don't know that the issue is causing, include a try catch, so you can print our exceptions using e.print... etc
 
 # Using Plugin Message Channel
-If you are using bungee and you want your plugin to work from spigot. you could use [*Plugin Message Channe*l](https://www.spigotmc.org/wiki/bukkit-bungee-plugin-messaging-channel/) to send the commands to bungee cord. 
+If you are using BungeeCord/Velocity, and you want your plugin to work from spigot. You could use [*Plugin Message Channel*](https://www.spigotmc.org/wiki/bukkit-bungee-plugin-messaging-channel/) to send the commands to bungee cord. 
 
 ### Messages list
 sr:message is only to "forward" commands from spigot to bungee. This includes cooldown, permissions checks and always send feedback to player.
@@ -32,7 +30,7 @@ to bukkit:
 
 
 
-### sending a message
+### Sending a message
 
 wip
 
