@@ -1,12 +1,14 @@
-[WARNING] IF you are using bungeecord, you must configure locals on bungeecord side.
+[WARNING] IF you are using BungeeCord, you must configure locals on BungeeCord side.
 
 ### Table Of Contents
 
 Community translation:
-- [Download your langue](#downloading-your-langue)
+
+- [Download your language](#downloading-your-language)
 - [How to Contribute](#how-to-Contribute)
 
-Customization info: 
+Customization info:
+
 - [Help messages](#help-messages)
 - [Permissions messages](#permissions-messages)
 - [Success Messages](#success-messages)
@@ -17,34 +19,38 @@ Customization info:
 - [old help](#old-help)
 
 Default values:
+
 - [Messages.yml](#messagesyml)
 - [Command-messages.properties](#command-messagesproperties)
 
-## Community translation 
+## Community translation
 
-### Downloading your langue
-In order to download the community translation, go to our translation branch: [[__link__]](https://github.com/SkinsRestorer/SkinsRestorerX/tree/l10n_master/src/main/resources).
+### Downloading your language
+
+In order to download the community translation, go to our translation branch: [[__
+link__]](https://github.com/SkinsRestorer/SkinsRestorerX/tree/l10n_master/src/main/resources).
 
 There you will find the ACF & locale translation.
 Please note that the messages.yml does not match the locale yet. you would need copy and paste each line.
 
-Translations are in the process so expect improvements soon! 
+Translations are in the process so expect improvements soon!
 
 ### How to Contribute
+
 We have our own Crowdin page: [[__link__]](https://crowdin.com/project/SkinsRestorer) were you can contribute.
 
-When applying make sure to include your discord + discord id (#0000) so we can verify that your on our discord. 
+When applying make sure to include your discord + discord id (#0000) so we can verify that your on our discord.
 
-If a langue is missing, you can contact support on our discord.
+If a language is missing, you can contact support on our discord.
 
 # Customization info
-If you do not like the default translations, you can customize it to your own liking. 
-In this section, you can find a overview of the locate and info on when which locale is triggered.
 
+If you do not like the default translations, you can customize it to your own liking.
+In this section, you can find an overview of how to locate and info on when which locale is triggered.
 
 ## help messages
 
-In this section we will explain how you can change the help messages. 
+In this section we will explain how you can change the help messages.
 
 [!] A RESTART IS __REQUIRED__ [!]
 
@@ -53,6 +59,7 @@ In this section we will explain how you can change the help messages.
 ![](https://i.imgur.com/3AlhV5D.png)
 
 `plugins/SkinsRestorer/messages.yml` First 10 lines are the `{description}` of the `acf-core.help_format`
+
 ```yml
 HELP_SKIN_CLEAR: Clears your skin.
 HELP_SKIN_CLEAR_OTHER: Clears the skin of another player.
@@ -71,14 +78,17 @@ command-messages.properties:
 
 ![](https://i.imgur.com/DUnadqC.png)
 
-This is how the format looks like. as you can see, `acf-core.help_header` & `acf-core.help_format` are used with the `/skin`
+This is how the format looks like. as you can see, `acf-core.help_header` & `acf-core.help_format` are used with
+the `/skin`
 
 ![](https://i.imgur.com/hqUxnY6.png)
 
 When performing a wrong command, this is how it will tell you:
+
 1. warning: `acf-core.no_command_matched_search`
 2. search command matching: `acf-core.help_search_header`
 3. matching commands in `acf-core.help_format` format
+
 ```
 acf-core.no_command_matched_search = &e[&2SkinsRestorer&e] &4Error&8: &cnot such command&4: <c2>{search}</c2>.
 acf-core.help_page_information = - Showing page <c2>{page}</c2> of <c2>{totalpages}</c2> (<c3>{results}</c3> results).
@@ -99,14 +109,17 @@ PLAYER_HAS_NO_PERMISSION_SKIN: '&4Error&8: &cYou don''t have permission to set t
 PLAYER_HAS_NO_PERMISSION_URL: '&4Error&8: &cYou don''t have permission to set skins
   by URL.'
 ```
+
 &
+
 ```
 acf-core.permission_denied = &3[&2&lSkinsRestorer&r&3] &cI'm sorry, but you do not have permission to perform this command.
 
 ```
+
 ## Success messages
 
-SkinsRestorer has Difrent Success messages when using different commands
+SkinsRestorer has different Success messages when using different commands
 
 User:
 Command and aliases | Description | Locale
@@ -138,34 +151,34 @@ WAIT_A_MINUTE: '&e[&2SkinsRestorer&e] &4Error&8: &cPlease wait a minute before r
 
 ## ERROR messages
 
-In this section we list a overview of the error messages.
+In this section we list an overview of the error messages.
 
-|          Locale         |                          occurrence/ trigger                         |           message description           |
+|         Locale          |                          occurrence/ trigger                         |           message description           |
 |:-----------------------:|----------------------------------------------------------------------|-----------------------------------------|
-| `SKIN_DISABLED`         | when %p set config.DisabledSkins                                     | skin is disabled                        |
-| `INVALID_PLAYER`        | when %skin is to small, nonexistent or bad link                      | %skin is not a valid username or URL.   |
-| `ERROR_UPDATING_URL`    | when %p does /skin update while having custom (url) skin             | You can't update custom url skins       |
+|     `SKIN_DISABLED`     | when %p set config.DisabledSkins                                     | skin is disabled                        |
+|    `INVALID_PLAYER`     | when %skin is to small, nonexistent or bad link                      | %skin is not a valid username or URL.   |
+|  `ERROR_UPDATING_URL`   | when %p does /skin update while having custom (url) skin             | You can't update custom url skins       |
 | `ERROR_INVALID_URLSKIN` | when player use url that does not point to a valid skin (skin image) | Invalid skin url or format              |
-| `ERROR_MS_FULL`         | When the api for custom url skins has timed out / offline            | API timed out while uploading skin      |
-| `ERROR_MS_GENERIC`      | The error from our api that we send to the player                    | MS Error: %error                        |
-| `GENERIC_ERROR`         | unused (might change in the future)                                  | An error occurred while requesting skin |
-| `ERROR_NO_SKIN`         | setting the skin of Mojang account that has no skin                  | his player has no skin set              |
-| `ALT_API_FAILED`        | When the alternative back-up api also fails                          | Skin Data API is overloaded             |
-| `MS_API_FAILED`         |                                                                      |                                         |
-| `NO_SKIN_DATA`          |                                                                      |                                         |
-
+|     `ERROR_MS_FULL`     | When the API for custom url skins has timed out / offline            | API timed out while uploading skin      |
+|   `ERROR_MS_GENERIC`    | The error from our API that we send to the player                    | MS Error: %error                        |
+|     `GENERIC_ERROR`     | unused (might change in the future)                                  | An error occurred while requesting skin |
+|     `ERROR_NO_SKIN`     | setting the skin of Mojang account that has no skin                  | his player has no skin set              |
+|    `ALT_API_FAILED`     | When the alternative back-up API also fails                          | Skin Data API is overloaded             |
+|     `MS_API_FAILED`     |                                                                      |                                         |
+|     `NO_SKIN_DATA`      |                                                                      |                                         |
 
 ## Prefix
 
-The prefix (`messages.yml` `PREFIX`) is turned on by default. And can be disabled in SkinsRestorer folder `Config.yml` -> `DisablePrefix: false`
+The prefix (`messages.yml` `PREFIX`) is turned on by default. And can be disabled in SkinsRestorer folder `Config.yml`
+-> `DisablePrefix: false`
 
 The default value is `&e[&2SkinsRestorer&e] `
-Keep in mind how it ends with a __white space__ "` `" at the end. Depending on your punctuation preferences you can change this also.
-
+Keep in mind how it ends with a __white space__ "` `" at the end. Depending on your punctuation preferences you can
+change this also.
 
 ## skins (gui)
 
-Some lines for the skins menu can be found in the `messages.yml`.
+Some lines for the skins' menu can be found in the `messages.yml`.
 Below is a list with those lines:
 Description | line txt | Locale
 ----------------|--------------|-------
@@ -176,16 +189,14 @@ When hovering on the left panel | « Previous Page « | `PREVIOUS_PAGE`
 When hovering the center red | Remove Skin | `REMOVE_SKIN`
 hovering on a skull / skin | Click to select this skin | `SELECT_SKIN`
 
-
 ### Old Help
 
-If you set `UseOldSkinHelp: true` you are able to use the pre 13.6 help system in `messages.yml` -> HELP_PLAYER 
+If you set `UseOldSkinHelp: true` you are able to use the pre 13.6 help system in `messages.yml` -> HELP_PLAYER
 
 wip
 
-
-
 # messages.yml
+
 ```yml
 PREFIX: '&e[&2SkinsRestorer&e] '
 HELP_SKIN_CLEAR: Clears your skin.
@@ -249,7 +260,7 @@ HELP_PLAYER: |2-
       &2/skin clear &7-&f Clears your skin.
 ```
 
-#  command-messages.properties
+# command-messages.properties
 
 ```
 ##############################

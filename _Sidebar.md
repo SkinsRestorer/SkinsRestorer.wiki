@@ -1,4 +1,5 @@
 ## Index
+
 * [Home](https://github.com/SkinsRestorer/SkinsRestorerX/wiki)
 * [Why SkinsRestorer?](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Why-SkinsRestorer)
 
@@ -13,17 +14,19 @@
 ### Features
 
 * [Custom Skins](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Custom-Skins)
-  * [Skinfile Generator](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Custom-Skins#skinfile-generator-for-dummys)
-  * [Skin system](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Custom-Skins#skin-system)
+    * [Skinfile Generator](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Custom-Skins#skinfile-generator-for-dummys)
+    * [Skin system](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Custom-Skins#skin-system)
 * [API](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/SkinsRestorerAPI)
 
 ### Misc
+
 * [.skin explained](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/About-.skin-&-.player)
 * [Developer Team](https://github.com/SkinsRestorer/SkinsRestorerX/graphs/contributors)
 * [Update history](https://www.spigotmc.org/resources/skinsrestorer.2124/updates)
 * [Wiki Activity](https://github.com/SkinsRestorer/SkinsRestorerX/wiki/_history)
+
 ***
- 
+
 [![Build Status](https://ci.codemc.io/job/SkinsRestorer/job/SkinsRestorerX-DEV/badge/icon)](https://ci.codemc.io/job/SkinsRestorer/job/SkinsRestorerX-DEV/)
 [![GitHub last commit](https://img.shields.io/github/last-commit/SkinsRestorer/SkinsRestorerX.svg)](https://github.com/SkinsRestorer/SkinsRestorerX/commits/master)
 
