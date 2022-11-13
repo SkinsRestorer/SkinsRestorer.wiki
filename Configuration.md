@@ -239,7 +239,7 @@ DisabledSkins:
 
 Here are some steps you can use for event's where you want to apply the skin to all users at once as well as for future players joining.
 
-Preparations:
+**Preparations:**
 
 1. if you wish players can't change skin during the "event":
 - Turn off skinswithoutperms in skinsrestorer config.yml and restart the server
@@ -250,7 +250,8 @@ Preparations:
 - Use `/sr <skinName> <skinUrl> [classic/slim]` to create a "static" event skin. OR edit a stored skin timestamp to 0 (3rd line).
 This is tso the skin won't check for update
 
-during the event:
+**During the event:**
+
 3. backup player files (if you wish to rollback skins after event is over)
 - Check if your using skinsrestorer with or without mysql in skinsrestorer config -> mysql.enabled
   - with mysql: make a copy of the players table (plugins/skinsrestorer/players/)
