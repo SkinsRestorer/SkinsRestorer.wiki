@@ -10,6 +10,10 @@
 
     - [Which skin can players set?](#which-skin-can-players-set)
 
+- [Admin / event guides](#admin-guide)
+
+    - [Apply skin to all & future](#apply-skin-to-all)
+
 - [Default Config](#default-config)
 
 ## Config Guide
@@ -227,7 +231,44 @@ DisabledSkins:
   Names:
   - aljaxus
   - mclive
-``` 
+```
+
+# admin guide
+
+## apply skin to all
+
+Here are some steps you can use for event's where you want to apply the skin to all users at once as well as for future players joining.
+
+Preparations:
+
+1. if you wish players can't change skin during the "event":
+- Turn off skinswithoutperms in skinsrestorer config.yml and restart the server
+- Use a permissions plugin like luckperms
+- Give players `skinsrestorer.command.*` permission (or command specific, see [Who can change skins?](#who-can-change-skins))
+
+2. generate the skin:
+- Use `/sr <skinName> <skinUrl> [classic/slim]` to create a "static" event skin. OR edit a stored skin timestamp to 0 (3rd line).
+This is tso the skin won't check for update
+
+during the event:
+3. backup player files (if you wish to rollback skins after event is over)
+- Check if your using skinsrestorer with or without mysql in skinsrestorer config -> mysql.enabled
+  - with mysql: make a copy of the players table (plugins/skinsrestorer/players/)
+  - without mysql: copy the players folder
+
+4. if you want newly joining players to have the "event" skin:
+- Enable SkinsRestorer Defaultskins option for all players and use the generated event skin (see [Everyone](#all-players)).
+- reload skinsrestorer using (/sr reload) for the config changes to take effect.
+
+5. if you want players that have already changed their skin to have the "event" skin:
+- Perform all steps from "STEP 4" above
+- make sure & validate that you did "STEP 3" by backing up your player's selected skin
+- Check if your using skinsrestorer with or without mysql in skinsrestorer config -> mysql.enabled
+  - with mysql: clear the skin row of the player table
+  - without mysql: empty player folder in (plugins/skinsrestorer/players/) [**Make sure to not remove the folder**]
+
+6. change the skin of all online players:
+- run `sr setskinall <skin>` from **console**
 
 -----------------
 
