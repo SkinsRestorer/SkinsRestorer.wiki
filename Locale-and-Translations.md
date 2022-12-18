@@ -68,6 +68,7 @@ Català (Catalunya) | Catalan | ca | [language_ca.properties](https://github.com
 Dansk (Danmark) | Danish | da |  [language_da.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_da.properties)
 Lietuvių | Lithuanian | lt | [language_it.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_lt.properties)
 Nederlands | Dutch | nl | [language_nl.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_nl.properties)
+اللغة العربية (alLuġah al'Arabiyye) | Arabic | ar | [language_ar.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_ar.properties)
 
 ### Specifications
 Language (translated) | Language | config value | file name
