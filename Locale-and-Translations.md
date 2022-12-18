@@ -58,9 +58,17 @@ Suomi (Suomi) | Finnish | fi | [language_fi.properties](https://github.com/Skins
 Italiano (Italia) | Italian | it | [language_it.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_it.properties)
 Čeština (Česká Republika) | Czech | cs | [language_cs.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_cs.properties)
 Українська (Ukrayins'ka) | Ukrainian | uk | [language_uk.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_uk.properties)
+Magyar (Magyarország) | Hungarian | hu | [language_hu.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_hu.properties)
+Română (România) | Romanian | ro | [language_ro.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_ro.properties)
+Türkçe (Türkiye) | Turkish | tr | [language_tr.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_tr.properties)
+ไทย (thay) | Thai | th | [language_th.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_th.properties)
+한국어 (Hangugeo) | Korean | ko | [language_ko.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_ko.properties)
+Български (България) | Bulgarian | bg | [language_bg.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_bg.properties)
+Català (Catalunya) | Catalan | ca | [language_ca.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_ca.properties)
+Dansk (Danmark) | Danish | da |  [language_da.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_da.properties)
+Lietuvių | Lithuanian | lt | [language_it.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_lt.properties)
 
-
-### Dialect
+### Specifications
 Language (translated) | Language | config value | file name
 --- | --- | --- | ---
 繁體中文（香港特別行政區）| Chinese Traditional (Hong Kong) | zh_hk | [language_zh_hk.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_zh_hk.properties)
