@@ -4,8 +4,12 @@
 
 Community translation:
 
-- [Download your language](#downloading-your-language)
 - [How to Contribute](#how-to-Contribute)
+- [Download updated translation]
+
+Select language:
+- [language codes](#language-codes)
+- [Change fallback language](#change-fallback-language)
 
 Customization info:
 
@@ -16,32 +20,58 @@ Customization info:
 - [ERROR messages](#error-messages)
 - [Prefix](#prefix)
 - [Skins gui](#skins-gui)
-- [old help](#old-help)
+- [Custom help](#custom-help)
 
 Default values:
 
-- [Messages.yml](#messagesyml)
-- [Command-messages.properties](#command-messagesproperties)
+- [languages](https://github.com/SkinsRestorer/SkinsRestorerX/tree/dev/shared/src/main/resources/languages)
+  - [language_english](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language.properties)
+- [command.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/command.properties)
 
 ## Community translation
 
-### Downloading your language
-
-In order to download the community translation, go to our translation branch: [[__
-link__]](https://github.com/SkinsRestorer/SkinsRestorerX/tree/l10n_master/src/main/resources).
-
-There you will find the ACF & locale translation.
-Please note that the messages.yml does not match the locale yet. you would need copy and paste each line.
-
-Translations are in the process so expect improvements soon!
-
 ### How to Contribute
 
-We have our own Crowdin page: [[__link__]](https://crowdin.com/project/SkinsRestorer) were you can contribute.
-
-When applying make sure to include your discord + discord id (#0000) so we can verify that your on our discord.
+We have our own Crowdin page: [[link]](https://crowdin.com/project/SkinsRestorer) were you can contribute.
 
 If a language is missing, you can contact support on our discord.
+
+## How to update
+
+You can download updated translations from our Dev branch here: [[link]](https://github.com/SkinsRestorer/SkinsRestorerX/tree/dev/shared/src/main/resources/languages)
+
+# Select language
+
+## Language codes
+
+Language (translated) | Language | config value | file name
+--- | --- | --- | ---
+Deutsch | German| de | [language_de.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_de.properties)
+Français | French | fr | [language_fr.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_fr.properties)
+简体中文（中国大陆）| Chinese Simplified | zh_hk | [language_zh_hk.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_zh_hk.properties)
+繁體中文（台灣）| Chinese Traditional | zh_tw | [language_zh_tw.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_zh_tw.properties)
+Polski (Polska) | Polish | pl | [language_pl.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_pl.properties)
+Polski (Polska) | Polish | uk | [language_pl.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_pl.properties)
+Norsk Bokmål (Norge) | Norwegian Bokmål | no | [language_no.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_no.properties)
+Español  | Spanish | es | [language_es.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_es.properties)
+日本語 (Nihongo) | Japanese | ja | [language_ja.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_ja.properties)
+Suomi (Suomi) | Finnish | fi | [language_fi.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_fi.properties)
+Italiano (Italia) | Italian | it | [language_it.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_it.properties)
+Čeština (Česká Republika) | Czech | cs | [language_cs.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_cs.properties)
+Українська (Ukrayins'ka) | Ukrainian | uk | [language_uk.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_uk.properties)
+
+
+### Dialect
+Language (translated) | Language | config value | file name
+--- | --- | --- | ---
+繁體中文（香港特別行政區）| Chinese Traditional (Hong Kong) | zh_hk | [language_zh_hk.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_zh_hk.properties)
+Français (Québec) | Canadian French | fr_ca | [language_fr_ca.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_fr_ca.properties)
+Português (Brasil) | Brazilian Portuguese | pt_br | [language_pt_br.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_pt_br.properties)
+Español (Argentina) | Argentinian Spanish | es_ar | [language_es_ar.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_es_ar.properties)
+Norsk nynorsk (Norge) | Norwegian Nynorsk | nn_no | [language_nn_no.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_nn_no.properties)
+
+## Change fallback language
+
 
 # Customization info
 
@@ -56,25 +86,29 @@ In this section we will explain how you can change the help messages.
 
 ***
 
-![](https://i.imgur.com/3AlhV5D.png)
+![](https://i.imgur.com/WqDWLNQ.png)
 
-`plugins/SkinsRestorer/messages.yml` First 10 lines are the `{description}` of the `acf-core.help_format`
+`plugins/SkinsRestorer/languages/language_<code>.properties` Line 14 till 27 are the `{description}` of the `acf-core.help_format`
 
-```yml
-HELP_SKIN_CLEAR: Clears your skin.
-HELP_SKIN_CLEAR_OTHER: Clears the skin of another player.
-HELP_SKIN_UPDATE: Updates your skin.
-HELP_SKIN_UPDATE_OTHER: Updates the skin of another player.
-HELP_SKIN_SET: Sets your skin.
-HELP_SKIN_SET_OTHER: Sets the skin of another player.
-HELP_SR_RELOAD: Reloads the configuration file.
-HELP_SR_STATUS: Checks needed API services for this plugin to work.
-HELP_SR_DROP: Drops the players skin data.
-HELP_SR_PROPS: Displays the players actual skin as properties. to do this.'
+```.properties
+skinsrestorer.help_skin_set=Changes your skin.
+skinsrestorer.help_skin_set_other=Sets the skin for a target player.
+skinsrestorer.help_skin_set_other_url=Sets the skin from an url for a target player.
+skinsrestorer.help_skin_clear=Clears your skin.
+skinsrestorer.help_skin_clear_other=Clears the skin of a target player.
+skinsrestorer.help_skin_search=Search up a skin that you want
+skinsrestorer.help_skin_update=Updates your skin.
+skinsrestorer.help_skin_update_other=Updates the skin of a target player.
+skinsrestorer.help_sr_reload=Reloads the configuration file.
+skinsrestorer.help_sr_status=Checks plugin needed API services.
+skinsrestorer.help_sr_drop=Removes players or skin data.
+skinsrestorer.help_sr_props=Displays the players current skin properties.
+skinsrestorer.help_sr_apply_skin=Re-apply the skin for target user.
+skinsrestorer.help_sr_createcustom=Create a custom server wide skin.
 ```
 
 ***
-command-messages.properties:
+command.properties:
 
 ![](https://i.imgur.com/DUnadqC.png)
 
@@ -89,31 +123,29 @@ When performing a wrong command, this is how it will tell you:
 2. search command matching: `acf-core.help_search_header`
 3. matching commands in `acf-core.help_format` format
 
-```
-acf-core.no_command_matched_search = &e[&2SkinsRestorer&e] &4Error&8: &cnot such command&4: <c2>{search}</c2>.
-acf-core.help_page_information = - Showing page <c2>{page}</c2> of <c2>{totalpages}</c2> (<c3>{results}</c3> results).
-acf-core.help_no_results = &e[&2SkinsRestorer&e] &4Error&8: &cNo more results&4.
-acf-core.help_header = &3[&2&lSkinsRestorer&r&3] &7- &bShowing help for &a{commandprefix}{command}&7.
-acf-core.help_format = &2  &2{command} &a{parameters} &7{separator}&7 &f{description}
-acf-core.help_detailed_header = &3[&2&lSkinsRestorer&r&3] &7- <c1>Showing info for </c1><c2>{commandprefix}{command}</c2>
-acf-core.help_detailed_command_format = <c1>{command}</c1> <c2>{parameters}</c2> <c3>{separator} {description}</c3>
-acf-core.help_detailed_parameter_format = <c2>{name}</c2>: <c3>{description}</c3>
-acf-core.help_search_header = &3[&2&lSkinsRestorer&r&3] &7- &bCommands matching <c2>{commandprefix}{command} {search}</c2>
+```.properties
+acf-core.no_command_matched_search=&e[&2SkinsRestorer&e] &4Error&8: &cno such command&4: <c2>{search}</c2>.
+acf-core.help_page_information=- Showing page <c2>{page}</c2> of <c2>{totalpages}</c2> (<c3>{results}</c3> results).
+acf-core.help_no_results=&e[&2SkinsRestorer&e] &4Error&8: &cNo more results&4.
+acf-core.help_header=&3[&2&lSkinsRestorer&r&3] &7- &bShowing help for &a{commandprefix}{command}&7.
+acf-core.help_format=&2  &2{command} &a{parameters} &7{separator}&7 &f{description}
+acf-core.help_detailed_header=&3[&2&lSkinsRestorer&r&3] &7- <c1>Showing info for </c1><c2>{commandprefix}{command}</c2>
+acf-core.help_detailed_command_format=<c1>{command}</c1> <c2>{parameters}</c2> <c3>{separator} {description}</c3>
+acf-core.help_detailed_parameter_format=<c2>{name}</c2>: <c3>{description}</c3>
+acf-core.help_search_header=&3[&2&lSkinsRestorer&r&3] &7- &bCommands matching <c2>{commandprefix}{command} {search}</c2>
 ```
 
 ## permissions messages
 
-```yml
-PLAYER_HAS_NO_PERMISSION_SKIN: '&4Error&8: &cYou don''t have permission to set this
-  skin.'
-PLAYER_HAS_NO_PERMISSION_URL: '&4Error&8: &cYou don''t have permission to set skins
-  by URL.'
+```.properties
+skinsrestorer.player_has_no_permission_skin={prefix} &4Error&8: &cYou don't have permission to set this skin.
+skinsrestorer.player_has_no_permission_url={prefix} &4Error&8: &cYou don't have permission to set skins by URL.
 ```
 
 &
 
-```
-acf-core.permission_denied = &3[&2&lSkinsRestorer&r&3] &cI'm sorry, but you do not have permission to perform this command.
+```.properties
+acf-core.permission_denied=&3[&2&lSkinsRestorer&r&3] &cI'm sorry, but you do not have permission to perform this command.
 
 ```
 
@@ -124,29 +156,27 @@ SkinsRestorer has different Success messages when using different commands
 User:
 Command and aliases | Description | Locale
 ----------------|--------------|-------
-`/skin <skin>` | Your skin has been changed | `SKIN_CHANGE_SUCCESS`
-`/skin set <player>` | You set %player's skin | `ADMIN_SET_SKIN`
-`/skin clear` | clearing your skin successfully | `SKIN_CLEAR_SUCCESS`
-`/skin update` | Your skin has been updated | `SUCCESS_UPDATING_SKIN`
+`/skin <skin>` | Your skin has been changed. | `SKIN_CHANGE_SUCCESS`
+`/skin set <player>` | You set %player's skin. | `ADMIN_SET_SKIN`
+`/skin clear` | Your skin has been cleared. | `SKIN_CLEAR_SUCCESS`
+`/skin update` | Your skin has been updated. | `SUCCESS_UPDATING_SKIN`
 
 Admin:
 Command and aliases | Description | Locale
 ----------------|--------------|-------
-`/skin clear <player>` | clearing a player skin successfully | `SKIN_CLEAR_ISSUER`
-`/skin update <player>` | Skin updated for player | `SUCCESS_UPDATING_SKIN_OTHER`
-`/sr drop <player>` | dropped skindata successfully | `SKIN_DATA_DROPPED`
-`/sr set <player> <skin>` | you set %p skin | `ADMIN_SET_SKIN`
-`/sr drop <player>` | skin data for %p dropped | `SKIN_DATA_DROPPED`
+`/skin clear <player>` | Skin cleared for player %player. | `SKIN_CLEAR_ISSUER`
+`/skin update <player>` | Skin updated for player %player. | `SUCCESS_UPDATING_SKIN_OTHER`
+`/sr drop <player>` | %data data dropped for %target | `SKIN_DATA_DROPPED`
+`/sr set <player> <skin>` | you set %player skin | `ADMIN_SET_SKIN`
 
 ## other useful messages
 
 ```yml
-NOT_PREMIUM: '&e[&2SkinsRestorer&e] &4Error&8: &cPremium player with that name does
-  not exist.'
-SKIN_COOLDOWN_NEW: '&e[&2SkinsRestorer&e] &4Error&8: &cYou can change your skin again
-  in &e%s &cseconds.'
-WAIT_A_MINUTE: '&e[&2SkinsRestorer&e] &4Error&8: &cPlease wait a minute before requesting
-  that skin again. (Rate Limited)'
+skinsrestorer.not_premium={prefix} &4Error&8: &cPremium player with that name does not exist.
+skinsrestorer.error_no_skin={prefix} &4Error&8: &cThis player has no skin set.
+skinsrestorer.skin_cooldown={prefix} &4Error&8: &cYou can change your skin again in &e{0} &cseconds.
+skinsrestorer.wait_a_minute={prefix} &4Error&8: &cPlease wait a minute before requesting that skin again. (Rate Limited)
+skinsrestorer.generic_error={prefix} &4Error&8: &cAn error occurred while requesting skin data, please try again later!
 ```
 
 ## ERROR messages
@@ -164,8 +194,9 @@ In this section we list an overview of the error messages.
 |     `GENERIC_ERROR`     | unused (might change in the future)                                  | An error occurred while requesting skin |
 |     `ERROR_NO_SKIN`     | setting the skin of Mojang account that has no skin                  | his player has no skin set              |
 |    `ALT_API_FAILED`     | When the alternative back-up API also fails                          | Skin Data API is overloaded             |
-|     `MS_API_FAILED`     |                                                                      |                                         |
-|     `NO_SKIN_DATA`      |                                                                      |                                         |
+|     `MS_API_FAILED`     | When the api used for custom skins is offline / busy                 |                                         |
+|     `NO_SKIN_DATA`      | When no skin data could be acquired                                  |                                         |
+
 
 ## Prefix
 
@@ -189,114 +220,6 @@ When hovering on the left panel | « Previous Page « | `PREVIOUS_PAGE`
 When hovering the center red | Remove Skin | `REMOVE_SKIN`
 hovering on a skull / skin | Click to select this skin | `SELECT_SKIN`
 
-### Old Help
+### Custom Help
 
 If you set `UseOldSkinHelp: true` you are able to use the pre 13.6 help system in `messages.yml` -> HELP_PLAYER
-
-wip
-
-# messages.yml
-
-```yml
-PREFIX: '&e[&2SkinsRestorer&e] '
-HELP_SKIN_CLEAR: Clears your skin.
-HELP_SKIN_CLEAR_OTHER: Clears the skin of another player.
-HELP_SKIN_UPDATE: Updates your skin.
-HELP_SKIN_UPDATE_OTHER: Updates the skin of another player.
-HELP_SKIN_SET: Sets your skin.
-HELP_SKIN_SET_OTHER: Sets the skin of another player.
-HELP_SR_RELOAD: Reloads the configuration file.
-HELP_SR_STATUS: Checks plugin needed API services
-HELP_SR_DROP: Drops the players skin data.
-HELP_SR_PROPS: Displays the players current skin as properties.
-PLAYER_HAS_NO_PERMISSION_SKIN: '&4Error&8: &cYou don''t have permission to set this
-  skin.'
-PLAYER_HAS_NO_PERMISSION_URL: '&4Error&8: &cYou don''t have permission to set skins
-  by URL.'
-SKIN_DISABLED: '&4Error&8: &cThis skin is disabled by an administrator.'
-NOT_PREMIUM: '&4Error&8: &cPremium player with that name does not exist.'
-INVALID_PLAYER: '&4Error&8: &c%player is not a valid username or URL.'
-SKIN_COOLDOWN: '&4Error&8: &cYou can change your skin again in &e%s &cseconds.'
-SKIN_CHANGE_SUCCESS: '&2Your skin has been changed.'
-SKIN_CLEAR_SUCCESS: '&2Your skin has been cleared.'
-SKIN_CLEAR_ISSUER: '&2Skin cleared for player %player.'
-MS_UPDATING_SKIN: '&2Uploading skin, please wait...(This may take up some time)'
-SUCCESS_UPDATING_SKIN: '&2Your skin has been updated.'
-SUCCESS_UPDATING_SKIN_OTHER: '&2Skin updated for player %player.'
-ERROR_UPDATING_SKIN: '&4Error&8: &cAn error occurred while updating your skin. Please
-  try again later!'
-ERROR_UPDATING_URL: "&4Error&8: &cYou can't update custom url skins! \n&cRequest again\
-  \ using /skin url"
-ERROR_INVALID_URLSKIN: "&4Error&8: &cInvalid skin url or format, \n&cTry uploading\
-  \ your skin to imgur and right click 'copy image address' \n&cFor guide see: &c&oskinsrestorer.net/skinurl"
-ERROR_MS_FULL: '&4MS Error&8: &cAPI timed out while uploading your &cskin. Please
-  try again later. (MineSkin)'
-ERROR_MS_GENERIC: '&4MS Error&8: &c%error%'
-GENERIC_ERROR: '&4Error&8: &cAn error occurred while requesting skin data, please
-  try again later!'
-WAIT_A_MINUTE: '&4Error&8: &cPlease wait a minute before requesting that skin again.
-  (Rate Limited)'
-ERROR_NO_SKIN: '&4Error&8: &cThis player has no skin set.'
-SKINSMENU_OPEN: '&2Opening the skins menu...'
-SKINSMENU_TITLE_NEW: '&9Skins Menu - Page %page'
-SKINSMENU_NEXT_PAGE: '&a&l»&7 Next Page&a&l »'
-SKINSMENU_PREVIOUS_PAGE: '&e&l«&7 Previous Page&e&l «'
-SKINSMENU_REMOVE_SKIN: '&c&l[ &7Remove Skin&c&l ]'
-SKINSMENU_SELECT_SKIN: '&2Click to select this skin'
-ADMIN_SET_SKIN: '&2You set %player''s skin.'
-SKIN_DATA_DROPPED: '&2Skin data for player %player dropped.'
-STATUS_OK: '&2Mojang API connection successful!'
-ALT_API_FAILED: '&4Error&8: &cSkin Data API is overloaded, please try again later!'
-MS_API_FAILED: '&4Error&8: &cMineSkin API is overloaded, please try again later!'
-NO_SKIN_DATA: '&4Error&8: &cNo skin data acquired! Does this player have a skin?'
-RELOAD: '&2Config and Locale has been reloaded!'
-OUTDATED: "&4You are running an outdated version of SkinsRestorer!\n&cPlease update\
-  \ to the latest version on Spigot: \n&ehttps://www.spigotmc.org/resources/skinsrestorer.2124/"
-SR_LINE: '&7&m----------------------------------------'
-HELP_PLAYER: |2-
-    &2&lSkinsRestorer &7- &f&lv%ver%
-     &2/skin <skinname> &7-&f Changes your skin.
-      &2/skin update &7-&f Updates your skin.
-      &2/skin clear &7-&f Clears your skin.
-```
-
-# command-messages.properties
-
-```
-##############################
-#  SkinsRestorer help msg    #
-#  Generated on 13.6         #
-##############################
-#
-# We from SRTeam thank you for using our plugin!
-#
-# For more information about messages        -> https://github.com/SkinsRestorer/SkinsRestorerX/wiki/Locale-and-Translations/
-# For Advanced help or other go to our Discord: https://discord.me/SkinsRestorer/
-#
-# [Warning!] all non Windows-1252 should be in unicode! (China, Perzisch, russian)  use https://skinsrestorer.net/unicode for command-messages.properties & messages.yml
-acf-core.permission_denied = &3[&2&lSkinsRestorer&r&3] &cI'm sorry, but you do not have permission to perform this command.
-acf-core.error_generic_logged = &e[&2SkinsRestorer&e] &4An error occurred. This problem has been logged. Sorry for the inconvenience.
-acf-core.unknown_command = Unknown Command, please type <c2>/skin</c2>
-acf-core.invalid_syntax = Usage: <c2>{command}</c2> <c3>{syntax}</c3>
-acf-core.error_prefix = Error: {message}
-acf-core.error_performing_command = I'm sorry, but there was an error performing this command.
-acf-core.info_message = {message}
-acf-core.please_specify_one_of = &e[&2SkinsRestorer&e] &4Error&8: &cPlease specify one of (<c2>{valid}</c2>).
-acf-core.not_allowed_on_console = [SkinsRestorer] Error: Console may not execute this command.
-acf-core.could_not_find_player = &e[&2SkinsRestorer&e] &4Error&8: &cCould not find a player by the name&4: <c2>{search}</c2>
-acf-core.no_command_matched_search = &e[&2SkinsRestorer&e] &4Error&8: &cno such command&4: <c2>{search}</c2>.
-acf-core.help_page_information = - Showing page <c2>{page}</c2> of <c2>{totalpages}</c2> (<c3>{results}</c3> results).
-acf-core.help_no_results = &e[&2SkinsRestorer&e] &4Error&8: &cNo more results&4.
-acf-core.help_header = &3[&2&lSkinsRestorer&r&3] &7- &bShowing help for &a{commandprefix}{command}&7.
-acf-core.help_format = &2  &2{command} &a{parameters} &7{separator}&7 &f{description}
-acf-core.help_detailed_header = &3[&2&lSkinsRestorer&r&3] &7- <c1>Showing info for </c1><c2>{commandprefix}{command}</c2>
-acf-core.help_detailed_command_format = <c1>{command}</c1> <c2>{parameters}</c2> <c3>{separator} {description}</c3>
-acf-core.help_detailed_parameter_format = <c2>{name}</c2>: <c3>{description}</c3>
-acf-core.help_search_header = &3[&2&lSkinsRestorer&r&3] &7- &bCommands matching <c2>{commandprefix}{command} {search}</c2>
-acf-minecraft.username_too_short = Error: Username too short, must be at least three characters.
-acf-minecraft.is_not_a_valid_name = Error: <c2>{name}</c2> is not a valid username.
-acf-minecraft.multiple_players_match = &e[&2SkinsRestorer&e] &4Error&8: &cMultiple players matched <c2>{search}</c2> <c3>({all})</c3>&c, please be more specific.
-acf-minecraft.no_player_found_server = &e[&2SkinsRestorer&e] &4Error&8: &cNo player matching <c2>{search}</c2> is connected to this server.
-acf-minecraft.no_player_found_offline = &e[&2SkinsRestorer&e] &4Error&8: &cNo player matching <c2>{search}</c2> could be found.
-acf-minecraft.no_player_found = &e[&2SkinsRestorer&e] &4Error&8: &cNo player matching <c2>{search}</c2> could be found.
-```
