@@ -51,7 +51,6 @@ Français | French | fr | [language_fr.properties](https://github.com/SkinsResto
 简体中文（中国大陆）| Chinese Simplified | zh_hk | [language_zh_hk.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_zh_hk.properties)
 繁體中文（台灣）| Chinese Traditional | zh_tw | [language_zh_tw.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_zh_tw.properties)
 Polski (Polska) | Polish | pl | [language_pl.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_pl.properties)
-Polski (Polska) | Polish | uk | [language_pl.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_pl.properties)
 Norsk Bokmål (Norge) | Norwegian Bokmål | no | [language_no.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_no.properties)
 Español  | Spanish | es | [language_es.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_es.properties)
 日本語 (Nihongo) | Japanese | ja | [language_ja.properties](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/shared/src/main/resources/languages/language_ja.properties)
