@@ -1,4 +1,4 @@
-Here are SkinsRestorer commands.
+Here are the SkinsRestorer commands.
 
 ## Table Of Contents
 
@@ -9,10 +9,10 @@ Here are SkinsRestorer commands.
 
 ## Commands
 
-Below is a list with commands and permissions. For each permission you need to have the parent permission. so for
+Below is a list of commands and permissions. For each permission, you need to have the parent's permission. so for
 example:
 
-If you wish to give a player "`skinsrestorer.command.set.other`" make sure you did also give
+If you wish to give a player "`skinsrestorer.command.set.other`" make sure you also give
 BOTH `skinsrestorer.command.set` permission and the main "`skinsrestorer.command`" permission
 
 - [!] Command not working?
@@ -64,7 +64,7 @@ skin = `skinsrestorer.skin.<name>`
 The perms can be found
 on [CommandReplacements.java](https://github.com/SkinsRestorer/SkinsRestorerX/blob/stable/shared/src/main/java/net/skinsrestorer/shared/utils/CommandReplacements.java)
 
-- [!] make sure you have the upper class permission when giving a sub or all when using an additional
+- [!] make sure you have the upper-class permission when giving a sub or all when using an additional
   example:
 
 ```
