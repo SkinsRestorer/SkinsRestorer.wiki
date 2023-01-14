@@ -47,7 +47,7 @@ BOTH `skinsrestorer.command.set` permission and the main "`skinsrestorer.command
 | `/sr status`                    | test the Mojang API               | `skinsrestorer.admincommand.status`       |
 | `/sr applyskin <player>`        | re-apply skin of player           | `skinsrestorer.admincommand.applyskin`    |
 | `/sr CreateCustom <name> <url>` | Create custom skin from a url.png | `skinsrestorer.admincommand.createcustom` |
-| `/sr drop <player\              | skin> <target>`                   | removes the .skin OR .player file         | `skinsrestorer.admincommand.drop`
+| `/sr drop <player> skin> <target>` | removes the .skin OR .player file         | `skinsrestorer.admincommand.drop`
 | `/sr props <player>`            | gives the skinprops of the player | `skinsrestorer.admincommand.props`        |
 | `/sr reload`                    | reload config & Locale            | `skinsrestorer.admincommand.reload`       |
 
