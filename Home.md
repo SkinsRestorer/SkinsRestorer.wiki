@@ -22,9 +22,9 @@ How to help? -> [Contribute on GitHub](https://github.com/SkinsRestorer/SkinsRes
 
 ## Contributors:
 
-They can be found here: [Click Me](https://github.com/SkinsRestorer/SkinsRestorerX/graphs/contributors)
+They can be found at the [GitHub Insights](https://github.com/SkinsRestorer/SkinsRestorerX/graphs/contributors)
 
 ## Donations
 
-SkinsRestorer is free and is meant to stay like this. However, if you'd like to show some love to the
-devs, [click here](https://skinsrestorer.net/donate)
+SkinsRestorer is free and is meant to stay like this. However, if you would like to show some love to the
+devs, you can [donate](https://skinsrestorer.net/donate).
