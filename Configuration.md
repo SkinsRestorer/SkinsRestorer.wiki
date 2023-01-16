@@ -18,36 +18,36 @@
 
 ## Config Guide
 
-We want SkinsRestorer to be ease of use. That's why there is a little advanced config option.
-the plugin should be able to run without config needed but if you feel like you need it then your at the right place
+We want SkinsRestorer to be easy to use. That's why there is a little advanced config option.
+the plugin should be able to run without config needed but if you feel like you need it then you are at the right place
 here.
 
-here are some little tips:
+Here are some little tips:
 
 # Who can change skins?
 
 With SkinsRestorer, players have the ability to use /skin <skin> to change there look. Who should be able to do this?
 
-[ [Everyone](#everyone) / [Special rank](#special-ranks) / [No one](#no-one)]
+[[Everyone](#everyone) / [Special rank](#special-ranks) / [No one](#no-one)]
 
 ***
 
 ### Everyone:
 
-If you wish to allow all your players to change there skin you are not required to change configuration. Just make sure
+If you wish to allow all your players to change their skin you are not required to change the configuration. Just make sure
 that `SkinWithoutPerm` in your SkinsRestorer configuration is set to `true`.
 
 You can go to the [Next Step](#default-skins)
 
 ### Special ranks:
 
-If you want a special rank for only players to allowed to change skins, here is what you need to do:
+If you want a special rank for only players to be allowed to change skins, here is what you need to do:
 
 Step **1**: go to SkinsRestorer config.yml and set `SkinWithoutPerm: false`
 
 Step **2**: Give the desired rank the permissions:
 
-**[!]** IF you are using BungeeCord, set permissions on BungeeCord side **[!]**
+**[!]** IF you are using BungeeCord/Velocity, set permissions on BungeeCord/Velocity side **[!]**
 
 To start off, you need to give the players the main command permission **skinsrestorer.command**, this is to perform
 /skin.
@@ -81,19 +81,19 @@ That's it! You can now go to the [Next Step](#default-skins)
 
 # Default skins
 
-Do You hate it when your server fill's up with steve / alex skins? or you want all your players to have the same skin?
+Do You hate it when your server fill's up with Steve / Alex skins? or do you want all your players to have the same skin?
 
 [ [No Defaultskins](#dont-want-default-defined-skins) / [Only when no skin](#only-when-they-have-no-skin) / [Everyone](#all-players)]
 
 ***
 
-### Don't want default defined skins
+### Don't want default-defined skins
 
 Oh, that's sad to hear, you can go to the [wip]
 
 ### Only when they have no skin
 
-With Default skins you can select the option to not set a default skin for players with a premium name. Here are the
+With Default skins, you can select the option to not set a default skin for players with a premium name. Here are the
 following steps:
 
 Step **1**: go to SkinsRestorer config.yml and set the following configuration:
@@ -105,7 +105,7 @@ DefaultSkins:
 ```
 
 Step **2**: Define the default skins. You can set multiple default skins, sadly custom skins from SkinFileGenerator will
-not work (is worked on). The default skins will be given out random if you did fill in more than 1 skin. you can do this
+not work (is worked on). The default skins will be given out randomly if you did fill in more than 1 skin. you can do this
 as followed:
 
 ```
@@ -133,7 +133,7 @@ DefaultSkins:
 ```
 
 Step **2**: Define the default skins. You can set multiple default skins, sadly custom skins from SkinFileGenerator will
-not work (is worked on). The default skins will be given out random if you did fill in more than 1 skin. you can do this
+not work (is worked on). The default skins will be given out randomly if you did fill in more than 1 skin. you can do this
 as followed:
 
 ```
@@ -156,10 +156,10 @@ Step **3**: Save the config & restart your server.
 
 ### Custom skins
 
-TO allow players to use the `/skin <URL.png>`, you need to give the players the
+To allow players to use the `/skin <URL.png>`, you need to give the players the
 permissions `skinsrestorer.command.set.url`.
 
-Make sure they also have the permission to set skins. This can be done by setting `SkinWithoutPerm true` or giving:
+Make sure they also have permission to set skins. This can be done by setting `SkinWithoutPerm true` or giving:
 
 ```
 - skinsrestorer.command
@@ -170,7 +170,7 @@ wip skinfile / skinsystem
 
 ### All skins
 
-TO allow all the skins, you simply need to give the players `/skin <skin>` permission. THis can be done by turning on
+To allow all the skins, you simply need to give the players `/skin <skin>` permission. This can be done by turning on
 
 ### Disallow some skins
 
@@ -221,7 +221,7 @@ as a desired prefix.
 
 3. Get rid of Steve
 
-With the usage of Default Skins future you can get rid of those noxious Steve skins, long live SkinsRestorer!
+With the usage of Default Skins future, you can get rid of those noxious Steve skins, long live SkinsRestorer!
 You can do that by adding a new line and typing in the username of the premium account's skin you want to use. If you
 use multiple default skins, a random skin from that list will be picked for every new player.
 
@@ -233,7 +233,7 @@ DisabledSkins:
   - mclive
 ```
 
-# admin guide
+# Admin guide
 
 ## apply skin to all
 
@@ -275,5 +275,4 @@ This is tso the skin won't check for update
 
 ## Default Config
 
-the config file can be found on
-GitHub: [[Click Here]](https://github.com/SkinsRestorer/SkinsRestorerX/blob/master/src/main/resources/config.yml)
+The default config file can be found on [GitHub](https://github.com/SkinsRestorer/SkinsRestorerX/blob/dev/src/main/resources/config.yml)
