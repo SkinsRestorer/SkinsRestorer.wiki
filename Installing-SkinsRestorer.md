@@ -103,15 +103,15 @@ actions back to bungee, and also sending skin data to bukkit to use for instaski
 #### How should I secure my self?
 
 You should secure your backend servers by only allowing bungee to connect to it over the server port. this can be done
-by using iptables on both bungee and spigot, or other measurements that block off non whitelisted connections over the
-port server ports. We advise you to host both bungee & spigot by your self and not use minecraft server hosting where
+by using iptables on both bungee and spigot, or other measurements that block off non-whitelisted connections over the
+port server ports. We advise you to host both bungee & spigot by your self and not use Minecraft server hosting where
 you can not secure your ports, or change firewall settings.
 
 We will create a step-by-step guide soon to educate bungee network owners and how to secure themselves for network
 related exploits.
 
-#### What if I can not secure my self?
+#### What if I can not secure myself?
 
-If you can not secure your self, we advise you to not put the jar on the spigot side. This will mitigate the risk at the
-cost of skins gui and instaskinchange (you would need to rejoin or change server)
+If you can not secure yourself, we advise you not to put the jar on the spigot side. This will mitigate the risk at the
+cost of skins GUI and instaskinchange (you would need to rejoin or change server)
 
